@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:33:51+00:00",
+  "generated_at": "2026-11-28T23:41:53+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,53 @@
     }
   },
   "summary": {
-    "total": 822,
+    "total": 824,
     "published": 124,
-    "missing": 698,
+    "missing": 700,
     "skip": 0,
     "check": 0
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-08-30",
-    "end": "2026-11-28",
+    "start": "2026-08-31",
+    "end": "2026-11-29",
     "total": 157,
-    "published": 95,
-    "missing": 62,
+    "published": 93,
+    "missing": 64,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-11-29",
+        "title": "미국 증시 주간 브리핑(2026 W48) — AI 반등과 기술 주권 경쟁",
+        "logNo": "224496585234",
+        "url": "https://blog.naver.com/4-fire/224496585234?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-11-29-224496585234.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-11-29",
+        "title": "글로벌 경제 위험과 투자자가 추적해야 할 지표",
+        "logNo": "224496552194",
+        "url": "https://blog.naver.com/4-fire/224496552194?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-11-29-224496552194.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-11-28",

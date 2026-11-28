@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-11-28T17:33:51+00:00_
+_Automatically generated: 2026-11-28T23:41:53+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,15 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 822 | 124 | 698 | 0 | 0 |
-| Recent 90 days (2026-08-30 → 2026-11-28) | 157 | 95 | 62 | 0 | 0 |
+| All | 824 | 124 | 700 | 0 | 0 |
+| Recent 90 days (2026-08-31 → 2026-11-29) | 157 | 93 | 64 | 0 | 0 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-11-29 | [미국 증시 주간 브리핑(2026 W48) — AI 반등과 기술 주권 경쟁](posts/2026/2026-11-29-224496585234.md) | ❌ Missing | — | `224496585234` |
+| 2026-11-29 | [글로벌 경제 위험과 투자자가 추적해야 할 지표](posts/2026/2026-11-29-224496552194.md) | ❌ Missing | — | `224496552194` |
 | 2026-11-28 | [근육통의 이해 #01 – 어깨 뒤쪽이 아프다면? 소원근(Teres Minor)의 이해](posts/2026/2026-11-28-224496160303.md) | ❌ Missing | — | `224496160303` |
 | 2026-11-28 | [AI와 양자컴퓨팅이 발전할수록 강해지는 기업 – Synopsys(SNPS) 재분석](posts/2026/2026-11-28-224495834704.md) | ❌ Missing | — | `224495834704` |
 | 2026-11-27 | [지금 SpaceX(SPCX)에 투자한다면?](posts/2026/2026-11-27-224494994126.md) | ❌ Missing | — | `224494994126` |
@@ -49,7 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-11-13 | [IBM의 520큐비트 발표 — 입문편](posts/2026/2026-11-13-224475720321.md) | ❌ Missing | — | `224475720321` |
 | 2026-11-11 | [IonQ PriorTilt 논문 심층 분석](posts/2026/2026-11-11-224473447121.md) | ❌ Missing | — | `224473447121` |
 | 2026-11-10 | [Rocket Lab의 주식 희석과 기업가치 — 10개 차트로 다시 보는 성장의 의미](posts/2026/2026-11-10-224471814561.md) | ❌ Missing | — | `224471814561` |
-| 2026-11-10 | [Rocket Lab 2026년 3분기 실적 심층 분석](posts/2026/2026-11-10-224471235967.md) | ❌ Missing | — | `224471235967` |
-| 2026-11-08 | [IonQ의 주식 희석과 기업가치 — 10개 차트로 다시 보는 성장의 의미](posts/2026/2026-11-08-224469525830.md) | ✅ Published | [IonQ’s Share Dilution and Valuation — What 10 Charts Reveal About Growth](https://netcreat.substack.com/p/ionqs-share-dilution-and-valuation) | `224469525830` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).
