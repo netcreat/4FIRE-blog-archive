@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sun, 29 Nov 2026 08:41:21 +0900</pubDate>
+            <pubDate>Sun, 29 Nov 2026 16:28:36 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224496726070?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224496726070</guid>
+                <description><![CDATA[✅ 미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환 — 아이온큐의 새로운 시장을 생각하다 미국 항공교통관제 네트워크의 현대화와 국가안보시스템의 양자내성암호 전환은 서로 다른 정책이지만, 중요 인프라의 안정성과 보안 강화라는 공통점을 갖는다. 아이온큐(IonQ)의 Elisity 인수와 연방정부 자문위원회 출범을 이러한 시장 변화의 관점에서 살펴본다. 특정 사업 참여나 수주를 전제하지 않는다. 최근 미 공군 클라우드 침해와 이란의 위성통신 이용에 관한 공개 언론 보도도 함께 검토한다. 각각 별개의 사건이며 공통 공격 원인이 확인된 것은 아니다. ✅ 1. FAA 전국 운항 중단과 네트워크 현대화 11월 13일 미국 FAA는 통신 및.......]]></description>
+                
+                <pubDate>Sun, 29 Nov 2026 11:04:48 +0900</pubDate>
+                <tag><![CDATA[아이온큐,IONQ,FAA,NSA,CNSA2,PQC,QKD,Elisity,ZeroTrust,레이건국방포럼,양자보안,사이버보안,열배남]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ DV·CV·MDI·DI, KMS·PQC 통합 및 로드맵 분석 본 보고서는 양자정보 표현(DV/CV), 프로토콜(BB84·COW·GG02 등), 양자상태 분배 구조(P&M/EB/중앙 측정), 장치 신뢰 가정(MDI/DI), 네트워크 중계 및 제품 계층(QKD/KMS/PQC/인크립터)을 서로 다른 분류 축으로 분석한다. 제조사 비교는 브랜드 단위의 단순 목록이 아니라 제품명·세대별 실제 공개 기능을 기준으로 한다. 같은 업체에서도 BB84와 COW, DV와 CV, QKD 광학장비와 키 관리 소프트웨어의 역할이 다를 수 있다. 기업이 공식적으로 공개한 제품·연구 실증·향후 계획을 구분한다. 공개되지 않은 검출기 구조나 보안 모델을 특정 프로토콜로 단정하지 않으며, 구매·실증 상태 역시 발....... <img src="https://blogthumb.pstatic.net/MjAyNjEwMjhfMjkx/MDAxNzkzMTY5NTEyOTE0.ZD7d9pW-PsNVtjOV8tWLiUWElwNMyoMxYbQKFOL929Yg.FW8WKKZt8j0rRS-ZeKA63XuMM3keBxqY-ufHPJCHuJAg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Thu, 29 Oct 2026 09:00:00 +0900</pubDate>
                 <tag><![CDATA[QKD,BB84,DV,CV,MDI,DI]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[뉴스]]></category>
-                <title><![CDATA[영국 Quantum Leap과 우주 양자 로드맵]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224457341737?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224457341737</guid>
-                
-                <description><![CDATA[✅ £20억의 진실, 기술의 확장, 그리고 지연된 ProQure 2026년 3월 17일 영국 정부는 최대 £2 billion(20억 파운드)의 Quantum Leap 투자 패키지를 발표했다. 양자컴퓨터 공공조달, 양자 네트워킹, 양자 센싱·항법을 산업화하기 위한 계획이었다. 그리고 2026년 10월 27일에는 Quantum Technology Roadmap for Space가 발표됐다. 이번에는 위성 QKD, 우주용 원자시계, 양자센서, 미래 양자 네트워크가 등장했다. 그렇다면 10월에 별도의 £20억 우주 예산이 추가된 것일까? 아니면 기존 예산의 사용처가 달라진 것일까? 동시에 10월 1일부터 시작했어야 할 ProQure의 선정 결과는 왜 아직 공개되지 않았을까? 이번 글은 앞서 작성한 글을 바탕으로....... <img src="https://blogthumb.pstatic.net/MjAyNjEwMjlfMjQ5/MDAxNzkzMjE5Nzc2NDc4.n_b4aAoDz27QRWV_ztS683lMhb_QYsKoFidfT1Aa03wg.95zjZsnJ8NRhp6nBlbxWUGlLalEcKipb6SjPVADlLlcg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 29 Oct 2026 06:04:06 +0900</pubDate>
-                <tag><![CDATA[영국,Quantum,Technology,Roadmap,Space]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

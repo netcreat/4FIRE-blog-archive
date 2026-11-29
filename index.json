@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 824,
+  "totalArchivedPosts": 825,
   "posts": [
+    {
+      "date": "2026-11-29",
+      "published": "2026-11-29T13:04:48+11:00",
+      "title": "미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환",
+      "logNo": "224496726070",
+      "source": "https://blog.naver.com/4-fire/224496726070?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-11-29-224496726070.md",
+      "content_source": "naver_post",
+      "characters": 11412
+    },
     {
       "date": "2026-11-29",
       "published": "2026-11-29T10:01:10+11:00",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:41:53+00:00",
+  "generated_at": "2026-11-29T07:29:08+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 824,
+    "total": 825,
     "published": 124,
-    "missing": 700,
+    "missing": 701,
     "skip": 0,
     "check": 0
   },
@@ -34,15 +34,29 @@
     "days": 90,
     "start": "2026-08-31",
     "end": "2026-11-29",
-    "total": 157,
+    "total": 158,
     "published": 93,
-    "missing": 64,
+    "missing": 65,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-11-29",
+        "title": "미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환",
+        "logNo": "224496726070",
+        "url": "https://blog.naver.com/4-fire/224496726070?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-11-29-224496726070.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-11-29",

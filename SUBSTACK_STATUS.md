@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-11-28T23:41:53+00:00_
+_Automatically generated: 2026-11-29T07:29:08+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 824 | 124 | 700 | 0 | 0 |
-| Recent 90 days (2026-08-31 → 2026-11-29) | 157 | 93 | 64 | 0 | 0 |
+| All | 825 | 124 | 701 | 0 | 0 |
+| Recent 90 days (2026-08-31 → 2026-11-29) | 158 | 93 | 65 | 0 | 0 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
 | 2026-11-29 | [미국 증시 주간 브리핑(2026 W48) — AI 반등과 기술 주권 경쟁](posts/2026/2026-11-29-224496585234.md) | ❌ Missing | — | `224496585234` |
 | 2026-11-29 | [글로벌 경제 위험과 투자자가 추적해야 할 지표](posts/2026/2026-11-29-224496552194.md) | ❌ Missing | — | `224496552194` |
 | 2026-11-28 | [근육통의 이해 #01 – 어깨 뒤쪽이 아프다면? 소원근(Teres Minor)의 이해](posts/2026/2026-11-28-224496160303.md) | ❌ Missing | — | `224496160303` |
@@ -177,10 +178,11 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **700**
+Total missing: **701**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
 | 2026-11-29 | [미국 증시 주간 브리핑(2026 W48) — AI 반등과 기술 주권 경쟁](posts/2026/2026-11-29-224496585234.md) | ❌ Missing | — | `224496585234` |
 | 2026-11-29 | [글로벌 경제 위험과 투자자가 추적해야 할 지표](posts/2026/2026-11-29-224496552194.md) | ❌ Missing | — | `224496552194` |
 | 2026-11-28 | [근육통의 이해 #01 – 어깨 뒤쪽이 아프다면? 소원근(Teres Minor)의 이해](posts/2026/2026-11-28-224496160303.md) | ❌ Missing | — | `224496160303` |
@@ -889,10 +891,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 824 Naver posts</summary>
+<summary>Show all 825 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
 | 2026-11-29 | [미국 증시 주간 브리핑(2026 W48) — AI 반등과 기술 주권 경쟁](posts/2026/2026-11-29-224496585234.md) | ❌ Missing | — | `224496585234` |
 | 2026-11-29 | [글로벌 경제 위험과 투자자가 추적해야 할 지표](posts/2026/2026-11-29-224496552194.md) | ❌ Missing | — | `224496552194` |
 | 2026-11-28 | [근육통의 이해 #01 – 어깨 뒤쪽이 아프다면? 소원근(Teres Minor)의 이해](posts/2026/2026-11-28-224496160303.md) | ❌ Missing | — | `224496160303` |
