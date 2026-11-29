@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 825,
+  "totalArchivedPosts": 826,
   "posts": [
+    {
+      "date": "2026-11-29",
+      "published": "2026-11-29T19:30:00+11:00",
+      "title": "근육통의 이해 #02 – 날개죽지가 뻐근한데 어깨와 위팔까지 아프다면? 극하근(Infraspinatus)의 이해",
+      "logNo": "224496601541",
+      "source": "https://blog.naver.com/4-fire/224496601541?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-11-29-224496601541.md",
+      "content_source": "naver_post",
+      "characters": 20656
+    },
     {
       "date": "2026-11-29",
       "published": "2026-11-29T13:04:48+11:00",

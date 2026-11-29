@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-11-29T07:29:08+00:00_
+_Automatically generated: 2026-11-29T17:53:05+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,14 +14,15 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 825 | 124 | 701 | 0 | 0 |
-| Recent 90 days (2026-08-31 → 2026-11-29) | 158 | 93 | 65 | 0 | 0 |
+| All | 826 | 124 | 702 | 0 | 0 |
+| Recent 90 days (2026-08-31 → 2026-11-29) | 159 | 93 | 66 | 0 | 0 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
 | 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
+| 2026-11-29 | [근육통의 이해 #02 – 날개죽지가 뻐근한데 어깨와 위팔까지 아프다면? 극하근(Infraspinatus)의 이해](posts/2026/2026-11-29-224496601541.md) | ❌ Missing | — | `224496601541` |
 | 2026-11-29 | [미국 증시 주간 브리핑(2026 W48) — AI 반등과 기술 주권 경쟁](posts/2026/2026-11-29-224496585234.md) | ❌ Missing | — | `224496585234` |
 | 2026-11-29 | [글로벌 경제 위험과 투자자가 추적해야 할 지표](posts/2026/2026-11-29-224496552194.md) | ❌ Missing | — | `224496552194` |
 | 2026-11-28 | [근육통의 이해 #01 – 어깨 뒤쪽이 아프다면? 소원근(Teres Minor)의 이해](posts/2026/2026-11-28-224496160303.md) | ❌ Missing | — | `224496160303` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-11-14 | [IBM vs IonQ 2026–2033+ 로드맵 심층 비교](posts/2026/2026-11-14-224476241770.md) | ❌ Missing | — | `224476241770` |
 | 2026-11-13 | [IBM Nighthawk r3 전격 공개](posts/2026/2026-11-13-224475723315.md) | ❌ Missing | — | `224475723315` |
 | 2026-11-13 | [IBM의 520큐비트 발표 — 입문편](posts/2026/2026-11-13-224475720321.md) | ❌ Missing | — | `224475720321` |
-| 2026-11-11 | [IonQ PriorTilt 논문 심층 분석](posts/2026/2026-11-11-224473447121.md) | ❌ Missing | — | `224473447121` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).
