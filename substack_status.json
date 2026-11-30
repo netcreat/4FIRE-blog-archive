@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:17:59+00:00",
+  "generated_at": "2026-11-30T13:42:21+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,53 @@
     }
   },
   "summary": {
-    "total": 826,
+    "total": 828,
     "published": 124,
-    "missing": 702,
+    "missing": 704,
     "skip": 0,
     "check": 0
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-08-31",
-    "end": "2026-11-29",
-    "total": 159,
+    "start": "2026-09-01",
+    "end": "2026-11-30",
+    "total": 161,
     "published": 93,
-    "missing": 66,
+    "missing": 68,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-11-30",
+        "title": "2026년 12월 주요 투자 일정 — IonQ·양자·우주산업",
+        "logNo": "224498768444",
+        "url": "https://blog.naver.com/4-fire/224498768444?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-11-30-224498768444.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-11-30",
+        "title": "근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해",
+        "logNo": "224497238723",
+        "url": "https://blog.naver.com/4-fire/224497238723?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-11-30-224497238723.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-11-29",
