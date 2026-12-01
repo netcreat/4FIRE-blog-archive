@@ -2,26 +2,24 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-01T22:20:47+00:00_
+_Automatically generated: 2026-12-01T22:46:16+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
-> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
-
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 832 | 127 | 705 | 0 | 0 |
-| Recent 90 days (2026-09-03 → 2026-12-02) | 161 | 95 | 66 | 0 | 0 |
+| All | 832 | 125 | 704 | 0 | 3 |
+| Recent 90 days (2026-09-03 → 2026-12-02) | 161 | 93 | 65 | 0 | 3 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-02 | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](posts/2026/2026-12-02-224500695447.md) | ❌ Missing | — | `224500695447` |
+| 2026-12-02 | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](posts/2026/2026-12-02-224500695447.md) | ✅ Published | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](https://netcreat.substack.com/p/anthropic-pqc-2-q-day) | `224500695447` |
 | 2026-12-01 | [NATO 3.0과 튀르키예의 부상](posts/2026/2026-12-01-224499932709.md) | ✅ Published | [NATO 3.0과 튀르키예의 부상](https://netcreat.substack.com/p/nato-30) | `224499932709` |
 | 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
 | 2026-12-01 | [근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해](posts/2026/2026-12-01-224498798987.md) | ❌ Missing | — | `224498798987` |
