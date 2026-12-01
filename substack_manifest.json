@@ -1465,6 +1465,20 @@
           "format": "summary"
         }
       ]
+    },
+    "224500695447": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성",
+          "english_title": "Anthropic’s PQC Cryptanalysis — A Second Q-Day and the Need for Quantum Authentication",
+          "url": "https://netcreat.substack.com/p/anthropic-pqc-2-q-day",
+          "published_date": "2026-12-02",
+          "language": "ko",
+          "format": "summary"
+        }
+      ]
     }
   }
 }
