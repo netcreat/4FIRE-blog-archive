@@ -1419,6 +1419,20 @@
           "format": "summary"
         }
       ]
+    },
+    "224499191071": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?",
+          "english_title": "Europe’s Quantum Industry Strategy: Why IonQ Should Focus on Italy",
+          "url": "https://netcreat.substack.com/p/ionq-05f",
+          "published_date": "2026-12-01",
+          "language": "ko",
+          "format": "summary"
+        }
+      ]
     }
   }
 }
