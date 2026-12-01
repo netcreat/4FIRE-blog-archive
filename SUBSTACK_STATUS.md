@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-01T05:48:01+00:00_
+_Automatically generated: 2026-12-01T07:46:39+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,14 +10,15 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 829 | 125 | 704 | 0 | 0 |
-| Recent 90 days (2026-09-02 → 2026-12-01) | 161 | 94 | 67 | 0 | 0 |
+| All | 830 | 125 | 705 | 0 | 0 |
+| Recent 90 days (2026-09-02 → 2026-12-01) | 162 | 94 | 68 | 0 | 0 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
 | 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
+| 2026-12-01 | [근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해](posts/2026/2026-12-01-224498798987.md) | ❌ Missing | — | `224498798987` |
 | 2026-11-30 | [2026년 12월 주요 투자 일정 — IonQ·양자·우주산업](posts/2026/2026-11-30-224498768444.md) | ❌ Missing | — | `224498768444` |
 | 2026-11-30 | [근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해](posts/2026/2026-11-30-224497238723.md) | ❌ Missing | — | `224497238723` |
 | 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
@@ -181,10 +182,11 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **704**
+Total missing: **705**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-01 | [근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해](posts/2026/2026-12-01-224498798987.md) | ❌ Missing | — | `224498798987` |
 | 2026-11-30 | [2026년 12월 주요 투자 일정 — IonQ·양자·우주산업](posts/2026/2026-11-30-224498768444.md) | ❌ Missing | — | `224498768444` |
 | 2026-11-30 | [근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해](posts/2026/2026-11-30-224497238723.md) | ❌ Missing | — | `224497238723` |
 | 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
@@ -897,11 +899,12 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 829 Naver posts</summary>
+<summary>Show all 830 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
 | 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
+| 2026-12-01 | [근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해](posts/2026/2026-12-01-224498798987.md) | ❌ Missing | — | `224498798987` |
 | 2026-11-30 | [2026년 12월 주요 투자 일정 — IonQ·양자·우주산업](posts/2026/2026-11-30-224498768444.md) | ❌ Missing | — | `224498768444` |
 | 2026-11-30 | [근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해](posts/2026/2026-11-30-224497238723.md) | ❌ Missing | — | `224497238723` |
 | 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |

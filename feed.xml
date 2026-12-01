@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 01 Dec 2026 14:47:32 +0900</pubDate>
+            <pubDate>Tue, 01 Dec 2026 16:46:09 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[건강]]></category>
+                <title><![CDATA[근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224498798987?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224498798987</guid>
+                
+                <description><![CDATA[✅ 들어가며 이전 세 편에서는 어깨를 바깥으로 돌리는 소원근과 극하근, 팔을 들어 올리는 극상근을 살펴봤다. 이번에는 회전근개의 마지막 근육인 견갑하근(Subscapularis, 어깨밑근)을 알아본다. 어깨 앞쪽이 아프거나 바지 뒷주머니에 손을 넣고, 등을 씻거나 옷을 입을 때 불편하다면 어깨 내회전과 관절 안정화에 관여하는 구조를 살펴볼 필요가 있다. 필자는 의료 전문가가 아니다. 이 글은 개인적인 학습과 정보 공유 목적이며, 증상만으로 특정 근육을 진단하거나 무리하게 운동하지 않기를 권한다.  평소 이런 통증을 경험하는가? 어깨 앞쪽 깊은 곳이 뻐근하거나 팔을 몸 안쪽으로 돌릴 때 불편하다. 등 뒤로 손을 올리거나 셔츠....... <img src="https://blogthumb.pstatic.net/MjAyNjExMzBfOTIg/MDAxNzk2MDQwODY5NDM1.XWOKx63zT3-95Za5IqnASi-_D97NybCO1n-SYEmx4wEg.Qc7y2HT2etZPGpdHyMCU4v8B1JftftguLDuc58ecIV8g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 01 Dec 2026 16:00:00 +0900</pubDate>
+                <tag><![CDATA[건강의과학,근육통의이해,견갑하근,어깨밑근,회전근개,어깨통증,내회전,오십견,재활운동]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ PQC 탐지, CBOM, DPI, ERSPAN, Elisity 컨테이너 심층 분석 핵심 질문: 양자내성암호(PQC) 전환이 필요한 기업 자산을 찾으려면 네트워크 패킷을 수집해야 한다. Palo Alto Networks와 Zscaler는 자사 플랫폼을 통과하는 트래픽을 볼 수 있고, Forescout는 별도의 센서와 패킷 수집을 활용한다. 그렇다면 IonQ가 인수하기로 발표한 Elisity는 기존 스위치와 Virtual Edge(VE), ERSPAN만으로 탐지의 음영지역을 줄이면서 새로운 물리 하드웨어를 최소화할 수 있을까? 이번 글의 분석 범위: PQC 탐지 원리, TLS·SSH·VPN에서 실제로 식별할 수 있는 정보, SPAN/RSPAN/ERSPAN, Forescout·Palo Alto·Zscaler의 관측 범위, Elisity의 VEN·VE 구조, C....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDFfMTMy/MDAxNzkzNTEwMjU2NDI1.-j-vLUHWDSOuv963JKDwh7AUTnjNOb3ORfzoDnDZF4Mg.91ExVD9pNheNVMoPpVcZ5YUTRgnA9CDGl5_d5WGewSog.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 01 Nov 2026 16:32:19 +0900</pubDate>
                 <tag><![CDATA[IonQ,QSPM,PQC,CBOM]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[PQC 탐지, 스위치가 열쇠가 될까요?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224461135839?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224461135839</guid>
-                <description><![CDATA[✅ Elisity의 가능성 양자컴퓨터 시대를 대비하려면 먼저 어느 장비가 취약한 암호를 사용하는지 찾아야 합니다. 병원 전체를 돌며 오래된 자물쇠가 달린 방을 찾아내는 일과 비슷합니다. 이렇게 암호 사용 현황을 조사하고 교체 우선순위를 관리하는 것이 QSPM의 역할입니다. 다만 취약한 암호를 발견하는 것과 실제로 교체하는 것은 다른 작업입니다. ✅ 1. 기존 방식은 왜 사각지대가 생길까요? 정문 CCTV는 출입자를 잘 보여주지만 건물 안쪽 복도까지 볼 수는 없습니다. 네트워크 방화벽도 자신이 지켜보는 길을 지나가는 통신만 분석할 수 있습니다. Zscaler는 주로 자사 ZIA를 경유하는 인터넷·SaaS 트래픽을, Palo Alto는 자사 방화벽 등.......]]></description>
-                
-                <pubDate>Sun, 01 Nov 2026 15:12:45 +0900</pubDate>
-                <tag><![CDATA[PQC,Elisity,IonQ,ERSPAN]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

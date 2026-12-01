@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 829,
+  "totalArchivedPosts": 830,
   "posts": [
+    {
+      "date": "2026-12-01",
+      "published": "2026-12-01T18:00:00+11:00",
+      "title": "근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해",
+      "logNo": "224498798987",
+      "source": "https://blog.naver.com/4-fire/224498798987?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-01-224498798987.md",
+      "content_source": "naver_post",
+      "characters": 17096
+    },
     {
       "date": "2026-12-01",
       "published": "2026-12-01T09:04:54+11:00",

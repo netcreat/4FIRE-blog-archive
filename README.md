@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-01T05:48:01+00:00_
+_Automatically generated: 2026-12-01T07:46:39+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,14 +14,15 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 829 | 125 | 704 | 0 | 0 |
-| Recent 90 days (2026-09-02 → 2026-12-01) | 161 | 94 | 67 | 0 | 0 |
+| All | 830 | 125 | 705 | 0 | 0 |
+| Recent 90 days (2026-09-02 → 2026-12-01) | 162 | 94 | 68 | 0 | 0 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
 | 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
+| 2026-12-01 | [근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해](posts/2026/2026-12-01-224498798987.md) | ❌ Missing | — | `224498798987` |
 | 2026-11-30 | [2026년 12월 주요 투자 일정 — IonQ·양자·우주산업](posts/2026/2026-11-30-224498768444.md) | ❌ Missing | — | `224498768444` |
 | 2026-11-30 | [근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해](posts/2026/2026-11-30-224497238723.md) | ❌ Missing | — | `224497238723` |
 | 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-11-17 | [IonQ 2026년 3분기 기관투자자 13F 분석](posts/2026/2026-11-17-224480855724.md) | ❌ Missing | — | `224480855724` |
 | 2026-11-16 | [라우터 한 대가 아니라 장애 격리 실패가 남긴 질문](posts/2026/2026-11-16-224479524660.md) | ❌ Missing | — | `224479524660` |
 | 2026-11-14 | [IonQ 임원 보상은 적절한가? 연봉·성과급·RSU·PSU의 신·구 경영진 비교](posts/2026/2026-11-14-224477127723.md) | ❌ Missing | — | `224477127723` |
-| 2026-11-14 | [IonQ CFO·COO Inder Singh 퇴임](posts/2026/2026-11-14-224476946010.md) | ❌ Missing | — | `224476946010` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

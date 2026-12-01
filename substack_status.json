@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:48:01+00:00",
+  "generated_at": "2026-12-01T07:46:39+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 829,
+    "total": 830,
     "published": 125,
-    "missing": 704,
+    "missing": 705,
     "skip": 0,
     "check": 0
   },
@@ -34,9 +34,9 @@
     "days": 90,
     "start": "2026-09-02",
     "end": "2026-12-01",
-    "total": 161,
+    "total": 162,
     "published": 94,
-    "missing": 67,
+    "missing": 68,
     "skip": 0,
     "check": 0
   },
@@ -63,6 +63,20 @@
           "public_state": "unverified"
         }
       ],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-01",
+        "title": "근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해",
+        "logNo": "224498798987",
+        "url": "https://blog.naver.com/4-fire/224498798987?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-01-224498798987.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
       "reason": null
     },
     {
