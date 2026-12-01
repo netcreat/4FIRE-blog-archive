@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 01 Dec 2026 17:10:51 +0900</pubDate>
+            <pubDate>Wed, 02 Dec 2026 07:20:15 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224500695447?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224500695447</guid>
+                
+                <description><![CDATA[✅ 1. 우려했던 일이 현실화되기 시작했다 지난 11월 3일 작성한 양자보안 심화 (1) — RSA·ECC·PQC·AES: 전자서명, 키 설정, 데이터 암호화와 양자 내성의 제3절(그렇다면 왜 PQC가 필요하며, 미래에도 안전할까?)에서 이미 이 문제를 제기했다. PQC는 Quantum-Proof가 아니라 Quantum-Resistant다. 현재 알려진 공격에 견디도록 설계되었을 뿐, 미래의 새로운 알고리즘에 대한 절대적인 안전성이 증명된 것은 아니다. 당시에는 공격 비용이 점진적으로 줄어들면 파라미터를 높이고, 수학적 기반 자체가 취약해지면 다른 계열로 교체하는 두 가지 대응을 제시했다. HQC와 Crypto Agility의 필요성도 함께 설명했다. 이번 Anthropic 연구는 그 가....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfMTAy/MDAxNzk2MTYzMzY0MjQy.qy4MsmaufSKZEOMgs0vQ1qwwkw4_JFrQllgyv72OWtgg.vu7L9PcDiCzMAhArfxmCrGioXTVjVPA2a_StBZ84TP8g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 02 Dec 2026 07:19:24 +0900</pubDate>
+                <tag><![CDATA[Anthropic,Claude,PQC,양자내성암호,양자컴퓨팅,QDay,HQC,FrodoKEM,MLKEM,QKD,HEPUF,양자인증,CryptoAgility,IonQ,아이온큐]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 양자보안 심화 (1) — RSA·ECC·PQC·AES: 전자서명, 키 설정, 데이터 암호화와 양자 내성 앞선 개론편에서 “주요 암호 알고리즘을 전자서명·키 전달·데이터 암호화로 구분해 살펴보겠다”고 예고했다. 이번 1편에서는 그 약속대로 각 기술이 어떤 역할을 수행하고 양자컴퓨터에 얼마나 취약한지부터 살펴보겠다. 이번 편의 핵심: RSA는 키 전송과 서명에 쓰이는 비대칭 암호 계열이고, PQC는 단일 알고리즘이 아니라 키 설정·전자서명용 양자 내성 기술의 집합이다. AES는 대량의 실제 데이터를 보호하는 대칭키 암호이다. ✅ 1. 가장 먼저 구분해야 할 것: 키 설정·인증과 데이터 암호화 기술을 혼동하면 결론도 잘못된다. RSA/ECDHE와 ML-KE....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDJfNDUg/MDAxNzkzNjA3NDYwMTk3.ypFSqNnO48K5PS8Tt45OpkKaI7PNNDq-gVCH_MjwhJwg.AtkV9x7KhGwyZqiT5XjBUujrw_u6Zgj9q8lqwXltMBQg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 03 Nov 2026 07:00:00 +0900</pubDate>
                 <tag><![CDATA[양자보안,RSA,ECC,PQC,전자서명,키설정,암호화,양자내성]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[양자컴퓨터가 발전하면 모든 암호가 깨질까요? — 입문편]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224462391443?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224462391443</guid>
-                
-                <description><![CDATA[✅ AES·PQC·QKD와 키 관리 이야기 양자컴퓨터가 강력해지면 우리가 사용하는 암호는 언젠가 모두 무용지물이 될까요? 미래의 공격에 대비해 만든 PQC까지 깨질 수 있다면, 보안을 강화하는 일이 끝없는 반복처럼 느껴질 수 있습니다. 하지만 이 질문에는 먼저 알아야 할 구분이 있습니다. 데이터를 암호화하는 기술과, 그 데이터를 열 수 있는 비밀키를 안전하게 공유하는 기술은 서로 다릅니다. 이번 글에서는 복잡한 수학을 잠시 내려놓고, 자물쇠·열쇠·건물 출입통제라는 일상적인 비유로 양자 시대의 보안을 살펴보겠습니다. ✅ 1. AES는 자물쇠, RSA·PQC는 열쇠를 공유하는 방법입니다 중요한 문서를 금고에 넣는다고 생각해 보겠습니다. 금....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDJfODAg/MDAxNzkzNjAwNDExNzk4.gegQ8PY8jnIqU94aMPytAfsLD9OS03L6hKRti1Hu7f0g.FwBXob8384ybatSeMyqmpif-wr9vUmWFn7TJDR1Y-TIg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Mon, 02 Nov 2026 16:19:26 +0900</pubDate>
-                <tag><![CDATA[AES,PQC,QKD,RSA]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

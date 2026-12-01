@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:11:20+00:00",
+  "generated_at": "2026-12-01T22:20:47+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,39 @@
     }
   },
   "summary": {
-    "total": 831,
+    "total": 832,
     "published": 127,
-    "missing": 704,
+    "missing": 705,
     "skip": 0,
     "check": 0
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-02",
-    "end": "2026-12-01",
-    "total": 163,
-    "published": 96,
-    "missing": 67,
+    "start": "2026-09-03",
+    "end": "2026-12-02",
+    "total": 161,
+    "published": 95,
+    "missing": 66,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-02",
+        "title": "Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성",
+        "logNo": "224500695447",
+        "url": "https://blog.naver.com/4-fire/224500695447?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-02-224500695447.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-01",

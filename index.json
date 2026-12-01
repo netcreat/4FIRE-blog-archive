@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 831,
+  "totalArchivedPosts": 832,
   "posts": [
+    {
+      "date": "2026-12-02",
+      "published": "2026-12-02T09:19:24+11:00",
+      "title": "Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성",
+      "logNo": "224500695447",
+      "source": "https://blog.naver.com/4-fire/224500695447?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-02-224500695447.md",
+      "content_source": "naver_post",
+      "characters": 24775
+    },
     {
       "date": "2026-12-01",
       "published": "2026-12-01T18:45:24+11:00",
