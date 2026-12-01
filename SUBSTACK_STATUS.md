@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-11-30T13:42:21+00:00_
+_Automatically generated: 2026-12-01T01:12:00+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 828 | 124 | 704 | 0 | 0 |
-| Recent 90 days (2026-09-01 → 2026-11-30) | 161 | 93 | 68 | 0 | 0 |
+| All | 829 | 125 | 704 | 0 | 0 |
+| Recent 90 days (2026-09-02 → 2026-12-01) | 161 | 94 | 67 | 0 | 0 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
 | 2026-11-30 | [2026년 12월 주요 투자 일정 — IonQ·양자·우주산업](posts/2026/2026-11-30-224498768444.md) | ❌ Missing | — | `224498768444` |
 | 2026-11-30 | [근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해](posts/2026/2026-11-30-224497238723.md) | ❌ Missing | — | `224497238723` |
 | 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
@@ -177,7 +178,6 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-02 | [4억 km 통신의 난제와 MTN을 둘러싼 기업들 (1)](posts/2026/2026-09-02-224399032507.md) | ✅ Published | [The Challenges of 400 Million km Communications and the Companies Around MTN - Part 1](https://netcreat.substack.com/p/the-challenges-of-400-million-km) | `224399032507` |
 | 2026-09-02 | [NASA의 화성 통신망 MTN, Blue Origin은 정확히 무엇을 따냈나?](posts/2026/2026-09-02-224398697860.md) | ❌ Missing | — | `224398697860` |
 | 2026-09-02 | [왜 또 P450인가? QC Ware와 IonQ가 8큐비트로 신약개발의 난제를 건드린 이유](posts/2026/2026-09-02-224398257273.md) | ❌ Missing | — | `224398257273` |
-| 2026-09-01 | [IonQ가 만들려는 것은 더 이상 ‘한 대의 양자컴퓨터’가 아니다 - Mihir Bhaskar](posts/2026/2026-09-01-224397041821.md) | ❌ Missing | — | `224397041821` |
 
 ## Missing from Substack
 
@@ -897,10 +897,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 828 Naver posts</summary>
+<summary>Show all 829 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
 | 2026-11-30 | [2026년 12월 주요 투자 일정 — IonQ·양자·우주산업](posts/2026/2026-11-30-224498768444.md) | ❌ Missing | — | `224498768444` |
 | 2026-11-30 | [근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해](posts/2026/2026-11-30-224497238723.md) | ❌ Missing | — | `224497238723` |
 | 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |

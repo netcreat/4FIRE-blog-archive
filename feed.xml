@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Mon, 30 Nov 2026 22:41:49 +0900</pubDate>
+            <pubDate>Tue, 01 Dec 2026 10:11:29 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[EU Quantum Act와 IonQ Italia의 전략적 격상]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224499191071?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224499191071</guid>
+                
+                <description><![CDATA[✅ EU Quantum Act와 유럽 양자산업 전략 – 미국 기업의 숙제와 IonQ Italia의 전략적 격상 유럽은 2025년 Quantum Europe Strategy에 이어 2026년 11월 25일 Quantum Act 입법안을 발표했다. 연구개발에서 제조·인프라·조달·상용화까지 연결하는 종합 양자산업 전략이다. IonQ의 컴퓨팅·네트워킹·보안·센싱·파운드리 포트폴리오는 이러한 정책 방향과 상당 부분 일치한다. 그러나 미국 기업인 IonQ가 유럽의 전략적 산업 프로젝트와 공공조달에 참여하려면 기술력 이외에 지배구조, 공급망, 보안, 현지 산업화라는 숙제를 해결해야 한다. 이런 관점에서 9월 8일 Investor Day에 발표된 IonQ Italia와 Lutech의 협력, 그리고 10월 14일 ComoLake....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDFfMTIg/MDAxNzk2MDc0NTE5MzQ1.cRpeRlQNUQjjbdTy6yGwfURfmhFneaTDd4weNKjw9GMg.2ALTOq-6nzlBVbrmRwcIZmjZdheMbAZtwl7e6l4QM3Mg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 01 Dec 2026 07:04:54 +0900</pubDate>
+                <tag><![CDATA[IonQ,아이온큐,Lutech,IonQItalia,MarcoPistoia,QuantumComputing,QuantumAct,양자컴퓨터,양자산업,유럽양자법,HPC,ComoLake]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 
                 <pubDate>Sun, 01 Nov 2026 15:12:45 +0900</pubDate>
                 <tag><![CDATA[PQC,Elisity,IonQ,ERSPAN]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ의 Elisity 인수 평가 - 최최종]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224460878662?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224460878662</guid>
-                
-                <description><![CDATA[✅ IonQ의 Elisity 인수 $1.3B는 비싼가? Forescout 26년 역사·7대 기술·QSPM으로 재평가 사모펀드가 약 16억 달러에 인수한 기업과 IonQ가 최대 13억 달러에 인수하려는 기업을 비교한다. 2026년 10월 12일 IonQ는 마이크로세그멘테이션 전문기업 Elisity를 최대 13억 달러에 인수하겠다고 발표했다. 양자컴퓨터 기업이 네트워크 보안기업을 인수한다는 사실도 흥미롭지만, 더 중요한 질문은 가격이다. Elisity의 기본 인수대가 최대 13억 달러는 과연 비싼 금액인가? 이를 검증하기 위해 Zero Networks, Ordr, Illumio, Akamai Guardicore, Forescout 등을 비교했다. 그 과정에서 Forescout라는 기업이 특별히 눈에 들어왔다. Forescout는 오래....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDFfMTMz/MDAxNzkzNDk1MDE2OTAz.7Pxp4iGObiVITYwXKw_MNXGVvrMFvbSNj4-kXyZ7pg4g.dIW0yKMyGU8wfuAtQIPUwvBUyaahjwvjH91y0L-di_wg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sun, 01 Nov 2026 10:05:35 +0900</pubDate>
-                <tag><![CDATA[IonQ,QSPM,PQC,Elisity,Forescout]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

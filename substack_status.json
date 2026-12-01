@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:42:21+00:00",
+  "generated_at": "2026-12-01T01:12:00+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,47 @@
     }
   },
   "summary": {
-    "total": 828,
-    "published": 124,
+    "total": 829,
+    "published": 125,
     "missing": 704,
     "skip": 0,
     "check": 0
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-01",
-    "end": "2026-11-30",
+    "start": "2026-09-02",
+    "end": "2026-12-01",
     "total": 161,
-    "published": 93,
-    "missing": 68,
+    "published": 94,
+    "missing": 67,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-01",
+        "title": "EU Quantum Act와 IonQ Italia의 전략적 격상",
+        "logNo": "224499191071",
+        "url": "https://blog.naver.com/4-fire/224499191071?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-01-224499191071.md"
+      },
+      "status": "published",
+      "status_label": "✅ Published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?",
+          "url": "https://netcreat.substack.com/p/ionq-05f",
+          "published_date": "2026-12-01",
+          "part": null,
+          "public_state": "unverified"
+        }
+      ],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-11-30",
