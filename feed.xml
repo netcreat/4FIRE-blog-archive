@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 01 Dec 2026 16:46:09 +0900</pubDate>
+            <pubDate>Tue, 01 Dec 2026 16:48:04 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[NATO 3.0과 튀르키예의 부상]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224499932709?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224499932709</guid>
+                
+                <description><![CDATA[✅ 유럽 재무장이 양자·우준산업에 미치는 영향 2026년 11월 30일, 미국 국방장관 피트 헤그세스는 펜타곤에서 튀르키예 국방장관 야샤르 귈레르와 만나 NATO 3.0에서 튀르키예가 중요한 역할을 담당한다고 강조했다. 이번 발언은 단순한 양국 군사협력이 아니라, 유럽이 자체 재래식 방위에 더 많은 책임을 지고 방산 생산 및 첨단기술 조달을 확대하는 흐름 속에서 이해할 필요가 있다. 하지만 NATO는 이미 존재했던 시장이다. 투자자에게 중요한 것은 새로운 명칭이 아니라 미국의 부담 이전이 실제 추가 인프라와 조달 수요로 연결되는가 하는 문제다. 이 글은 2026년 12월 1일 기준 공개 자료와 정책을 바탕으로 분석한다. 확정된 사업과 잠....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDFfMTUy/MDAxNzk2MTEwNjA3OTQx.pMfCSV7tj4V7sVaZxq9N4ZaaqB-5E3csXVwAGkS08xsg.im1Fa7_oTndrWBPAa4L3XMgXNr80zk9f8JZGWYBUUcMg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 01 Dec 2026 16:45:24 +0900</pubDate>
+                <tag><![CDATA[NATO,NATO3_0,튀르키예,유럽재무장,방위산업,아이온큐,IonQ,RocketLab,SpaceX,Elisity,PQC,QKD,ZeroTrust,양자컴퓨팅,양자보안,우주산업,STARLIFT,HALO,IRIS2]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ AES·PQC·QKD와 키 관리 이야기 양자컴퓨터가 강력해지면 우리가 사용하는 암호는 언젠가 모두 무용지물이 될까요? 미래의 공격에 대비해 만든 PQC까지 깨질 수 있다면, 보안을 강화하는 일이 끝없는 반복처럼 느껴질 수 있습니다. 하지만 이 질문에는 먼저 알아야 할 구분이 있습니다. 데이터를 암호화하는 기술과, 그 데이터를 열 수 있는 비밀키를 안전하게 공유하는 기술은 서로 다릅니다. 이번 글에서는 복잡한 수학을 잠시 내려놓고, 자물쇠·열쇠·건물 출입통제라는 일상적인 비유로 양자 시대의 보안을 살펴보겠습니다. ✅ 1. AES는 자물쇠, RSA·PQC는 열쇠를 공유하는 방법입니다 중요한 문서를 금고에 넣는다고 생각해 보겠습니다. 금....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDJfODAg/MDAxNzkzNjAwNDExNzk4.gegQ8PY8jnIqU94aMPytAfsLD9OS03L6hKRti1Hu7f0g.FwBXob8384ybatSeMyqmpif-wr9vUmWFn7TJDR1Y-TIg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Mon, 02 Nov 2026 16:19:26 +0900</pubDate>
                 <tag><![CDATA[AES,PQC,QKD,RSA]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[QSPM의 진짜 기술적 경쟁력은 탐지 센서가 아니라 배포 구조에 있는가?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224461209664?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224461209664</guid>
-                
-                <description><![CDATA[✅ PQC 탐지, CBOM, DPI, ERSPAN, Elisity 컨테이너 심층 분석 핵심 질문: 양자내성암호(PQC) 전환이 필요한 기업 자산을 찾으려면 네트워크 패킷을 수집해야 한다. Palo Alto Networks와 Zscaler는 자사 플랫폼을 통과하는 트래픽을 볼 수 있고, Forescout는 별도의 센서와 패킷 수집을 활용한다. 그렇다면 IonQ가 인수하기로 발표한 Elisity는 기존 스위치와 Virtual Edge(VE), ERSPAN만으로 탐지의 음영지역을 줄이면서 새로운 물리 하드웨어를 최소화할 수 있을까? 이번 글의 분석 범위: PQC 탐지 원리, TLS·SSH·VPN에서 실제로 식별할 수 있는 정보, SPAN/RSPAN/ERSPAN, Forescout·Palo Alto·Zscaler의 관측 범위, Elisity의 VEN·VE 구조, C....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDFfMTMy/MDAxNzkzNTEwMjU2NDI1.-j-vLUHWDSOuv963JKDwh7AUTnjNOb3ORfzoDnDZF4Mg.91ExVD9pNheNVMoPpVcZ5YUTRgnA9CDGl5_d5WGewSog.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sun, 01 Nov 2026 16:32:19 +0900</pubDate>
-                <tag><![CDATA[IonQ,QSPM,PQC,CBOM]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

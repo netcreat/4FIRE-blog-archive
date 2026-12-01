@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 830,
+  "totalArchivedPosts": 831,
   "posts": [
+    {
+      "date": "2026-12-01",
+      "published": "2026-12-01T18:45:24+11:00",
+      "title": "NATO 3.0과 튀르키예의 부상",
+      "logNo": "224499932709",
+      "source": "https://blog.naver.com/4-fire/224499932709?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-01-224499932709.md",
+      "content_source": "naver_post",
+      "characters": 27899
+    },
     {
       "date": "2026-12-01",
       "published": "2026-12-01T18:00:00+11:00",

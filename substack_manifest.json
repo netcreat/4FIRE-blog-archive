@@ -1433,6 +1433,24 @@
           "format": "summary"
         }
       ]
+    },
+    "224495834704": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "AI와 양자컴퓨팅이 발전할수록 강해지는 기업, 시놉시스(SNPS)",
+          "url": "https://netcreat.substack.com/p/ai-snps",
+          "published_date": "2026-11-28"
+        }
+      ],
+      "auto_match": {
+        "method": "direct_naver_logNo",
+        "score": 10000,
+        "matched_at": "2026-12-01T07:48:18+00:00",
+        "shared_urls": [],
+        "shared_identifiers": []
+      }
     }
   }
 }
