@@ -1451,6 +1451,20 @@
         "shared_urls": [],
         "shared_identifiers": []
       }
+    },
+    "224499932709": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "NATO 3.0과 튀르키예의 부상",
+          "english_title": "NATO 3.0 and the Rise of Türkiye",
+          "url": "https://netcreat.substack.com/p/nato-30",
+          "published_date": "2026-12-01",
+          "language": "ko",
+          "format": "summary"
+        }
+      ]
     }
   }
 }
