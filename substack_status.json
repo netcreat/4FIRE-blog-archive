@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:46:16+00:00",
+  "generated_at": "2026-12-02T02:32:44+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -27,9 +27,9 @@
     }
   },
   "summary": {
-    "total": 832,
+    "total": 834,
     "published": 125,
-    "missing": 704,
+    "missing": 706,
     "skip": 0,
     "check": 3
   },
@@ -37,9 +37,9 @@
     "days": 90,
     "start": "2026-09-03",
     "end": "2026-12-02",
-    "total": 161,
+    "total": 163,
     "published": 93,
-    "missing": 65,
+    "missing": 67,
     "skip": 0,
     "check": 3
   },
@@ -72,6 +72,34 @@
     }
   ],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-02",
+        "title": "AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?",
+        "logNo": "224500974611",
+        "url": "https://blog.naver.com/4-fire/224500974611?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-02-224500974611.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-02",
+        "title": "미국 증시 월간 브리핑 (2026년 11월) — AI 성장과 자본 효율성의 시험대",
+        "logNo": "224500762809",
+        "url": "https://blog.naver.com/4-fire/224500762809?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-02-224500762809.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-02",

@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-01T22:46:16+00:00_
+_Automatically generated: 2026-12-02T02:32:44+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -8,13 +8,15 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 832 | 125 | 704 | 0 | 3 |
-| Recent 90 days (2026-09-03 → 2026-12-02) | 161 | 93 | 65 | 0 | 3 |
+| All | 834 | 125 | 706 | 0 | 3 |
+| Recent 90 days (2026-09-03 → 2026-12-02) | 163 | 93 | 67 | 0 | 3 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
+| 2026-12-02 | [미국 증시 월간 브리핑 (2026년 11월) — AI 성장과 자본 효율성의 시험대](posts/2026/2026-12-02-224500762809.md) | ❌ Missing | — | `224500762809` |
 | 2026-12-02 | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](posts/2026/2026-12-02-224500695447.md) | ✅ Published | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](https://netcreat.substack.com/p/anthropic-pqc-2-q-day) | `224500695447` |
 | 2026-12-01 | [NATO 3.0과 튀르키예의 부상](posts/2026/2026-12-01-224499932709.md) | ✅ Published | [NATO 3.0과 튀르키예의 부상](https://netcreat.substack.com/p/nato-30) | `224499932709` |
 | 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
@@ -179,10 +181,12 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **704**
+Total missing: **706**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
+| 2026-12-02 | [미국 증시 월간 브리핑 (2026년 11월) — AI 성장과 자본 효율성의 시험대](posts/2026/2026-12-02-224500762809.md) | ❌ Missing | — | `224500762809` |
 | 2026-12-01 | [근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해](posts/2026/2026-12-01-224498798987.md) | ❌ Missing | — | `224498798987` |
 | 2026-11-30 | [2026년 12월 주요 투자 일정 — IonQ·양자·우주산업](posts/2026/2026-11-30-224498768444.md) | ❌ Missing | — | `224498768444` |
 | 2026-11-30 | [근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해](posts/2026/2026-11-30-224497238723.md) | ❌ Missing | — | `224497238723` |
@@ -903,10 +907,12 @@ These are public Substack posts that exist in the sitemap but are not referenced
 ## Full Naver archive
 
 <details>
-<summary>Show all 832 Naver posts</summary>
+<summary>Show all 834 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
+| 2026-12-02 | [미국 증시 월간 브리핑 (2026년 11월) — AI 성장과 자본 효율성의 시험대](posts/2026/2026-12-02-224500762809.md) | ❌ Missing | — | `224500762809` |
 | 2026-12-02 | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](posts/2026/2026-12-02-224500695447.md) | ✅ Published | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](https://netcreat.substack.com/p/anthropic-pqc-2-q-day) | `224500695447` |
 | 2026-12-01 | [NATO 3.0과 튀르키예의 부상](posts/2026/2026-12-01-224499932709.md) | ✅ Published | [NATO 3.0과 튀르키예의 부상](https://netcreat.substack.com/p/nato-30) | `224499932709` |
 | 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
