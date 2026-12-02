@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Wed, 02 Dec 2026 11:32:29 +0900</pubDate>
+            <pubDate>Wed, 02 Dec 2026 21:07:14 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IonQ와 미국 국립연구소의 양자물질 연구]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224501737970?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224501737970</guid>
+                
+                <description><![CDATA[✅ QSC는 왜 All-to-All에 주목하는가? 2026년 12월 1일 IonQ는 미국 오크리지 국립연구소(ORNL), 로스앨러모스 국립연구소(LANL)와 수행한 응집물질물리학 연구를 소개했다. 원 논문은 10월 2일 공개된 프리프린트다. 이번 연구는 36큐비트 Forte Enterprise로 자성물질의 스핀 동역학을 재현한 실험이다. 하지만 더 주목할 것은 두 국립연구소가 왜 IonQ를 활용했고 앞으로 어떤 문제를 풀려 하는가이다. 나의 핵심 가설은 QSC가 더 복잡한 상호작용을 가진 물질 연구를 위해 이온트랩의 유연한 연결성을 검증하고 있을 가능성이다. IBM을 대체하기로 결정했다는 뜻은 아니다. 논문의 결론과 기존 IBM 협력, QSC의 공식 전략을 함께 검토한다. ....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfMjky/MDAxNzk2MjA5NDM0Mjc5.pL4sHMTKeLhUWj6xVEzwQxUdskTdq4Fw8114BQnMUHEg.bs8vRgdGCl7YslGeG70O4xzeoDBH-Zbvz9-2gkYXA80g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 02 Dec 2026 21:05:39 +0900</pubDate>
+                <tag><![CDATA[IonQ,아이온큐,QuantumScienceCenter,QSC,ORNL,LANL,DOE,양자컴퓨터,응집물질물리학,AllToAll,양자시뮬레이션,양자오류정정,Superion,QHPC,IBM]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[건강]]></category>
+                <title><![CDATA[근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224501075829?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224501075829</guid>
+                
+                <description><![CDATA[✅ 들어가며 앞선 네 편에서는 소원근(Teres Minor), 극하근(Infraspinatus), 극상근(Supraspinatus), 견갑하근(Subscapularis)을 하나씩 살펴봤다. 이제 각각의 근육을 따로 보는 것에서 벗어나 이들이 어떻게 하나의 시스템으로 작동하는지 알아보고자 한다. 어깨가 아프면 근육이 뭉쳤다고 생각하기 쉽다. 그러나 실제로는 근육 자체의 문제, 힘줄의 문제, 관절낭의 문제, 신경의 문제 등이 비슷한 증상을 만들 수 있다. 특히 회전근개 힘줄이 파열됐다는 말을 들으면 무조건 수술해야 하는지, 운동만으로 회복될 수 있는지 궁금해진다. 이번 글에서는 통증과 기능의 회복, 조직의 구조적 회복을 구분해 살펴본다. 필자는 의료 전문가가 아니....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfMjcx/MDAxNzk2MTc5ODE2NDgz.fxq3yEs17CQqQOSsrVUPggHXok5qHX1L8EVhdcJXMdQg.GAv8opiIEIpgh2uFiCoDTOLlDGhxpWNS5AjvSURVJ4wg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 02 Dec 2026 16:00:00 +0900</pubDate>
+                <tag><![CDATA[건강한부자되기,건강의과학,근육통의이해,회전근개,소원근,극하근,극상근,견갑하근,어깨통증,회전근개파열,오십견,재활운동,예방운동]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -123,7 +151,7 @@
 
             <item>
                 <author>4-fire</author>
-                <category><![CDATA[Investing]]></category>
+                <category><![CDATA[건강]]></category>
                 <title><![CDATA[근육통의 이해 #03 – 팔을 옆으로 들어 올릴 때 어깨가 아프다면? 극상근(Supraspinatus)의 이해]]></title>
                 <link><![CDATA[https://blog.naver.com/4-fire/224497238723?fromRss=true&trackingCode=rss]]></link>
                 <guid>https://blog.naver.com/4-fire/224497238723</guid>
@@ -691,34 +719,6 @@
                 <description><![CDATA[✅ 양자보안 심화 (3) — Zero Trust와 마이크로세그멘테이션: 암호를 풀지 않고도 침해한다 아무리 강한 AES-256과 PQC를 적용하더라도 공격자가 정상적인 사용자 계정을 탈취하거나 이미 감염된 서버에 접근하면 암호를 해독할 필요가 없다. 이번 편에서는 암호화와 별도로 Zero Trust·마이크로세그멘테이션·EDR·NDR 등이 필요한 이유를 실제 네트워크 동작 관점에서 살펴보겠다. ✅ 1. 공격자는 암호를 풀지 않고도 데이터를 훔칠 수 있다 병원 네트워크를 예로 들어 보겠다. 모든 통신을 ML-KEM과 AES-256으로 보호했더라도 직원 계정이 탈취되거나 애플리케이션 서버가 감염되면 공격자는 합법적인 권한을 흉내 내 평문 환자정보를 요청할 수....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDNfODYg/MDAxNzkzNzAzMDE2Nzkx.KkNkQM_ACWLct3s85wAyHmUO8_zjOZeHuqcyV5FKDl0g.XMrs1EYhbB864ZRB5KgDnwWmA23yuJp5kfgMJTohzgAg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Thu, 05 Nov 2026 06:10:00 +0900</pubDate>
                 <tag><![CDATA[양자보안,ZeroTrust,MicroSegmentation]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[EQC는 레이저를 줄였는데, 왜 SP90 광도파로 손실이 중요할까?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224464875535?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224464875535</guid>
-                
-                <description><![CDATA[✅ Superion 256에서 10K까지 IonQ의 새로운 Superion QPU는 EQC(Electronic Qubit Control)로 양자 게이트를 전자적으로 구동한다. 그렇다면 레이저와 광도파로는 더 이상 필요하지 않을까? 그렇지 않다. 양자 게이트를 제어하는 것과 이온을 냉각·초기화·판독하고 광자를 전달하는 것은 서로 다른 문제다. EQC가 전자를 담당하더라도 후자의 광학 기능은 남는다. SkyWater는 SP90에서 493nm·650nm·1762nm 파장의 SiN 광도파로 손실을 공개했다. 특히 493nm의 1.56dB/cm라는 수치는 눈에 띈다. 다만 이 수치가 Superion 256의 실제 게이트 충실도 저하를 의미하지는 않는다. 이 글은 공식 발표, 특허, 학술 실험, 계산에 기반한 시나리오를 구분....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDRfMjMx/MDAxNzkzNzc2OTU4NjEx.PLhH6L0jmAeWSzNt8zHjjHG7A0djDoRqWkh7OCgDRM0g.41wsBWV_qL4fS8hIJtW-voP691rC61Y8FfRkR5GTGrEg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 04 Nov 2026 16:46:11 +0900</pubDate>
-                <tag><![CDATA[IonQ,SP90,광도파로,손실률]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[CHOGM 2026과 IonQ]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224464700618?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224464700618</guid>
-                
-                <description><![CDATA[✅ 영연방 정상회의, FormationQ, 그리고 양자 산업의 경제적 기회 작성 기준: 2026년 11월 4일. CHOGM 2026 및 Commonwealth Business Forum(CBF) 공식 자료, Cambridge·King’s Foundation·IonQ 발표, 미국 SEC 신고서를 토대로 분석한다. 이 글은 ① 공식 확인 사실 ② 합리적인 사업 시나리오 ③ 계약 및 매출 미확인 사항을 구분한다. 행사가 끝나더라도 즉시 IonQ 계약이 체결된 것으로 해석해서는 안 된다. ✅ 1. CHOGM과 CBF는 무슨 행사인가? CHOGM(Commonwealth Heads of Government Meeting)은 영연방 56개 회원국이 2년마다 개최하는 정부수반회의다. 2026년 11월 1~4일 앤티가 바부다 세인트존스에서 열렸다. CBF(Commonwealth Busi....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDRfNjYg/MDAxNzkzNzcwNTU0NjI3.S2WKCnx1OM9rapqM9NuYa6pvjM05gsjywpIcQ9yFK_wg.nOcmsZ2jErzOwG5sB4LlFd7ritoK8xOKmrdUJmvefgsg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 04 Nov 2026 14:31:09 +0900</pubDate>
-                <tag><![CDATA[IonQ,CHOGM,FormationQ,CBF]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

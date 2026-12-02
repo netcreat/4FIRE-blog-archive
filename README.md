@@ -2,23 +2,27 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-02T02:32:44+00:00_
+_Automatically generated: 2026-12-02T12:07:47+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
+> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
+
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 834 | 125 | 706 | 0 | 3 |
-| Recent 90 days (2026-09-03 → 2026-12-02) | 163 | 93 | 67 | 0 | 3 |
+| All | 836 | 128 | 708 | 0 | 0 |
+| Recent 90 days (2026-09-03 → 2026-12-02) | 165 | 96 | 69 | 0 | 0 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-02 | [IonQ와 미국 국립연구소의 양자물질 연구](posts/2026/2026-12-02-224501737970.md) | ❌ Missing | — | `224501737970` |
+| 2026-12-02 | [근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해](posts/2026/2026-12-02-224501075829.md) | ❌ Missing | — | `224501075829` |
 | 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
 | 2026-12-02 | [미국 증시 월간 브리핑 (2026년 11월) — AI 성장과 자본 효율성의 시험대](posts/2026/2026-12-02-224500762809.md) | ❌ Missing | — | `224500762809` |
 | 2026-12-02 | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](posts/2026/2026-12-02-224500695447.md) | ✅ Published | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](https://netcreat.substack.com/p/anthropic-pqc-2-q-day) | `224500695447` |
@@ -47,7 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-11-20 | [NVIDIA, Slurm에 QPU를 편입하다 — 그 이면에 담긴 두 가지 의미](posts/2026/2026-11-20-224484048655.md) | ✅ Published | [양자컴퓨터도 이제 슈퍼컴퓨터의 일부가 됩니다 — NVIDIA 발표의 두 가지 의미](https://netcreat.substack.com/p/nvidia) | `224484048655` |
 | 2026-11-19 | [AI 모델을 반도체로 만드는 시대, AMD는 무엇을 노리는가?](posts/2026/2026-11-19-224483933214.md) | ❌ Missing | — | `224483933214` |
 | 2026-11-19 | [IonQ의 국제 양자보안망 전략](posts/2026/2026-11-19-224483612297.md) | ❌ Missing | — | `224483612297` |
-| 2026-11-19 | [IonQ, 미국 국가안보의 핵심 인물들을 모으다](posts/2026/2026-11-19-224483141600.md) | ❌ Missing | — | `224483141600` |
-| 2026-11-18 | [IONQ 주가를 움직이는 것은 무엇인가](posts/2026/2026-11-18-224481483550.md) | ❌ Missing | — | `224481483550` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).
