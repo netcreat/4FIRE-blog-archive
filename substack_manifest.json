@@ -1479,6 +1479,20 @@
           "format": "summary"
         }
       ]
+    },
+    "224503129810": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "AI가 발전할수록 반도체 기업의 해자는 무너지는가?",
+          "english_title": "Will AI Erode the Moats of Semiconductor Companies as It Advances?",
+          "url": "https://netcreat.substack.com/p/ai-282",
+          "published_date": "2026-12-04",
+          "language": "ko",
+          "format": "summary"
+        }
+      ]
     }
   }
 }
