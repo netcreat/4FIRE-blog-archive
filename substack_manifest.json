@@ -1493,6 +1493,20 @@
           "format": "summary"
         }
       ]
+    },
+    "224501737970": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IonQ와 미국 국립연구소의 양자물질 연구",
+          "english_title": "IonQ and the U.S. National Laboratories’ Quantum Materials Research",
+          "url": "https://netcreat.substack.com/p/ibm-ionq-36",
+          "published_date": "2026-12-03",
+          "language": "ko",
+          "format": "summary"
+        }
+      ]
     }
   }
 }
