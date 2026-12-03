@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-03T11:45:23+00:00_
+_Automatically generated: 2026-12-03T20:31:24+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,14 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 839 | 128 | 711 | 0 | 0 |
-| Recent 90 days (2026-09-04 → 2026-12-03) | 164 | 94 | 70 | 0 | 0 |
+| All | 839 | 129 | 710 | 0 | 0 |
+| Recent 90 days (2026-09-04 → 2026-12-03) | 164 | 95 | 69 | 0 | 0 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ❌ Missing | — | `224503129810` |
+| 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ✅ Published | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](https://netcreat.substack.com/p/ai-282) | `224503129810` |
 | 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
 | 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |
 | 2026-12-02 | [IonQ와 미국 국립연구소의 양자물질 연구](posts/2026/2026-12-02-224501737970.md) | ❌ Missing | — | `224501737970` |
