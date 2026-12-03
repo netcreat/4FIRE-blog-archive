@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:31:24+00:00",
+  "generated_at": "2026-12-03T20:33:09+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -25,8 +25,8 @@
   },
   "summary": {
     "total": 839,
-    "published": 129,
-    "missing": 710,
+    "published": 130,
+    "missing": 709,
     "skip": 0,
     "check": 0
   },
@@ -35,8 +35,8 @@
     "start": "2026-09-04",
     "end": "2026-12-03",
     "total": 164,
-    "published": 95,
-    "missing": 69,
+    "published": 96,
+    "missing": 68,
     "skip": 0,
     "check": 0
   },
@@ -101,10 +101,18 @@
         "url": "https://blog.naver.com/4-fire/224501737970?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-12-02-224501737970.md"
       },
-      "status": "missing",
-      "status_label": "❌ Missing",
-      "relationship": null,
-      "substack": [],
+      "status": "published",
+      "status_label": "✅ Published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IonQ와 미국 국립연구소의 양자물질 연구",
+          "url": "https://netcreat.substack.com/p/ibm-ionq-36",
+          "published_date": "2026-12-03",
+          "part": null,
+          "public_state": "unverified"
+        }
+      ],
       "reason": null
     },
     {
