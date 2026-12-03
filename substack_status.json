@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:19:09+00:00",
+  "generated_at": "2026-12-03T11:45:23+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,67 @@
     }
   },
   "summary": {
-    "total": 836,
+    "total": 839,
     "published": 128,
-    "missing": 708,
+    "missing": 711,
     "skip": 0,
     "check": 0
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-03",
-    "end": "2026-12-02",
-    "total": 165,
-    "published": 96,
-    "missing": 69,
+    "start": "2026-09-04",
+    "end": "2026-12-03",
+    "total": 164,
+    "published": 94,
+    "missing": 70,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-03",
+        "title": "AI가 발전할수록 반도체 기업의 해자는 무너지는가?",
+        "logNo": "224503129810",
+        "url": "https://blog.naver.com/4-fire/224503129810?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-03-224503129810.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-03",
+        "title": "근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해",
+        "logNo": "224502768972",
+        "url": "https://blog.naver.com/4-fire/224502768972?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-03-224502768972.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-03",
+        "title": "금, 장기금리, 비트코인 그리고 투자자의 대응 전략",
+        "logNo": "224502726915",
+        "url": "https://blog.naver.com/4-fire/224502726915?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-03-224502726915.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-02",

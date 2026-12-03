@@ -2,8 +2,38 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 836,
+  "totalArchivedPosts": 839,
   "posts": [
+    {
+      "date": "2026-12-03",
+      "published": "2026-12-03T22:42:46+11:00",
+      "title": "AI가 발전할수록 반도체 기업의 해자는 무너지는가?",
+      "logNo": "224503129810",
+      "source": "https://blog.naver.com/4-fire/224503129810?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-03-224503129810.md",
+      "content_source": "naver_post",
+      "characters": 31611
+    },
+    {
+      "date": "2026-12-03",
+      "published": "2026-12-03T18:00:00+11:00",
+      "title": "근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해",
+      "logNo": "224502768972",
+      "source": "https://blog.naver.com/4-fire/224502768972?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-03-224502768972.md",
+      "content_source": "naver_post",
+      "characters": 23369
+    },
+    {
+      "date": "2026-12-03",
+      "published": "2026-12-03T17:20:39+11:00",
+      "title": "금, 장기금리, 비트코인 그리고 투자자의 대응 전략",
+      "logNo": "224502726915",
+      "source": "https://blog.naver.com/4-fire/224502726915?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-03-224502726915.md",
+      "content_source": "naver_post",
+      "characters": 18153
+    },
     {
       "date": "2026-12-02",
       "published": "2026-12-02T23:05:39+11:00",

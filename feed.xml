@@ -21,7 +21,49 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Thu, 03 Dec 2026 11:18:40 +0900</pubDate>
+            <pubDate>Thu, 03 Dec 2026 20:44:48 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[Computing]]></category>
+                <title><![CDATA[AI가 발전할수록 반도체 기업의 해자는 무너지는가?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224503129810?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224503129810</guid>
+                
+                <description><![CDATA[✅ AI가 발전할수록 반도체 기업의 해자는 무너지는가?  NUVACORE, Claude, CUDA 그리고 SALP — 2026년 12월 3일 기준 11월 30일, 아직 첫 CPU의 독립 성능도 입증하지 않은 고성능 CPU 스타트업 NUVACORE가 2억 달러 이상의 투자 유치와 22억 달러 이상의 기업가치를 발표했다. 무엇이 투자자들의 관심을 끌었을까? 필자가 특히 주목한 것은 특정 ISA를 먼저 고르는 대신 CPU의 핵심 코어 설계부터 구축한다는 Core First 전략이다. 이 접근법을 살펴보다 보면 서로 다른 플랫폼 사이의 종속성을 줄이는 문제가 CPU 내부 설계에만 국한되지 않는다는 것을 알 수 있다. CPU의 설계 재사용에서 출발해 리사 수의 인터뷰에 등장하는 GPU 소프....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDNfNDIg/MDAxNzk2Mjk3Mzk3ODM5.LXiB_OLfMboDy9mWBAPYDfbuJZyqiP7DUayVU2oOAEsg._BXoWQHDfym1luTrXDIVuZWfGosk264wCKeBVFGlzegg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 03 Dec 2026 20:42:46 +0900</pubDate>
+                <tag><![CDATA[NUVACORE,WarpCore,CoreFirst,Anthropic,Claude,AMD,NVIDIA,CUDA,ROCm,ISA,CPU,GPU,RISCV,ARM,x86,AI에이전트,SALP,레오폴드,HBM,반도체,기술적해자,RSI,SkyWater,IonQ,Synopsys,PhysicalRSI]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자전략]]></category>
+                <title><![CDATA[근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224502768972?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224502768972</guid>
+                
+                <description><![CDATA[✅ 들어가며 앞선 다섯 편에서는 소원근, 극하근, 극상근, 견갑하근과 회전근개(Rotator Cuff)의 작동 원리 및 힘줄 손상을 살펴봤다. 그런데 어깨가 아픈 것에 더해 스스로 팔을 움직이기 어렵고, 다른 사람이 움직여 주어도 관절이 잘 움직이지 않는다면 어떨까? 근육이나 힘줄뿐 아니라 관절낭(Joint Capsule)의 문제도 고려해야 한다. 이번 글은 오십견의 발생 원리, 회전근개 질환과의 감별, 회복 단계, 운동과 치료법을 중심으로 살펴본다. 필자는 의료 전문가가 아니다. 이 글은 개인적인 학습과 정보 공유를 위한 글이며, 진단이나 개별 치료 처방을 대신하지 않는다. 증상이 심하거나 지속되면 의료 전문가에게 진료받기를 권한다. ....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDNfNzUg/MDAxNzk2Mjc5MzMxNTYy.WZM-tEU1mYlUjmSonLPHTVXHM2LGPamXyb5WiEd6Jr8g.40ROK4JB6XgQQeEQB_eYZRyKvLby1PnXK836wc5mXlUg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 03 Dec 2026 16:00:00 +0900</pubDate>
+                <tag><![CDATA[건강한부자되기,건강의과학,근육통의이해,오십견,유착성관절낭염,FrozenShoulder,회전근개,어깨통증,관절낭,재활운동,당뇨병]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자전략]]></category>
+                <title><![CDATA[금, 장기금리, 비트코인 그리고 투자자의 대응 전략]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224502726915?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224502726915</guid>
+                
+                <description><![CDATA[✅ 중국은 왜 미국 국채를 줄이고 금을 사는가 2026년 12월 3일 기준. 중국은 미국 국채 보유량을 줄이는 동시에 중앙은행의 금 보유량을 늘리고 있다. 그런데 금과 비트코인은 최근 약세를 보였고 미국 장기금리는 높은 수준에 머물고 있다. 이 현상을 이해하려면 국채 수요 감소 → 장기금리 → 실질금리·달러 → 자산가격이라는 경로와, 중앙은행의 실물 금 매입이라는 별도의 경로를 함께 봐야 한다.쏟 이 글은 관측된 사실과 경제적 전달 경로, 향후 가설을 구분한다. 중국이 최근 금리 상승이나 금·비트코인 하락의 주범이라는 주장은 확인된 사실이 아니다. ✅ 1. 실제로 중국은 얼마나 미국 국채를 줄였나? 미국 재무부 TIC의 2026년 9월....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDNfMTc1/MDAxNzk2MjU5MDUzOTg0.-Hyd6APND9Zk5xFbzqvugvev-INn4gpBrC2dtBiIJdAg.Ga_uydOkBMOgg5wOHOkgY7cssSGY8-UDnMswYq3J5t8g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 03 Dec 2026 15:20:39 +0900</pubDate>
+                <tag><![CDATA[미국국채,중국,탈달러,금투자,비트코인,스테이블코인,장기금리,실질금리,연준,기간프리미엄,재정적자,유동성,나스닥,성장주,투자전략,4FIRE]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -677,48 +719,6 @@
                 
                 <pubDate>Thu, 05 Nov 2026 21:30:29 +0900</pubDate>
                 <tag><![CDATA[양자보안,QSPM,QKD,HSM,MicroSegment,Crypto,Agility]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ, Elisity 인수완료와 그 의미 최최최종]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224466403070?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224466403070</guid>
-                
-                <description><![CDATA[✅ QSPM과 Quantum Posture는 무엇을 바꾸는가? 2026년 11월 5일 기준. IonQ는 11월 4일 Elisity 인수 완료를 발표했고, 같은 날 Elisity CEO James Winebrenner는 인수 이후의 PQC(양자내성암호) 전환 지원 방향을 직접 설명했다. 이번 발표의 핵심은 단순히 Zero Trust 제품을 인수했다는 사실이 아니다. 암호화 취약성 파악 → 자산·서비스 맥락 연결 → 전환 우선순위 결정 → 전환 중 접근 통제라는 업무 흐름을 하나의 보안 전략으로 묶으려 한다는 점이다. 특히 IonQ QSPM(Quantum Security Posture Management), Elisity Quantum Posture, 2027년 상반기 계획된 Cryptographic Inventory & Posture Intelligence를 서로 구분해서 이....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDVfMjM0/MDAxNzkzODc3NDUzNTk4.dB4CCb4twu_UgGtP4l7UoPXtpQxLfhfXn_8y9fbHlQYg.l_p5eXnU5KA7buvMFrPUbx4FlCTdeD-3pLvsE2Ezos8g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 05 Nov 2026 20:55:44 +0900</pubDate>
-                <tag><![CDATA[IonQ,Elisty,인수완료,QSPM]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Networking]]></category>
-                <title><![CDATA[SpaceX, 미국 지상 5G망까지 구축한다]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224466086340?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224466086340</guid>
-                
-                <description><![CDATA[✅ Starlink·ASTS의 과거 분석을 다시 쓰다 2026년 11월 4일 SpaceX가 Qualcomm Dragonwing 플랫폼을 채택해 미국 전국 규모의 지상 5G 네트워크를 구축하겠다고 발표했다. 2027년부터 착수해 다년간 수만 개 기지국 사이트에 배치하는 계획이다. 이번 뉴스는 단순한 칩 구매나 위성 증설이 아니다. 우리가 기존에 Starlink Direct-to-Cell(D2C)을 분석할 때 사용한 ‘지상망의 음영지역을 보완하는 위성망’이라는 틀에 SpaceX가 직접 운영할 지상 접속망이 추가됐다는 뜻이다. 그렇다고 이미 미국 전체 기지국을 확보했거나 6G·AI-RAN 도입을 확정했다는 의미는 아니다. 공식 확정, 언론 보도, 기업 로드맵, 필자의 추론을 구분해 살펴본다. ✅....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDVfOTYg/MDAxNzkzODYwNTQ4OTgx.G9kStWJ27htlCuAiuw4XeIJU8AWHDtXGZbphJbpUjccg.uZz2SRZwZ9udX9Pi7yMi3D3JbBKGtbSph0QIv1FrYuog.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 05 Nov 2026 15:58:43 +0900</pubDate>
-                <tag><![CDATA[SpaceX,SPCX,Qualcomm,QCOM,RAN,D2C]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[연재]]></category>
-                <title><![CDATA[양자보안 심화 (3) — Zero Trust와 마이크로세그멘테이션]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224463866066?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224463866066</guid>
-                
-                <description><![CDATA[✅ 양자보안 심화 (3) — Zero Trust와 마이크로세그멘테이션: 암호를 풀지 않고도 침해한다 아무리 강한 AES-256과 PQC를 적용하더라도 공격자가 정상적인 사용자 계정을 탈취하거나 이미 감염된 서버에 접근하면 암호를 해독할 필요가 없다. 이번 편에서는 암호화와 별도로 Zero Trust·마이크로세그멘테이션·EDR·NDR 등이 필요한 이유를 실제 네트워크 동작 관점에서 살펴보겠다. ✅ 1. 공격자는 암호를 풀지 않고도 데이터를 훔칠 수 있다 병원 네트워크를 예로 들어 보겠다. 모든 통신을 ML-KEM과 AES-256으로 보호했더라도 직원 계정이 탈취되거나 애플리케이션 서버가 감염되면 공격자는 합법적인 권한을 흉내 내 평문 환자정보를 요청할 수....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDNfODYg/MDAxNzkzNzAzMDE2Nzkx.KkNkQM_ACWLct3s85wAyHmUO8_zjOZeHuqcyV5FKDl0g.XMrs1EYhbB864ZRB5KgDnwWmA23yuJp5kfgMJTohzgAg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 05 Nov 2026 06:10:00 +0900</pubDate>
-                <tag><![CDATA[양자보안,ZeroTrust,MicroSegmentation]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

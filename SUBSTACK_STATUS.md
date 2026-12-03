@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-03T02:19:09+00:00_
+_Automatically generated: 2026-12-03T11:45:23+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,16 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 836 | 128 | 708 | 0 | 0 |
-| Recent 90 days (2026-09-03 → 2026-12-02) | 165 | 96 | 69 | 0 | 0 |
+| All | 839 | 128 | 711 | 0 | 0 |
+| Recent 90 days (2026-09-04 → 2026-12-03) | 164 | 94 | 70 | 0 | 0 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ❌ Missing | — | `224503129810` |
+| 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
+| 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |
 | 2026-12-02 | [IonQ와 미국 국립연구소의 양자물질 연구](posts/2026/2026-12-02-224501737970.md) | ❌ Missing | — | `224501737970` |
 | 2026-12-02 | [근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해](posts/2026/2026-12-02-224501075829.md) | ❌ Missing | — | `224501075829` |
 | 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
@@ -178,17 +181,16 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-05 | [IonQ는 AFRL에 도대체 몇 대의 양자컴퓨터를 납품한 것일까?](posts/2026/2026-09-05-224401409839.md) | ✅ Published | [How Many Quantum Computers Has IonQ Actually Delivered to AFRL?](https://netcreat.substack.com/p/how-many-quantum-computers-has-ionq) | `224401409839` |
 | 2026-09-04 | [Planet Labs FY2027 Q2 실적 — 숫자는 거의 완벽하다. 이제 봐야 할 것은 Backlog의 전환 속도다](posts/2026/2026-09-04-224401260268.md) | ❌ Missing | — | `224401260268` |
 | 2026-09-04 | [FBI까지 움직이기 시작했다 — 미국의 양자정책은 이제 ‘연구 지원’ 단계를 넘어섰다](posts/2026/2026-09-04-224400548336.md) | ❌ Missing | — | `224400548336` |
-| 2026-09-03 | [4억 km 통신의 난제와 MTN을 둘러싼 기업들(3)](posts/2026/2026-09-03-224400136409.md) | ✅ Published | [The Challenges of 400 Million km Communications and the Companies Around MTN - Part 3](https://netcreat.substack.com/p/the-challenges-of-400-million-km-92f) | `224400136409` |
-| 2026-09-03 | [두 대의 화성 탐사선까지 만든 Rocket Lab은 왜 MTN을 놓쳤나](posts/2026/2026-09-03-224399925705.md) | ❌ Missing | — | `224399925705` |
-| 2026-09-03 | [4억 km 통신의 난제와 MTN을 둘러싼 기업들(2)](posts/2026/2026-09-03-224399717640.md) | ✅ Published | [The Challenges of 400 Million km Communications and the Companies Around MTN - Part 2](https://netcreat.substack.com/p/the-challenges-of-400-million-km-6e6) | `224399717640` |
-| 2026-09-03 | [Q-Day Before 2030 Remains Firm – with Cameron Chehreh of IonQ](posts/2026/2026-09-03-224399369775.md) | ❌ Missing | — | `224399369775` |
 
 ## Missing from Substack
 
-Total missing: **708**
+Total missing: **711**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ❌ Missing | — | `224503129810` |
+| 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
+| 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |
 | 2026-12-02 | [IonQ와 미국 국립연구소의 양자물질 연구](posts/2026/2026-12-02-224501737970.md) | ❌ Missing | — | `224501737970` |
 | 2026-12-02 | [근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해](posts/2026/2026-12-02-224501075829.md) | ❌ Missing | — | `224501075829` |
 | 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
@@ -905,10 +907,13 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 836 Naver posts</summary>
+<summary>Show all 839 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ❌ Missing | — | `224503129810` |
+| 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
+| 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |
 | 2026-12-02 | [IonQ와 미국 국립연구소의 양자물질 연구](posts/2026/2026-12-02-224501737970.md) | ❌ Missing | — | `224501737970` |
 | 2026-12-02 | [근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해](posts/2026/2026-12-02-224501075829.md) | ❌ Missing | — | `224501075829` |
 | 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
