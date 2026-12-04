@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:56:43+00:00",
+  "generated_at": "2026-12-04T07:52:44+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -25,8 +25,8 @@
   },
   "summary": {
     "total": 841,
-    "published": 130,
-    "missing": 711,
+    "published": 131,
+    "missing": 710,
     "skip": 0,
     "check": 0
   },
@@ -35,8 +35,8 @@
     "start": "2026-09-05",
     "end": "2026-12-04",
     "total": 164,
-    "published": 96,
-    "missing": 68,
+    "published": 97,
+    "missing": 67,
     "skip": 0,
     "check": 0
   },
@@ -51,10 +51,18 @@
         "url": "https://blog.naver.com/4-fire/224503929827?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-12-04-224503929827.md"
       },
-      "status": "missing",
-      "status_label": "❌ Missing",
-      "relationship": null,
-      "substack": [],
+      "status": "published",
+      "status_label": "✅ Published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IonQ의 Nexus Photonics — 양자컴퓨터 속 빛의 손실을 줄일 수 있을까요?",
+          "url": "https://netcreat.substack.com/p/ionq-nexus-photonics",
+          "published_date": "2026-12-04",
+          "part": null,
+          "public_state": "unverified"
+        }
+      ],
       "reason": null
     },
     {
