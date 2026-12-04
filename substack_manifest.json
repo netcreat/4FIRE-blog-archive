@@ -1507,6 +1507,20 @@
           "format": "summary"
         }
       ]
+    },
+    "224503929827": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IonQ의 Nexus Photonics — 양자컴퓨터 속 빛의 손실을 줄일 수 있을까요?",
+          "english_title": "IonQ’s Nexus Photonics — Can It Reduce Optical Loss in Quantum Computers?",
+          "url": "https://netcreat.substack.com/p/ionq-nexus-photonics",
+          "published_date": "2026-12-04",
+          "language": "ko",
+          "format": "summary"
+        }
+      ]
     }
   }
 }
