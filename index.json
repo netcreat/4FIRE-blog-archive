@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 839,
+  "totalArchivedPosts": 840,
   "posts": [
+    {
+      "date": "2026-12-04",
+      "published": "2026-12-04T08:58:46+11:00",
+      "title": "IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?",
+      "logNo": "224503484604",
+      "source": "https://blog.naver.com/4-fire/224503484604?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-04-224503484604.md",
+      "content_source": "naver_post",
+      "characters": 15045
+    },
     {
       "date": "2026-12-03",
       "published": "2026-12-03T22:42:46+11:00",

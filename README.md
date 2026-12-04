@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-03T20:33:09+00:00_
+_Automatically generated: 2026-12-04T04:18:23+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 839 | 130 | 709 | 0 | 0 |
-| Recent 90 days (2026-09-04 → 2026-12-03) | 164 | 96 | 68 | 0 | 0 |
+| All | 840 | 130 | 710 | 0 | 0 |
+| Recent 90 days (2026-09-05 → 2026-12-04) | 163 | 96 | 67 | 0 | 0 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
 | 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ✅ Published | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](https://netcreat.substack.com/p/ai-282) | `224503129810` |
 | 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
 | 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-11-22 | [IonQ가 커질수록 누가 더 이익을 얻는가?](posts/2026/2026-11-22-224486437455.md) | ✅ Published | [As IonQ Grows, Who Benefits the Most?](https://netcreat.substack.com/p/as-ionq-grows-who-benefits-the-most) | `224486437455` |
 | 2026-11-21 | [AMPERA 심층 분석](posts/2026/2026-11-21-224486354850.md) | ✅ Published | [AMPERA 심층 분석](https://netcreat.substack.com/p/ampera-ionq-2500) | `224486354850` |
 | 2026-11-20 | [IONQ 주가는 왜 10월부터 계속 하락하는가?](posts/2026/2026-11-20-224484932877.md) | ❌ Missing | — | `224484932877` |
-| 2026-11-20 | [(설령)IONQ를 믿어도 IONX는 다르게 접근해야 한다](posts/2026/2026-11-20-224484434423.md) | ❌ Missing | — | `224484434423` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-03T20:33:09+00:00_
+_Automatically generated: 2026-12-04T04:18:23+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 839 | 130 | 709 | 0 | 0 |
-| Recent 90 days (2026-09-04 → 2026-12-03) | 164 | 96 | 68 | 0 | 0 |
+| All | 840 | 130 | 710 | 0 | 0 |
+| Recent 90 days (2026-09-05 → 2026-12-04) | 163 | 96 | 67 | 0 | 0 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
 | 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ✅ Published | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](https://netcreat.substack.com/p/ai-282) | `224503129810` |
 | 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
 | 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |
@@ -179,15 +180,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-06 | [값싼 공격, 비싼 방어 — 무너진 공수 균형을 누가 바꿀 것인가](posts/2026/2026-09-06-224402591109.md) | ✅ Published | [Cheap Attack, Expensive Defense — Who Can Fix the Broken Offense-Defense Balance?](https://netcreat.substack.com/p/cheap-attack-expensive-defense-who) | `224402591109` |
 | 2026-09-05 | [AFRL과 IonQ가 Rome에서 만들고 있는 Ground–Air–Space Quantum Network](posts/2026/2026-09-05-224401766164.md) | ✅ Published | [The Ground-Air-Space Quantum Network IonQ and AFRL Are Building in Rome](https://netcreat.substack.com/p/the-ground-air-space-quantum-network) | `224401766164` |
 | 2026-09-05 | [IonQ는 AFRL에 도대체 몇 대의 양자컴퓨터를 납품한 것일까?](posts/2026/2026-09-05-224401409839.md) | ✅ Published | [How Many Quantum Computers Has IonQ Actually Delivered to AFRL?](https://netcreat.substack.com/p/how-many-quantum-computers-has-ionq) | `224401409839` |
-| 2026-09-04 | [Planet Labs FY2027 Q2 실적 — 숫자는 거의 완벽하다. 이제 봐야 할 것은 Backlog의 전환 속도다](posts/2026/2026-09-04-224401260268.md) | ❌ Missing | — | `224401260268` |
-| 2026-09-04 | [FBI까지 움직이기 시작했다 — 미국의 양자정책은 이제 ‘연구 지원’ 단계를 넘어섰다](posts/2026/2026-09-04-224400548336.md) | ❌ Missing | — | `224400548336` |
 
 ## Missing from Substack
 
-Total missing: **709**
+Total missing: **710**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
 | 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
 | 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |
 | 2026-12-02 | [근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해](posts/2026/2026-12-02-224501075829.md) | ❌ Missing | — | `224501075829` |
@@ -905,10 +905,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 839 Naver posts</summary>
+<summary>Show all 840 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
 | 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ✅ Published | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](https://netcreat.substack.com/p/ai-282) | `224503129810` |
 | 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
 | 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |

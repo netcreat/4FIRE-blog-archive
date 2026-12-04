@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:33:09+00:00",
+  "generated_at": "2026-12-04T04:18:23+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,39 @@
     }
   },
   "summary": {
-    "total": 839,
+    "total": 840,
     "published": 130,
-    "missing": 709,
+    "missing": 710,
     "skip": 0,
     "check": 0
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-04",
-    "end": "2026-12-03",
-    "total": 164,
+    "start": "2026-09-05",
+    "end": "2026-12-04",
+    "total": 163,
     "published": 96,
-    "missing": 68,
+    "missing": 67,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-04",
+        "title": "IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?",
+        "logNo": "224503484604",
+        "url": "https://blog.naver.com/4-fire/224503484604?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-04-224503484604.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-03",

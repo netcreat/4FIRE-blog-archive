@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Fri, 04 Dec 2026 05:32:41 +0900</pubDate>
+            <pubDate>Fri, 04 Dec 2026 13:17:40 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224503484604?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224503484604</guid>
+                
+                <description><![CDATA[✅ IonQ의 인도 C-DAC 양해각서 2026년 12월 3일(미국 현지 기준), IonQ는 인도 전자정보기술부(MeitY) 산하 C-DAC와 양자기술 협력에 관한 양해각서(MOU)를 발표했다. 이번 발표의 핵심은 인도 국가 양자컴퓨팅 플랫폼 Qniverse를 통한 이온트랩 양자컴퓨터 접근과 슈퍼컴퓨팅 인프라 통합 가능성이다. 같은 구매기관 C-DAC가 Rigetti에 840만 달러 규모의 장비 주문을 했고, IonQ 역시 한국 KISTI와의 MOU를 Tempo 공급 계약으로 발전시켰다는 두 가지 선례가 있다. 그러나 이번 MOU는 구매 주문이 아니다. 사업 범위·일정·상업 조건은 별도로 합의할 예정이며 현재 확정 매출이나 신규 RPO로 계산할 근거가 없다. 기존 글에서 인도의 양자 자....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDRfMTk4/MDAxNzk2MzM0NTkwMTU4.u4cnGF-kXQ_wXtvt7tZdfr3S8piyzkVQCARS2zsUCZog.0mhsnRAOCzYnB5EUmjD1SM9IdNWesa0lzuG-mt7UPMsg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Fri, 04 Dec 2026 06:58:46 +0900</pubDate>
+                <tag><![CDATA[IonQ,아이온큐,CDAC,Qniverse,인도양자컴퓨팅,NationalQuantumMission,Superion256,Tempo,Rigetti,KISTI,HPC,NVQLink,양자컴퓨터,양자컴퓨팅,미국주식]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ IonQ 2026년 3분기: 10-Q·8-K·S-8·투자자 발표·84분 어닝콜 통합 심층 분석 작성 기준: 2026년 11월 6일. 2026년 9월 30일 종료 분기 실적과 11월 5일까지 발표된 공시·사업 업데이트를 정리한다. 분석 초점: 매출 성장의 실제 구성, 신규 수주와 RPO, Superion 256 양산 및 NVIDIA, 국방·우주·센싱, SkyWater의 제조 경쟁력, Elisity 보안사업, 수익성·주식 희석을 하나의 구조로 연결한다. 표기 원칙: 확정 실적·공시 사실, 경영진 발언·가이던스, 분석적 해석·가능성을 구분한다. 특히 최대 계약 상한, MOU, 구매옵션을 확정 수주에 합산하지 않는다. 참고: 원문 자료는 글 마지막에 연결했다. 블로그 독자가 수치를 직접 검증할 수 있도록....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDZfMjA5/MDAxNzkzOTI1Nzk5MTA4.J-S_5pbsgLG1kl7eW8lymdA6p6DCVtRSNkCCgGRNHIgg.-KNK45XaYfbf1oQMODMA0ItTiUcVkzBYBwigM8aR4X8g.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Fri, 06 Nov 2026 13:40:21 +0900</pubDate>
                 <tag><![CDATA[IonQ,실적분석]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[연재]]></category>
-                <title><![CDATA[양자보안 심화 (4) — IonQ는 왜 QSPM·QKD·HSM·Elisity에 주목할까?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224463889105?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224463889105</guid>
-                <description><![CDATA[✅ 양자보안 심화 (4) — IonQ는 왜 QSPM·QKD·HSM·Elisity에 주목할까? QKM과 Crypto Agility의 경제학 앞선 1~3편에서 암호 알고리즘·키 분배·HNDL·키 관리·Zero Trust의 역할을 살펴봤다. 이제 이 기술들이 IonQ의 기업 보안 전략과 어떻게 연결되는지 분석할 차례다. 이번 편의 질문: IonQ는 왜 새로운 대칭키 암호를 만드는 대신 QKD, 암호 사용현황 관리(QSPM), 키 관리·정책 연결, Elisity의 기업 네트워크 접근통제 기술을 확보하려 할까? ✅ 1. Crypto Agility·QSPM이 지속적인 보안 관리에 필요한 이유 PQC가 앞으로도 계속 안전할 수 있다는 가능성과 별개로 관리 플랫폼은 필요하다. 암호가 안전해도 잘못된 구성, 취약한 인증서, 키.......]]></description>
-                
-                <pubDate>Thu, 05 Nov 2026 21:30:29 +0900</pubDate>
-                <tag><![CDATA[양자보안,QSPM,QKD,HSM,MicroSegment,Crypto,Agility]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
