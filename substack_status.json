@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:18:23+00:00",
+  "generated_at": "2026-12-04T04:56:43+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 840,
+    "total": 841,
     "published": 130,
-    "missing": 710,
+    "missing": 711,
     "skip": 0,
     "check": 0
   },
@@ -34,15 +34,29 @@
     "days": 90,
     "start": "2026-09-05",
     "end": "2026-12-04",
-    "total": 163,
+    "total": 164,
     "published": 96,
-    "missing": 67,
+    "missing": 68,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-04",
+        "title": "IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?",
+        "logNo": "224503929827",
+        "url": "https://blog.naver.com/4-fire/224503929827?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-04-224503929827.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-04",

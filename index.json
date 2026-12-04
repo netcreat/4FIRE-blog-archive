@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 840,
+  "totalArchivedPosts": 841,
   "posts": [
+    {
+      "date": "2026-12-04",
+      "published": "2026-12-04T15:55:32+11:00",
+      "title": "IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?",
+      "logNo": "224503929827",
+      "source": "https://blog.naver.com/4-fire/224503929827?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-04-224503929827.md",
+      "content_source": "naver_post",
+      "characters": 15423
+    },
     {
       "date": "2026-12-04",
       "published": "2026-12-04T08:58:46+11:00",
