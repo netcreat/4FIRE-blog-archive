@@ -1521,6 +1521,20 @@
           "format": "summary"
         }
       ]
+    },
+    "224505710714": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?",
+          "english_title": "AI Has Found Weaknesses in Cryptography. What Does This Mean for Quantum Computers?",
+          "url": "https://netcreat.substack.com/p/ai-d5e",
+          "published_date": "2026-12-06",
+          "language": "ko",
+          "format": "summary"
+        }
+      ]
     }
   }
 }
