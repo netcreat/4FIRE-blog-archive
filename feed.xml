@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sat, 05 Dec 2026 07:30:28 +0900</pubDate>
+            <pubDate>Sat, 05 Dec 2026 11:11:18 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[슈크렐리의 P = BQP 루머를 파헤쳐본다.]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224504887555?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224504887555</guid>
+                
+                <description><![CDATA[✅ AI가 양자컴퓨터의 존재 이유를 없앨 수 있을까? 2026년 12월 4일 미국 증시에서 마틴 슈크렐리(Martin Shkreli)가 OpenAI의 비공개 수학적 돌파구를 주장하면서 양자컴퓨팅 관련 주식이 큰 폭으로 하락했다. Yahoo Finance에 따르면 IonQ, Rigetti, D-Wave는 이날 각각 10% 넘게 하락했다. 다만 이미 장 초반부터 약세가 나타났으므로 하루 전체 하락을 하나의 루머만으로 설명할 수는 없다. [2] [3] [26] 지난 11월 27일에도 AI가 암호를 먼저 해독할 경우 양자컴퓨터의 가치가 어떻게 달라지는지 분석한 바 있다. 12월 2일에는 Anthropic의 격자 기반 암호 연구와 양자 인증의 필요성을 별도로 다뤘다. [22] [23] 이번 글에서는 한 걸음 더....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDVfMTQw/MDAxNzk2NDM1OTEzMTEw.NV3-jOmPnBSSEHt9tjqePzjO4KEBly2cY5jV7KHurMAg.BirkjvQey_UrTjxAzNskBEjzM0FVbquqw7DjfPXX3Dcg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 05 Dec 2026 11:05:36 +0900</pubDate>
+                <tag><![CDATA[IonQ,아이온큐,양자컴퓨터,양자컴퓨팅,OpenAI,Anthropic,MartinShkreli,슈크렐리,PBQP,PQC,QKD,양자보안,암호해독,양자우위,NSA,MIT,4FIRE]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ IonQ의 주식 희석과 기업가치 — 10개 차트로 다시 보는 성장의 의미 이번 글은 2026년 3분기 실적을 다시 요약하거나 매출과 비용의 성장률을 재분석하는 글이 아니다. 이 내용은 이미 발행한 IonQ의 매출 성장은 비용을 앞지르고 있는가?에서 자세히 다뤘다. 실적발표의 세부 내용, GAAP·Non-GAAP 숫자 및 공시 배경은 IonQ 2026년 3분기 실적 분석을 참고하면 된다. 여기서는 같은 10개 차트가 주식 희석, 주당 성장, 현금, 계약 파이프라인, 주가와 시가총액에 관해 무엇을 말하는지에 집중한다. 특히 주가는 기업의 재무 수치를 실시간으로 따라가는 값이 아니다. 같은 분기의 재무 지표와 주가를 나란히 비교하더라도 인과관계나 저평가....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDhfMTEy/MDAxNzk0MTQxMzI0MDky.2kya592CNHXf-9NoglxIklGfnriwDHtzGSEa4dQqAyog.dxXl87tV6NbZ-59BDrTQSBNrb3xbEOl3IAkVrOIEqewg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 08 Nov 2026 21:47:57 +0900</pubDate>
                 <tag><![CDATA[IonQ,기업가치,주식희석]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ의 매출 성장은 비용을 앞지르고 있는가?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224468288302?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224468288302</guid>
-                
-                <description><![CDATA[✅ 1. 2021~2026 Q3 차트로 읽는 성장의 질 이미 발행한 「IonQ 2026년 3분기 실적 분석」의 후속 글이다. 이번에는 3분기의 매출·EPS를 다시 정리하기보다, 2021년부터 2026년 3분기까지의 궤적에서 사업의 경제성이 실제로 개선되고 있는지를 살펴본다. 검토할 질문은 세 가지다. ① 매출이 비용 부담보다 빨리 성장하는가 ② 손실의 절대금액이 아닌 매출 대비 손실률은 개선되는가 ③ 현금 소진과 주식 희석을 고려해도 성장의 질이 좋아지는가다. 기본 단위는 USD million($M, 백만 달러)이며, 주식 수는 백만 주다. 원본 시트의 재무 금액은 USD 천 단위였으므로 차트에서는 1,000으로 나누었다. ✅ 2. 2021~2025년: 매출은 얼마나 빠르게....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDdfMTU4/MDAxNzk0MDI4NzU1NDY4.rWxTFJvHOTjwje1mTsshR08ZJcdOga0H1Y9kGaMzAFIg.uZpoqVqmY-KF_GaxMXjUIManSdsRrewh_j2t1o33Nmkg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sat, 07 Nov 2026 14:34:51 +0900</pubDate>
-                <tag><![CDATA[IonQ,매출성장,비용]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

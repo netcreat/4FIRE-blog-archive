@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-04T22:30:41+00:00_
+_Automatically generated: 2026-12-05T02:11:33+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -12,13 +12,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 841 | 128 | 710 | 0 | 3 |
-| Recent 90 days (2026-09-05 → 2026-12-04) | 164 | 94 | 67 | 0 | 3 |
+| All | 842 | 128 | 711 | 0 | 3 |
+| Recent 90 days (2026-09-06 → 2026-12-05) | 163 | 92 | 68 | 0 | 3 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-05 | [슈크렐리의 P = BQP 루머를 파헤쳐본다.](posts/2026/2026-12-05-224504887555.md) | ❌ Missing | — | `224504887555` |
 | 2026-12-04 | [IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?](posts/2026/2026-12-04-224503929827.md) | ✅ Published | [IonQ의 Nexus Photonics — 양자컴퓨터 속 빛의 손실을 줄일 수 있을까요?](https://netcreat.substack.com/p/ionq-nexus-photonics) | `224503929827` |
 | 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
 | 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ✅ Published | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](https://netcreat.substack.com/p/ai-282) | `224503129810` |
@@ -48,6 +49,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-11-24 | [IonQ가 노리는 또 다른 시장](posts/2026/2026-11-24-224490293977.md) | ❌ Missing | — | `224490293977` |
 | 2026-11-23 | [IonQ 워런트의 진짜 위험과 주주의 몫 (1)](posts/2026/2026-11-23-224488652843.md) | ✅ Published | [IonQ 워런트의 진짜 위험과 주주의 몫](https://netcreat.substack.com/p/ionq-fec) | `224488652843` |
 | 2026-11-22 | [IonQ가 커질수록 누가 더 이익을 얻는가?](posts/2026/2026-11-22-224486437455.md) | ✅ Published | [As IonQ Grows, Who Benefits the Most?](https://netcreat.substack.com/p/as-ionq-grows-who-benefits-the-most) | `224486437455` |
-| 2026-11-21 | [AMPERA 심층 분석](posts/2026/2026-11-21-224486354850.md) | ✅ Published | [AMPERA 심층 분석](https://netcreat.substack.com/p/ampera-ionq-2500) | `224486354850` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

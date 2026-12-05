@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 841,
+  "totalArchivedPosts": 842,
   "posts": [
+    {
+      "date": "2026-12-05",
+      "published": "2026-12-05T13:05:36+11:00",
+      "title": "슈크렐리의 P = BQP 루머를 파헤쳐본다.",
+      "logNo": "224504887555",
+      "source": "https://blog.naver.com/4-fire/224504887555?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-05-224504887555.md",
+      "content_source": "naver_post",
+      "characters": 19344
+    },
     {
       "date": "2026-12-04",
       "published": "2026-12-04T15:55:32+11:00",

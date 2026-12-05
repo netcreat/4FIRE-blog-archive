@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:30:41+00:00",
+  "generated_at": "2026-12-05T02:11:33+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -27,19 +27,19 @@
     }
   },
   "summary": {
-    "total": 841,
+    "total": 842,
     "published": 128,
-    "missing": 710,
+    "missing": 711,
     "skip": 0,
     "check": 3
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-05",
-    "end": "2026-12-04",
-    "total": 164,
-    "published": 94,
-    "missing": 67,
+    "start": "2026-09-06",
+    "end": "2026-12-05",
+    "total": 163,
+    "published": 92,
+    "missing": 68,
     "skip": 0,
     "check": 3
   },
@@ -72,6 +72,20 @@
     }
   ],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-05",
+        "title": "슈크렐리의 P = BQP 루머를 파헤쳐본다.",
+        "logNo": "224504887555",
+        "url": "https://blog.naver.com/4-fire/224504887555?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-05-224504887555.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-04",
