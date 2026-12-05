@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:55:49+00:00",
+  "generated_at": "2026-12-05T23:17:30+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -25,8 +25,8 @@
   },
   "summary": {
     "total": 844,
-    "published": 131,
-    "missing": 713,
+    "published": 132,
+    "missing": 712,
     "skip": 0,
     "check": 0
   },
@@ -35,8 +35,8 @@
     "start": "2026-09-07",
     "end": "2026-12-06",
     "total": 164,
-    "published": 94,
-    "missing": 70,
+    "published": 95,
+    "missing": 69,
     "skip": 0,
     "check": 0
   },
@@ -51,10 +51,18 @@
         "url": "https://blog.naver.com/4-fire/224505710714?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-12-06-224505710714.md"
       },
-      "status": "missing",
-      "status_label": "❌ Missing",
-      "relationship": null,
-      "substack": [],
+      "status": "published",
+      "status_label": "✅ Published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?",
+          "url": "https://netcreat.substack.com/p/ai-d5e",
+          "published_date": "2026-12-06",
+          "part": null,
+          "public_state": "unverified"
+        }
+      ],
       "reason": null
     },
     {
