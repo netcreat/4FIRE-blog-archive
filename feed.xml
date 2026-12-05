@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sun, 06 Dec 2026 03:00:01 +0900</pubDate>
+            <pubDate>Sun, 06 Dec 2026 07:55:15 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224505710714?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224505710714</guid>
+                
+                <description><![CDATA[✅ AI는 이미 기존 암호의 수학적 취약점을 발견했다 2026년 12월 5일(미국 현지), OpenAI와 Anthropic이 기존 인터넷 암호 체계에서 발견한 취약점에 관해 공동성명을 발표했다. 지난 11월 27일 AI가 암호를 먼저 해독하는 경우를 분석했고, 12월 2일에는 Anthropic의 격자 암호 연구와 양자 인증, 12월 5일에는 P = BQP 루머를 다뤘다. 이번 글에서는 그 후 확인된 사실과 여전히 확인되지 않은 가설을 구분한다. 관련 기존 글 AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까? Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성 슈크렐리의 P = BQP 루머를 파헤쳐본다 이번 성명은 수학적 취약점의 발견을....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDZfMTMz/MDAxNzk2NTExMDA1NDU4.imUo4p1nXsdNSwvyyKN-3MfFTiuZBFwkkK2AbevlC8gg.CSZN5nuyKHsUlUcSWLK5WMCnH4OdGU_Qdg33g_z0asQg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sun, 06 Dec 2026 07:53:01 +0900</pubDate>
+                <tag><![CDATA[OpenAI,Anthropic,ECC,RSA,X25519,Ed25519,PQC,양자내성암호,양자컴퓨터,QDay,IonQ,QKD,Elisity,CryptoAgility,암호해석,NSA,P_BQP]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224505677117?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224505677117</guid>
+                
+                <description><![CDATA[✅ IonQ, 영국 ProQure 선정 2026년 12월 5일, IonQ는 영국 정부의 ProQure Phase 1에 선정됐다고 발표했다. 계약 규모는 1,290만 파운드(약 1,670만 달러)이며, Oxford에서 256큐비트 양자컴퓨터 OCTET을 제작해 NQCC에 배치할 계획이다. 특히 눈에 띄는 것은 약 30m2(9평)의 설치 면적, 40kW 미만의 소비전력, 클린룸이 필요 없는 풀스택 시스템이라는 목표다. 이번 발표는 Oxford Ionics 인수와 Superion 로드맵, 영국의 국가 양자 전략을 함께 놓고 봐야 한다. 기존 포스팅에서 분석한 내용은 간략히 연결하고 이번 계약의 새로운 의미를 중심으로 살펴본다. IonQ 공식 발표 (2026-12-05) 영국 정부 선정 발표 ✅ 1. ProQure 선정 내용 충실....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDZfODMg/MDAxNzk2NTA0MjA2MDQ4.atel78DhjZhtBUMFTJY2uBRkXU7_1KVNcG03UI4CwSUg.7CloJXpIduD59vBoDuq1B1487DBolT2VJTKLcmEITF4g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sun, 06 Dec 2026 06:05:24 +0900</pubDate>
+                <tag><![CDATA[IonQ,아이온큐,OxfordIonics,ProQure,OCTET,QuARTET,NQCC,Superion,양자컴퓨터,이온트랩,양자오류정정,DARPA,FTQC,양자컴퓨팅]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -691,34 +719,6 @@
                 <description><![CDATA[✅ Rocket Lab의 주식 희석과 기업가치 — 10개 차트로 보는 성장과 주주의 몫 이번 글은 Rocket Lab의 2026년 3분기 실적을 단순히 나열하는 글이 아니다. IonQ의 주식 희석과 기업가치 — 10개 차트에서 사용한 같은 분석 틀로, Rocket Lab의 성장과 기존 주주에게 돌아가는 가치를 함께 살펴본다. 2026년 3분기 실적에 대한 분석은 Rocket Lab 2026년 3분기 실적 심층 분석 을 참고하자. 분석 질문은 세 가지다. 기업 매출이 늘어나는 속도가 보통주 수 증가를 앞지르는가? 손실 감소가 실제 현금 창출로 이어지는가? 그리고 시가총액에 반영된 미래 기대를 실적으로 얼마나 뒷받침하는가? 차트는 2023년 1분기부터 2026년 3분기까지의 분기 자....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTBfMjA3/MDAxNzk0Mjk1Mzk5MDk2.mmOHu0FjCpA3ZF0lHmlruPHxltrRb-6j_v6SKBGl4RMg.TFTD8tQDENX0pzTL2yFoae595-Ygw2tDLRcngvdCRlAg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 10 Nov 2026 16:31:37 +0900</pubDate>
                 <tag><![CDATA[RocketLab,RKLB]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[스페이스]]></category>
-                <title><![CDATA[Rocket Lab 2026년 3분기 실적 심층 분석]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224471235967?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224471235967</guid>
-                
-                <description><![CDATA[✅ 외형 성장, 우주 시스템, Neutron 수주, 그리고 희석 실적 대상 기간은 2026년 7월 1일~9월 30일이며, 발표일은 미국 현지 2026년 11월 9일이다. 11월 실적발표에 포함된 3분기 이후 사업 업데이트는 별도로 구분했다. 핵심 요약: 매출 $267.8M으로 전년 동기 대비 72.7% 증가했고, Backlog은 $3.573B를 기록했다. 3분기 영업현금흐름은 +$7.15M이지만 영업손실은 확대됐으며, 대규모 ATM 증자로 주식 수 역시 크게 증가했다. Neutron 추가 발표: 3분기 신규 발사 8건·$515M 초과, 다섯 고객·기관, 기본 발사 가격 $55M → $70M 인상을 확인했다. 11월 9일 주가 +10.91%는 정규장 상승이고 계약 보도자료는 장 마감 후 공개되어 인과관계를 단....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTBfOTcg/MDAxNzk0MjY5MzQzOTA3.Eafc-9AOYFiStpt6_6epW5gsxdqZNaZpb_TQVWvdq14g.9x0AK9BcRPHUXlURe20O2WzNpTBoP6GAAbnCw1q4X-Yg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Tue, 10 Nov 2026 09:12:14 +0900</pubDate>
-                <tag><![CDATA[RocketLab,RKLB,3분기,실적]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ의 주식 희석과 기업가치 — 10개 차트로 다시 보는 성장의 의미]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224469525830?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224469525830</guid>
-                
-                <description><![CDATA[✅ IonQ의 주식 희석과 기업가치 — 10개 차트로 다시 보는 성장의 의미 이번 글은 2026년 3분기 실적을 다시 요약하거나 매출과 비용의 성장률을 재분석하는 글이 아니다. 이 내용은 이미 발행한 IonQ의 매출 성장은 비용을 앞지르고 있는가?에서 자세히 다뤘다. 실적발표의 세부 내용, GAAP·Non-GAAP 숫자 및 공시 배경은 IonQ 2026년 3분기 실적 분석을 참고하면 된다. 여기서는 같은 10개 차트가 주식 희석, 주당 성장, 현금, 계약 파이프라인, 주가와 시가총액에 관해 무엇을 말하는지에 집중한다. 특히 주가는 기업의 재무 수치를 실시간으로 따라가는 값이 아니다. 같은 분기의 재무 지표와 주가를 나란히 비교하더라도 인과관계나 저평가....... <img src="https://blogthumb.pstatic.net/MjAyNjExMDhfMTEy/MDAxNzk0MTQxMzI0MDky.2kya592CNHXf-9NoglxIklGfnriwDHtzGSEa4dQqAyog.dxXl87tV6NbZ-59BDrTQSBNrb3xbEOl3IAkVrOIEqewg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sun, 08 Nov 2026 21:47:57 +0900</pubDate>
-                <tag><![CDATA[IonQ,기업가치,주식희석]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

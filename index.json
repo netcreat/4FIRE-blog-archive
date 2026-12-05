@@ -2,8 +2,28 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 842,
+  "totalArchivedPosts": 844,
   "posts": [
+    {
+      "date": "2026-12-06",
+      "published": "2026-12-06T09:53:01+11:00",
+      "title": "OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략",
+      "logNo": "224505710714",
+      "source": "https://blog.naver.com/4-fire/224505710714?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-06-224505710714.md",
+      "content_source": "naver_post",
+      "characters": 30265
+    },
+    {
+      "date": "2026-12-06",
+      "published": "2026-12-06T08:05:24+11:00",
+      "title": "9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석",
+      "logNo": "224505677117",
+      "source": "https://blog.naver.com/4-fire/224505677117?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-06-224505677117.md",
+      "content_source": "naver_post",
+      "characters": 55549
+    },
     {
       "date": "2026-12-05",
       "published": "2026-12-05T13:05:36+11:00",
