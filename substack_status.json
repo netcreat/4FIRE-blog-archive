@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:06:33+00:00",
+  "generated_at": "2026-12-06T07:35:29+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 844,
+    "total": 845,
     "published": 132,
-    "missing": 712,
+    "missing": 713,
     "skip": 0,
     "check": 0
   },
@@ -34,15 +34,29 @@
     "days": 90,
     "start": "2026-09-07",
     "end": "2026-12-06",
-    "total": 164,
+    "total": 165,
     "published": 95,
-    "missing": 69,
+    "missing": 70,
     "skip": 0,
     "check": 0
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-06",
+        "title": "미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환",
+        "logNo": "224505852669",
+        "url": "https://blog.naver.com/4-fire/224505852669?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-06-224505852669.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-06",

@@ -2,11 +2,21 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 844,
+  "totalArchivedPosts": 845,
   "posts": [
     {
       "date": "2026-12-06",
-      "published": "2026-12-06T09:53:01+11:00",
+      "published": "2026-12-06T13:27:40+11:00",
+      "title": "미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환",
+      "logNo": "224505852669",
+      "source": "https://blog.naver.com/4-fire/224505852669?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-06-224505852669.md",
+      "content_source": "naver_post",
+      "characters": 6375
+    },
+    {
+      "date": "2026-12-06",
+      "published": "2026-12-06T09:53:00+11:00",
       "title": "OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략",
       "logNo": "224505710714",
       "source": "https://blog.naver.com/4-fire/224505710714?fromRss=true&trackingCode=rss",
@@ -26,7 +36,7 @@
     },
     {
       "date": "2026-12-05",
-      "published": "2026-12-05T13:05:36+11:00",
+      "published": "2026-12-05T13:05:35+11:00",
       "title": "슈크렐리의 P = BQP 루머를 파헤쳐본다.",
       "logNo": "224504887555",
       "source": "https://blog.naver.com/4-fire/224504887555?fromRss=true&trackingCode=rss",
@@ -36,7 +46,7 @@
     },
     {
       "date": "2026-12-04",
-      "published": "2026-12-04T15:55:32+11:00",
+      "published": "2026-12-04T15:55:31+11:00",
       "title": "IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?",
       "logNo": "224503929827",
       "source": "https://blog.naver.com/4-fire/224503929827?fromRss=true&trackingCode=rss",
@@ -46,7 +56,7 @@
     },
     {
       "date": "2026-12-04",
-      "published": "2026-12-04T08:58:46+11:00",
+      "published": "2026-12-04T08:58:45+11:00",
       "title": "IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?",
       "logNo": "224503484604",
       "source": "https://blog.naver.com/4-fire/224503484604?fromRss=true&trackingCode=rss",
@@ -76,7 +86,7 @@
     },
     {
       "date": "2026-12-03",
-      "published": "2026-12-03T17:20:39+11:00",
+      "published": "2026-12-03T17:20:38+11:00",
       "title": "금, 장기금리, 비트코인 그리고 투자자의 대응 전략",
       "logNo": "224502726915",
       "source": "https://blog.naver.com/4-fire/224502726915?fromRss=true&trackingCode=rss",
@@ -116,7 +126,7 @@
     },
     {
       "date": "2026-12-02",
-      "published": "2026-12-02T10:45:48+11:00",
+      "published": "2026-12-02T10:45:47+11:00",
       "title": "미국 증시 월간 브리핑 (2026년 11월) — AI 성장과 자본 효율성의 시험대",
       "logNo": "224500762809",
       "source": "https://blog.naver.com/4-fire/224500762809?fromRss=true&trackingCode=rss",
@@ -126,7 +136,7 @@
     },
     {
       "date": "2026-12-02",
-      "published": "2026-12-02T09:19:24+11:00",
+      "published": "2026-12-02T09:19:23+11:00",
       "title": "Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성",
       "logNo": "224500695447",
       "source": "https://blog.naver.com/4-fire/224500695447?fromRss=true&trackingCode=rss",
@@ -136,7 +146,7 @@
     },
     {
       "date": "2026-12-01",
-      "published": "2026-12-01T18:45:24+11:00",
+      "published": "2026-12-01T18:45:23+11:00",
       "title": "NATO 3.0과 튀르키예의 부상",
       "logNo": "224499932709",
       "source": "https://blog.naver.com/4-fire/224499932709?fromRss=true&trackingCode=rss",
@@ -156,7 +166,7 @@
     },
     {
       "date": "2026-12-01",
-      "published": "2026-12-01T09:04:54+11:00",
+      "published": "2026-12-01T09:04:53+11:00",
       "title": "EU Quantum Act와 IonQ Italia의 전략적 격상",
       "logNo": "224499191071",
       "source": "https://blog.naver.com/4-fire/224499191071?fromRss=true&trackingCode=rss",
@@ -166,7 +176,7 @@
     },
     {
       "date": "2026-11-30",
-      "published": "2026-11-30T23:05:51+11:00",
+      "published": "2026-11-30T23:05:50+11:00",
       "title": "2026년 12월 주요 투자 일정 — IonQ·양자·우주산업",
       "logNo": "224498768444",
       "source": "https://blog.naver.com/4-fire/224498768444?fromRss=true&trackingCode=rss",
@@ -206,7 +216,7 @@
     },
     {
       "date": "2026-11-29",
-      "published": "2026-11-29T10:01:10+11:00",
+      "published": "2026-11-29T10:01:09+11:00",
       "title": "미국 증시 주간 브리핑(2026 W48) — AI 반등과 기술 주권 경쟁",
       "logNo": "224496585234",
       "source": "https://blog.naver.com/4-fire/224496585234?fromRss=true&trackingCode=rss",
@@ -216,7 +226,7 @@
     },
     {
       "date": "2026-11-29",
-      "published": "2026-11-29T08:42:36+11:00",
+      "published": "2026-11-29T08:42:35+11:00",
       "title": "글로벌 경제 위험과 투자자가 추적해야 할 지표",
       "logNo": "224496552194",
       "source": "https://blog.naver.com/4-fire/224496552194?fromRss=true&trackingCode=rss",
@@ -226,7 +236,7 @@
     },
     {
       "date": "2026-11-28",
-      "published": "2026-11-28T21:47:00+11:00",
+      "published": "2026-11-28T21:46:59+11:00",
       "title": "근육통의 이해 #01 – 어깨 뒤쪽이 아프다면? 소원근(Teres Minor)의 이해",
       "logNo": "224496160303",
       "source": "https://blog.naver.com/4-fire/224496160303?fromRss=true&trackingCode=rss",
