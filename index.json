@@ -2,8 +2,28 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 845,
+  "totalArchivedPosts": 847,
   "posts": [
+    {
+      "date": "2026-12-07",
+      "published": "2026-12-07T21:41:45+11:00",
+      "title": "비트코인은 양자내성으로 전환할 수 있을까?",
+      "logNo": "224507606703",
+      "source": "https://blog.naver.com/4-fire/224507606703?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-07-224507606703.md",
+      "content_source": "naver_post",
+      "characters": 19024
+    },
+    {
+      "date": "2026-12-07",
+      "published": "2026-12-07T21:04:47+11:00",
+      "title": "미국은 왜 스테이블코인에 베팅하는가?",
+      "logNo": "224507569366",
+      "source": "https://blog.naver.com/4-fire/224507569366?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-07-224507569366.md",
+      "content_source": "naver_post",
+      "characters": 19531
+    },
     {
       "date": "2026-12-06",
       "published": "2026-12-06T13:27:40+11:00",

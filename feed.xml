@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Mon, 07 Dec 2026 17:21:24 +0900</pubDate>
+            <pubDate>Mon, 07 Dec 2026 19:43:19 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자일반]]></category>
+                <title><![CDATA[비트코인은 양자내성으로 전환할 수 있을까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224507606703?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224507606703</guid>
+                
+                <description><![CDATA[✅ 해시 기반 전자서명, PQSB 그리고 마이그레이션의 현실 2025년 11월에는 비트코인이 사용하는 암호학적 원리와 양자컴퓨터에 취약한 이유를 닉 카터의 분석을 바탕으로 살펴봤다. 2026년 12월에는 AI의 암호분석까지 화두가 되면서 양자내성 전환이 다시 중요한 논쟁으로 떠올랐다. 최근 사건과 커뮤니티 논쟁을 정리하는 과정에서 X의 엔팔좋아(@NPjoa_Hodl)님의 게시물 일부를 참고했다. 풍자적 표현은 사실로 인용하지 않고, 기술적 분석은 연구진의 공개 자료와 공식 제안을 바탕으로 별도로 진행했다. 이번 글은 기존에 다뤘던 암호학 설명을 반복하기보다는 해시 기반 서명의 원리, 프로토콜 변경 없이 가능한 PQSB, 그리고 실제 양자내....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDdfMjA3/MDAxNzk2NjM4MjA5MzMx.LXipfjulXzG7qXIF4npUqJBimKcQ3WZyUoH5-8j-QmUg.zhtoUjEVtWJHzMNxQ-NgpwVXlXZrLqjlj0FWro99b50g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Mon, 07 Dec 2026 19:41:45 +0900</pubDate>
+                <tag><![CDATA[비트코인,양자컴퓨터,양자내성암호,PQC,PQSB,Lamport,ECC,SHA256,QDay,Bitcoin,EspressoSystems,UTXO,암호학]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자일반]]></category>
+                <title><![CDATA[미국은 왜 스테이블코인에 베팅하는가?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224507569366?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224507569366</guid>
+                
+                <description><![CDATA[✅ 디지털 달러 패권 전쟁 2026년 12월 7일 기준. 미국은 GENIUS Act를 제정하고 암호화폐 시장 구조를 정비하는 CLARITY Act를 추진해 왔다. 그런데 스테이블코인 시장은 최근 정체되고 있다. 이미 달러를 사용할 수 있는 사람이 달러를 디지털 코인으로 바꿔 쓰는 것이 미국 정부에 무슨 이득이 있을까? 핵심은 결제 기술이 아니라 전 세계의 신규 달러 수요, 단기 국채 수요, 그리고 미래 금융시장의 결제 표준이다. 하지만 스테이블코인 발행량 증가가 국채 순수 신규 수요 증가를 의미하지는 않는다. 미국 정부와 은행, 발행사, 소비자의 이해관계도 서로 다르다. ✅ 1. 스테이블코인이란 무엇인가? - 카지노에서 사용하는 칩? 스테이블코인....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDdfOTkg/MDAxNzk2NjM3MzQ3Njcw.wh2TXFroWNuWTvUr8-I7SfBkpNyWGbn9gIpujwGYbesg.pHN9Ac77efZQ806ZZL3UOhNO0mWJLkOyKRu3RRxlkokg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Mon, 07 Dec 2026 19:04:47 +0900</pubDate>
+                <tag><![CDATA[스테이블코인,미국국채,달러패권,GENIUSAct,CLARITYAct,USDC,USDT,Circle,Coinbase,디지털달러,토큰화,RWA,양자보안]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -691,34 +719,6 @@
                 <description><![CDATA[✅ 520큐비트, 1,040큐비트 연결 계획, Starling 로드맵과 경쟁 기술 비교 2026년 11월 11일, IBM은 Quantum Developer Conference에서 차세대 초전도 프로세서 Nighthawk r3를 발표했다. 2027년 520개 프로그래밍 가능 큐비트를 탑재한 칩 2개를 연결해 1,040큐비트 시스템을 구성한다는 목표다. [1][2] 이번 발표는 단순히 큐비트 수가 늘었다는 뉴스가 아니다. IBM은 기존의 120큐비트 칩 여러 개를 연결하는 전략에서 520큐비트 대형 칩 두 개를 연결하는 구조로 방향을 수정했다. 동시에 2029년까지 200개 논리 큐비트·1억 회 양자 연산을 목표로 하는 Starling 오류정정 시스템의 연구 진척도 공개했다. 다만 Nighthawk r3, 연결형 1,040큐....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTNfMTAy/MDAxNzk0NTQzNjY4ODgz.t_WOHac0XxXdZrD7mW9nOOl_L7ojeZIzRvuoxiWK-nEg.RA9NTHtoNRsJDkb_MOlByawkDJowcwsoTE13XRbgNnsg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Fri, 13 Nov 2026 15:08:39 +0900</pubDate>
                 <tag><![CDATA[IBM,Nighthawk,r3]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Superconductor]]></category>
-                <title><![CDATA[IBM의 520큐비트 발표 — 입문편]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224475720321?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224475720321</guid>
-                
-                <description><![CDATA[✅ IBM이 발표한 520큐비트, 그래서 무엇이 달라지는 걸까요? 2026년 11월 11일, IBM이 새로운 양자컴퓨터 칩을 발표했습니다. 지금은 120개의 큐비트로 계산하지만, 2027년에는 520개로 늘리겠다는 내용입니다. [1] 큐비트는 양자컴퓨터가 계산할 때 사용하는 기본 단위입니다. 일반 컴퓨터의 비트와 비슷한 역할을 하지만, 정보를 다루는 방식은 다릅니다. 앞으로는 520개짜리 칩 두 개를 연결해 총 1,040개 큐비트로 계산하는 것이 목표입니다. 현재 1,040개가 작동한다는 뜻은 아닙니다. 이번 글에서는 양자 기술을 처음 접한 분들도 이해할 수 있도록 핵심만 설명하겠습니다. 다른 회사와의 경쟁력 비교는 다음 글에서 다루겠습니다. ✅ 1. ....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTNfMTM0/MDAxNzk0NTQ5ODg4MDUw.jUd6sMPOCjjdTwFmvBnqI5HK-7ln1YoQuLaJrW84p1Eg.D8qLWOY_j-JfcyTHxoNcuAWkCU9q1DebUe2W7af55jwg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Fri, 13 Nov 2026 15:06:39 +0900</pubDate>
-                <tag><![CDATA[IBM,Nighthawk,520]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[QEC]]></category>
-                <title><![CDATA[IonQ PriorTilt 논문 심층 분석]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224473447121?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224473447121</guid>
-                
-                <description><![CDATA[✅ BP·Relay-BP·Beam Search·Soft Decoding은 무엇이 다를까? 연구 논문: PriorTilt: Decoding quantum LDPC codes with sparse perturbations of belief propagation priors (Min Ye, Nicolas Delfosse, IonQ, 2026년 11월, arXiv:2611.13373v1). 논문 원문: arXiv HTML 전문 이 글에서는 기존에 다뤘던 QEC 코드·디코더·Walking Cat 연구를 연결하고, 여러 디코더의 차이를 같은 범죄 수사 비유로 설명한 다음 논문의 수치와 한계를 확인한다. 먼저 결론은 분명하다. PriorTilt는 새로운 물리 큐비트나 새로운 QEC 코드가 아니라, BP 기반 고전 디코더의 오류 추정 방법을 개선한 알고리즘이다. ✅ 1. 핵심 결과: 610배·4.3배·3.1배는 각각 무....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTFfMjYz/MDAxNzk0Mzk5MjkwNjk5.sEOJQUYhnLvHwHOY0OelDFCZ53DrsKoZNBj9zCux1Mwg.CgjGUhrmyIwa_q8pZYesusxoFXArG8rm0z2r3x-mnvcg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 11 Nov 2026 21:26:59 +0900</pubDate>
-                <tag><![CDATA[IonQ,PriorTilt]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
