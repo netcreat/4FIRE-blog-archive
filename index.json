@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 847,
+  "totalArchivedPosts": 848,
   "posts": [
+    {
+      "date": "2026-12-08",
+      "published": "2026-12-08T09:13:38+11:00",
+      "title": "IonQ가 공개한 Elisity와 IDQ의 연결고리",
+      "logNo": "224508061350",
+      "source": "https://blog.naver.com/4-fire/224508061350?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-08-224508061350.md",
+      "content_source": "naver_post",
+      "characters": 13925
+    },
     {
       "date": "2026-12-07",
       "published": "2026-12-07T21:41:45+11:00",

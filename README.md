@@ -2,23 +2,26 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-07T10:43:35+00:00_
+_Automatically generated: 2026-12-07T22:53:09+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
+> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
+
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 847 | 130 | 714 | 0 | 3 |
-| Recent 90 days (2026-09-08 → 2026-12-07) | 165 | 93 | 69 | 0 | 3 |
+| All | 848 | 133 | 715 | 0 | 0 |
+| Recent 90 days (2026-09-09 → 2026-12-08) | 164 | 94 | 70 | 0 | 0 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
 | 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ❌ Missing | — | `224507606703` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
 | 2026-12-06 | [미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환](posts/2026/2026-12-06-224505852669.md) | ❌ Missing | — | `224505852669` |
@@ -48,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-11-28 | [AI와 양자컴퓨팅이 발전할수록 강해지는 기업 – Synopsys(SNPS) 재분석](posts/2026/2026-11-28-224495834704.md) | ✅ Published | [AI와 양자컴퓨팅이 발전할수록 강해지는 기업, 시놉시스(SNPS)](https://netcreat.substack.com/p/ai-snps) | `224495834704` |
 | 2026-11-27 | [지금 SpaceX(SPCX)에 투자한다면?](posts/2026/2026-11-27-224494994126.md) | ❌ Missing | — | `224494994126` |
 | 2026-11-27 | [IonQ는 왜 IDEMIA와 손잡았나?](posts/2026/2026-11-27-224494897401.md) | ✅ Published | [IonQ는 왜 IDEMIA와 손잡았나?](https://netcreat.substack.com/p/ionq-idemia) | `224494897401` |
-| 2026-11-27 | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](posts/2026/2026-11-27-224494470959.md) | ✅ Published | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](https://netcreat.substack.com/p/ai) | `224494470959` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

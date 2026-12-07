@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Mon, 07 Dec 2026 19:43:19 +0900</pubDate>
+            <pubDate>Tue, 08 Dec 2026 07:52:38 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IonQ가 공개한 Elisity와 IDQ의 연결고리]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224508061350?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224508061350</guid>
+                
+                <description><![CDATA[✅ 기존 네트워크를 바꾸지 않고 양자 시대에 대비한다 2026년 12월 7일(미국 현지 발표일), IonQ의 Quantum Platform 책임자 Jordan Shapiro와 Field Quantum Security Officer Simon Sinisha Patkovic이 공동으로 기업 보안 전략을 설명하는 글을 발표했다. 이 글은 Elisity의 신원 기반 접근 제어와 IonQ의 양자내성 키 공급 기술을 하나의 기업 보안 전략으로 묶어, CIO와 CISO가 지금 무엇을 해야 하는지 구체적으로 제시한다. 특히 주목할 점은 업그레이드할 수 없는 장비는 접근을 제한하고, 기존 암호화 장비가 외부 키를 받아들일 수 있다면 데이터 경로를 그대로 유지하면서 양자내성 키를 공급한다는 두 가지 전략이다. 다만 공식 글....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMTAy/MDAxNzk2NjgxMzE2NDI0.cr_wDMfC6ce1C4ujz5hVI733SM8b_WwbjuQsBMWLwLUg.wd7amEmpX_ORXmIi050hPmBc_Sgnpl4MSYYIctguhywg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 08 Dec 2026 07:13:38 +0900</pubDate>
+                <tag><![CDATA[IonQ,아이온큐,Elisity,IDQuantique,IDQ,PQC,QKD,QSPM,ZeroTrust,Microsegmentation,CryptoAgility,양자보안,양자내성암호]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 충실도, 논리 큐비트와 진짜 확장성의 승부 2026년 11월 11일, IBM이 Nighthawk r3와 2029년 Starling 개발 현황을 공개했다. Nighthawk r3는 칩당 520개 프로그래밍 가능 큐비트, 두 칩을 결합한 1,040큐비트 시스템을 2027년에 목표로 한다. Starling은 2029년 논리 큐비트 200개에서 1억 회 연산을 목표로 한다. [1][2] IonQ 역시 2026년 Superion 256을 발표하고, 2027년 10,000개 물리 큐비트·800개 논리 큐비트, 2030년 200만 물리 큐비트·8만 논리 큐비트라는 훨씬 공격적인 로드맵을 제시했다. [3][4] 핵심 질문은 단순한 큐비트 수의 우열이 아니다. IBM은 극저온·칩 연결·오류정정·실시간 디코더를 해결해야 하고, IonQ는 대규모 이....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTNfMjY2/MDAxNzk0NTcyMjA4NzMw.UyIE_tQAPx548hhREmjn4N7ptmV6ma7Xj7DYSOQU20Ug.JfoboNpCpZZ-onkdfG4JyR1vdNRmg8_3uwxZpfFfsFog.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sat, 14 Nov 2026 08:00:00 +0900</pubDate>
                 <tag><![CDATA[IBM,Nighthawk,Starling]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Superconductor]]></category>
-                <title><![CDATA[IBM Nighthawk r3 전격 공개]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224475723315?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224475723315</guid>
-                
-                <description><![CDATA[✅ 520큐비트, 1,040큐비트 연결 계획, Starling 로드맵과 경쟁 기술 비교 2026년 11월 11일, IBM은 Quantum Developer Conference에서 차세대 초전도 프로세서 Nighthawk r3를 발표했다. 2027년 520개 프로그래밍 가능 큐비트를 탑재한 칩 2개를 연결해 1,040큐비트 시스템을 구성한다는 목표다. [1][2] 이번 발표는 단순히 큐비트 수가 늘었다는 뉴스가 아니다. IBM은 기존의 120큐비트 칩 여러 개를 연결하는 전략에서 520큐비트 대형 칩 두 개를 연결하는 구조로 방향을 수정했다. 동시에 2029년까지 200개 논리 큐비트·1억 회 양자 연산을 목표로 하는 Starling 오류정정 시스템의 연구 진척도 공개했다. 다만 Nighthawk r3, 연결형 1,040큐....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTNfMTAy/MDAxNzk0NTQzNjY4ODgz.t_WOHac0XxXdZrD7mW9nOOl_L7ojeZIzRvuoxiWK-nEg.RA9NTHtoNRsJDkb_MOlByawkDJowcwsoTE13XRbgNnsg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Fri, 13 Nov 2026 15:08:39 +0900</pubDate>
-                <tag><![CDATA[IBM,Nighthawk,r3]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
