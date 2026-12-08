@@ -1523,7 +1523,7 @@
       ]
     },
     "224505710714": {
-      "status": "published",
+      "status": "check",
       "relationship": "one_to_one",
       "substack": [
         {
@@ -1534,7 +1534,8 @@
           "language": "ko",
           "format": "summary"
         }
-      ]
+      ],
+      "reason": "User flagged this association as possibly incorrect on 2026-12-08. Substack source could not be directly verified. Keep prior candidate for review; do not treat as a confirmed publication."
     },
     "224505677117": {
       "status": "published",
@@ -1565,6 +1566,19 @@
           "US2QC"
         ]
       }
+    },
+    "224508439588": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IonQ’s Quantum Security Strategy — The Real Bottleneck Before Q-Day",
+          "english_title": "IonQ’s Quantum Security Strategy — The Real Bottleneck Before Q-Day",
+          "url": "https://netcreat.substack.com/p/c46",
+          "published_date": "2026-12-08"
+        }
+      ],
+      "reason": "Publication URL supplied by author on 2026-12-08 in context of Naver post 224508439588. Display title is provisional; live Substack title and publication timestamp could not be independently verified."
     }
   }
 }
