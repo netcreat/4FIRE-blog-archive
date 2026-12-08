@@ -5,13 +5,16 @@
 Australia/Sydney 매일 08:30 (한국 AEDT 기간 06:30, AEST 기간 07:30). 월~토 일간, 일요일 주간만 제공. 일간은 직전 미국 정규 거래일, 주간은 직전 완료 월~금 거래주간 기준. 휴장일은 휴장 명시 및 직전 브리핑 이후 신규 뉴스 중심. 자동 게시 금지.
 
 ## 2. 일간 고정 구성
-1. 미국 주요 지수 및 시장 동향: NASDAQ, S&P 500, Dow Jones, Russell 2000 확정 종가와 등락률, 원인, 영문 차트.
+1. 미국 주요 지수 및 시장 동향: NASDAQ Composite, S&P 500, Dow Jones, Russell 2000, Philadelphia Semiconductor Index(SOX) 확정 종가 및 등락률과 Bitcoin(BTC/USD) 가격 및 등락률, 원인, 영문 차트.
 2. 주요 기업 및 산업 뉴스: 실적 포함 5~10건, 중요한 뉴스가 적으면 억지로 채우지 않는다.
 3. 양자보안·암호학·DOE 동향: 양자컴퓨팅, PQC, QKD, 암호해독, 비트코인, 정부 지원.
 4. 이번 주 주요 일정: 실적, 경제지표, 기술 행사, 우주 발사.
 5. 산업별 투자 시그널: 방향, 중요도, 관련 종목 표.
 6. 종합 투자 분석: 장기 구조 변화, 단기 이슈, 위험과 기회.
 이후 독립적인 카카오톡·X 공유용 전체 요약. 신규 소식이 없는 분야도 대분류 유지; 미발견과 조사 불가 구분. 상세 본문은 한국어 한다체.
+
+### 주요 시장 지표 기준
+일간·주간·공유용 모두 위 5개 주가지수와 BTC/USD를 고정 표시한다. SOX는 필라델피아 반도체 지수이며 SOXX ETF와 혼동하지 않는다. BTC는 주가지수가 아닌 별도 암호자산으로 구분한다. 비교 차트에서는 미국 정규장 마감 16:00 ET 시점 BTC/USD 가격을 사용하고 일간은 직전 미국 거래일 동일 시각, 주간은 직전 금요일 동일 시각 대비 수익률을 계산한다. 주말·휴장일에는 최신 BTC 가격과 24시간 변화율을 별도로 시각(ET/KST) 및 출처와 함께 표시한다. 주간 비교 수익률과 주말 변동을 혼합하지 않는다. 확인 불가 시 누락 이유 명시.
 
 ## 3. 추적 산업
 AI 모델·에이전트·클라우드·네오클라우드, 반도체(GPU/ASIC/CPU/메모리/EDA/IP/파운드리), 광통신(트랜시버/실리콘 포토닉스/인터커넥트), 양자컴퓨팅(QEC/FTQC/정부 계약), 양자보안(PQC/QKD/QSPM/HSM/TPM/Secure Element/Crypto Agility), 사이버보안(Zero Trust/ID/마이크로세그멘테이션), 우주(독립 핵심 분야: 발사체/위성통신/지구관측/우주 인프라/우주 데이터센터), 전력·에너지(발전/전력망/원자력/SMR/냉각/저장), 로봇·방산(휴머노이드/자율주행/무인기/국방), 바이오(임상/FDA/유전자 편집/AI 신약), 암호화폐(비트코인/스테이블코인/암호 위협/규제), 기타 중요 산업. DOE 대형 양자 지원 별도 확인.
@@ -43,6 +46,21 @@ W48 스타일 참조: posts/2026/2026-11-29-224496585234.md. 제목, 분석 기�
 ## 12. 차트
 영문 차트: 흰 배경, 파란 가로 막대, 검은 제목·축, 실제 데이터·기간·단위, 음수는 0축 왼쪽. 주간 지수, 11개 섹터 ETF, 글로벌 자금 흐름 및 유용한 기술/산업 도식. 주간 HTML에 이미지 자체 내장. 데이터 부족 시 명시.
 
+### 디자인 참조 및 재현 코드
+아래 SVG는 실제 시장 데이터가 아닌 디자인 예시이다. 매 실행 최신 원문과 관련 템플릿을 읽고 검증된 현재 데이터로 교체한다. SVG는 참조용이며 최종 HTML에는 생성한 PNG를 내장한다.
+
+![Index and BTC chart](templates/weekly-indices.svg)
+
+![Sector chart](templates/weekly-sectors.svg)
+
+![Fund flows](templates/weekly-fund-flows.svg)
+
+![Industry value chain](templates/industry-value-chain.svg)
+
+- [차트 생성 Python 코드](templates/chart-style.py): 검증된 데이터, 기간, 단위 입력 후 PNG 생성. 수익률은 suffix="%" 사용.
+- [주간 HTML 서식](templates/weekly-briefing.html): 전체 섹션 구조와 표 스타일 참고. 예시 행을 실제 전체 행으로 교체하고 필요한 표·소제목·이미지를 추가한다.
+- 실행 환경에서 코드 실행 불가 시 동일 디자인을 재현하고 제한을 명시한다. 예시 데이터를 실제 수치로 사용하지 않는다.
+
 ## 13. 주간 네이버 HTML
 단일 날짜명 UTF-8 HTML 파일, 실제 다운로드 링크. 생성 불가 시 전체 HTML 코드 제공. 반응형, inline CSS, JS/외부 CSS/채팅 컴포넌트/내부 인용 ID 금지. 부모 width:100%;max-width:none;margin:0;padding:0. 글꼴 '나눔고딕','NanumGothic','Nanum Gothic','맑은 고딕','Malgun Gothic',Arial,sans-serif. 대제목 ✅ 15pt 굵게, 소제목 📌 11pt 굵게, 본문 10.5pt, 표 9pt, line-height:167%. 설명은 모두 실제 ul/li, 하위 중첩, 소제목 앞 빈 문단 <p>&nbsp;</p>, 주요 단락 실제 hr(border:0;border-top:1px solid #CFCFCF;margin:24px 0). 표 width="85.5%" 단독 지정, 가운데 정렬, wrapper 금지, colgroup, 헤더 가운데 흰색 굵게 #7078F8, 본문 행 #F8F9FA, 테두리 #DDDDDD 1px, collapse, padding 8px 7px, word-break:keep-all;overflow-wrap:break-word. 행·열·수치 보존. 공식 URL 실제 anchor. 영문 이미지 내장, 해시태그, 별도 습니다체 X/커뮤니티 소개글. Chrome/Edge 렌더링 본문 복사 기준, 소스 직접 붙여넣기 아님. 일반 문단 잔존 및 글자 겹침/잘림 검사.
 
@@ -55,7 +73,7 @@ X: https://x.com/netcreat
 
 ## 15. 최종 검사
 - 시드니 날짜 및 미국 거래일
-- 4개 지수 확정 종가 및 등락률
+- 5개 주가지수 확정 종가 및 등락률, BTC/USD 가격·수익률·기준 시각
 - 실제 보유·추적 종목 실적/공시
 - 미보유 기업 소개·선정 이유
 - 우주 신규 뉴스
