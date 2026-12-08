@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-08T06:32:30+00:00_
+_Automatically generated: 2026-12-08T06:35:25+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -17,10 +17,10 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [IonQ’s Quantum Security Strategy — The Real Bottleneck Before Q-Day](https://netcreat.substack.com/p/c46) | `224508439588` |
+| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ❌ Missing | — | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
-| 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ❌ Missing | — | `224507606703` |
+| 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ✅ Published | [비트코인은 양자내성으로 전환할 수 있을까?](https://netcreat.substack.com/p/c46) | `224507606703` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
 | 2026-12-06 | [미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환](posts/2026/2026-12-06-224505852669.md) | ❌ Missing | — | `224505852669` |
 | 2026-12-06 | [OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략](posts/2026/2026-12-06-224505710714.md) | ⚠️ Check | [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?](https://netcreat.substack.com/p/ai-d5e) | `224505710714` |
@@ -190,9 +190,9 @@ Total missing: **716**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ❌ Missing | — | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
-| 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ❌ Missing | — | `224507606703` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
 | 2026-12-06 | [미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환](posts/2026/2026-12-06-224505852669.md) | ❌ Missing | — | `224505852669` |
 | 2026-12-05 | [슈크렐리의 P = BQP 루머를 파헤쳐본다.](posts/2026/2026-12-05-224504887555.md) | ❌ Missing | — | `224504887555` |
@@ -918,10 +918,10 @@ _Not calculated because the public sitemap fetch failed._
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [IonQ’s Quantum Security Strategy — The Real Bottleneck Before Q-Day](https://netcreat.substack.com/p/c46) | `224508439588` |
+| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ❌ Missing | — | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
-| 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ❌ Missing | — | `224507606703` |
+| 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ✅ Published | [비트코인은 양자내성으로 전환할 수 있을까?](https://netcreat.substack.com/p/c46) | `224507606703` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
 | 2026-12-06 | [미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환](posts/2026/2026-12-06-224505852669.md) | ❌ Missing | — | `224505852669` |
 | 2026-12-06 | [OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략](posts/2026/2026-12-06-224505710714.md) | ⚠️ Check | [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?](https://netcreat.substack.com/p/ai-d5e) | `224505710714` |
