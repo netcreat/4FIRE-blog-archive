@@ -1,29 +1,31 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-08T10:56:40+00:00_
+_Automatically generated: 2026-12-08T13:08:54+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
+
+> ⚠️ Substack public sitemap could not be fetched during this run. Existing manifest mappings were kept, but live public-link validation was skipped.
 
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 851 | 130 | 717 | 0 | 4 |
-| Recent 90 days (2026-09-09 → 2026-12-08) | 167 | 91 | 72 | 0 | 4 |
+| All | 851 | 133 | 716 | 0 | 2 |
+| Recent 90 days (2026-09-09 → 2026-12-08) | 167 | 94 | 71 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
-| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ❌ Missing | — | `224508439588` |
+| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [A New Bottleneck Before Q-Day — It’s Not GPUs or Memory](https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its) | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
 | 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ✅ Published | [비트코인은 양자내성으로 전환할 수 있을까?](https://netcreat.substack.com/p/c46) | `224507606703` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
 | 2026-12-06 | [미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환](posts/2026/2026-12-06-224505852669.md) | ❌ Missing | — | `224505852669` |
 | 2026-12-06 | [OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략](posts/2026/2026-12-06-224505710714.md) | ⚠️ Check | [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?](https://netcreat.substack.com/p/ai-d5e) | `224505710714` |
-| 2026-12-06 | [9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석](posts/2026/2026-12-06-224505677117.md) | ✅ Published | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://netcreat.substack.com/p/the-pentagons-350-million-quantum) | `224505677117` |
+| 2026-12-06 | [9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석](posts/2026/2026-12-06-224505677117.md) | ⚠️ Check | — | `224505677117` |
 | 2026-12-05 | [슈크렐리의 P = BQP 루머를 파헤쳐본다.](posts/2026/2026-12-05-224504887555.md) | ❌ Missing | — | `224504887555` |
 | 2026-12-04 | [IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?](posts/2026/2026-12-04-224503929827.md) | ✅ Published | [IonQ의 Nexus Photonics — 양자컴퓨터 속 빛의 손실을 줄일 수 있을까요?](https://netcreat.substack.com/p/ionq-nexus-photonics) | `224503929827` |
 | 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
@@ -108,9 +110,9 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-10-19 | [Cisco Quantum Summit 2026 Day 1 — 양자 네트워크 전송 인프라를 어떻게 봐야 하나](posts/2026/2026-10-19-224446785603.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 1 — How Should We Evaluate Quantum Network Transmission Infrastructure?](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-1-how) | `224446785603` |
 | 2026-10-18 | [Cisco Quantum Summit 2026 Day 1 — 패널 토론](posts/2026/2026-10-18-224445836524.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-panel) | `224445836524` |
 | 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — PsiQuantum, Pete Shadbolt](posts/2026/2026-10-17-224444857373.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — PsiQuantum, Pete Shadbolt](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-psiquantum) | `224444857373` |
-| 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — 패널 토론](posts/2026/2026-10-17-224444553990.md) | ⚠️ Check | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://substack.com/home/post/p-220947419) | `224444553990` |
+| 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — 패널 토론](posts/2026/2026-10-17-224444553990.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://substack.com/home/post/p-220947419) | `224444553990` |
 | 2026-10-16 | [IonQ 3차례 유상증자 분석 — HCM은 주식을 팔고 워런트로 얼마나 벌 수 있을까?](posts/2026/2026-10-16-224443846709.md) | ❌ Missing | — | `224443846709` |
-| 2026-10-16 | [Cashless Exercise라는 옵션](posts/2026/2026-10-16-224443610974.md) | ⚠️ Check | [The Cashless Exercise Option](https://substack.com/home/post/p-220641243) | `224443610974` |
+| 2026-10-16 | [Cashless Exercise라는 옵션](posts/2026/2026-10-16-224443610974.md) | ✅ Published | [The Cashless Exercise Option](https://substack.com/home/post/p-220641243) | `224443610974` |
 | 2026-10-15 | [IonQ의 세 차례 유상증자: HCM이 얻은 옵션 가치와 기존 주주의 주당 손익](posts/2026/2026-10-15-224442909980.md) | ✅ Published | [IonQ’s Three Equity Offerings: HCM’s Option Value and the Per-Share Impact on Existing Shareholders](https://netcreat.substack.com/p/ionqs-three-equity-offerings-hcms) | `224442909980` |
 | 2026-10-15 | [IonQ는 왜 지금 또 20억 달러를 조달했을까?](posts/2026/2026-10-15-224442006517.md) | ✅ Published | [Why Is IonQ Raising Another $2 Billion Now?](https://netcreat.substack.com/p/why-is-ionq-raising-another-2-billion) | `224442006517` |
 | 2026-10-15 | [Cisco Quantum Summit 2026 Day 2 — IonQ, Mihir Bhaskar, 1kHz 이후의 진짜 과제](posts/2026/2026-10-15-224441914933.md) | ✅ Published | [IonQ's Distributed FTQC: The Real Challenge Beyond 1 kHz](https://netcreat.substack.com/p/ionqs-distributed-ftqc-the-real-challenge) | `224441914933` |
@@ -129,7 +131,7 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-10-10 | [백악관의 $6B 과학투자 발표: 새 예산은 얼마이고, 어디로 가는가?](posts/2026/2026-10-10-224437337550.md) | ✅ Published | [The White House's $6 Billion Science Investment Announcement: How Much Is New, and Where Will It Go?](https://netcreat.substack.com/p/the-white-houses-6-billion-science) | `224437337550` |
 | 2026-10-09 | [아이온큐의 다음 빅 허들은 무엇인가?](posts/2026/2026-10-09-224436465772.md) | ✅ Published | [What Is IonQ’s Next Big Hurdle?](https://netcreat.substack.com/p/what-is-ionqs-next-big-hurdle) | `224436465772` |
 | 2026-10-09 | [인터포저가 바꾸는 반도체 생태계](posts/2026/2026-10-09-224435985869.md) | ✅ Published | [How Interposers Are Reshaping the Semiconductor Ecosystem](https://netcreat.substack.com/p/how-interposers-are-reshaping-the) | `224435985869` |
-| 2026-10-09 | [미국 국방부, 양자컴퓨팅에 3억 5천만 달러 투입 — DARPA Stage C와 PsiQuantum 대출, 그리고 국가 양자전략의 변화](posts/2026/2026-10-09-224435960562.md) | ⚠️ Check | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://substack.com/home/post/p-219518246) | `224435960562` |
+| 2026-10-09 | [미국 국방부, 양자컴퓨팅에 3억 5천만 달러 투입 — DARPA Stage C와 PsiQuantum 대출, 그리고 국가 양자전략의 변화](posts/2026/2026-10-09-224435960562.md) | ✅ Published | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://substack.com/home/post/p-219518246) | `224435960562` |
 | 2026-10-09 | [구름을 뚫지 못하는 레이저로 어떻게 우주 양자통신을 할까? — Capella, Skyloom, Starlink 그리고 IonQ의 QKD 전략](posts/2026/2026-10-09-224435941091.md) | ✅ Published | [How Can Space Quantum Communications Work If Lasers Cannot Penetrate Clouds? — Capella, Skyloom, Starlink, and IonQ's QKD Strategy](https://netcreat.substack.com/p/how-can-space-quantum-communications) | `224435941091` |
 | 2026-10-08 | [GlobalFoundries Investor Day 2026 — 광학·전력·양자·IP를 선택한 파운드리](posts/2026/2026-10-08-224435624365.md) | ❌ Missing | — | `224435624365` |
 | 2026-10-08 | [EUV 없는 반도체 혁명 — Kepler Computing의 강유전체 메모리, GlobalFoundries 그리고 머스크의 Terafab](posts/2026/2026-10-08-224435475308.md) | ✅ Published | [A Semiconductor Revolution Without EUV — Kepler Computing, Ferroelectric Memory, GlobalFoundries, and Musk's Terafab](https://netcreat.substack.com/p/a-semiconductor-revolution-without) | `224435475308` |
@@ -185,12 +187,11 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **717**
+Total missing: **716**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
-| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ❌ Missing | — | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
@@ -909,15 +910,7 @@ Total missing: **717**
 
 ## Unmatched public Substack posts
 
-These are public Substack posts that exist in the sitemap but are not referenced by any Naver `logNo` in the manifest.
-
-| Substack post | Public sitemap year |
-|---|---|
-| [☕ Supporters' Lounge 오픈](https://netcreat.substack.com/p/supporters-lounge) | 2026 |
-| [The Cashless Exercise Option](https://netcreat.substack.com/p/the-cashless-exercise-option) | 2026 |
-| [IONQ, 얼마나 하락한 것인가?](https://netcreat.substack.com/p/ionq) | 2026 |
-| [Elisity Technical Deep Dive (3) — Network Data Collection, Device Identification, and AI-Driven Analysis](https://netcreat.substack.com/p/elisity-technical-deep-dive-3-network) | 2026 |
-| [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요? 그리고 비트코인은요?](https://netcreat.substack.com/p/ai-d5e) | 2026 |
+_Not calculated because the public sitemap fetch failed._
 
 ## Full Naver archive
 
@@ -927,14 +920,14 @@ These are public Substack posts that exist in the sitemap but are not referenced
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
-| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ❌ Missing | — | `224508439588` |
+| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [A New Bottleneck Before Q-Day — It’s Not GPUs or Memory](https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its) | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
 | 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ✅ Published | [비트코인은 양자내성으로 전환할 수 있을까?](https://netcreat.substack.com/p/c46) | `224507606703` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
 | 2026-12-06 | [미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환](posts/2026/2026-12-06-224505852669.md) | ❌ Missing | — | `224505852669` |
 | 2026-12-06 | [OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략](posts/2026/2026-12-06-224505710714.md) | ⚠️ Check | [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?](https://netcreat.substack.com/p/ai-d5e) | `224505710714` |
-| 2026-12-06 | [9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석](posts/2026/2026-12-06-224505677117.md) | ✅ Published | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://netcreat.substack.com/p/the-pentagons-350-million-quantum) | `224505677117` |
+| 2026-12-06 | [9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석](posts/2026/2026-12-06-224505677117.md) | ⚠️ Check | — | `224505677117` |
 | 2026-12-05 | [슈크렐리의 P = BQP 루머를 파헤쳐본다.](posts/2026/2026-12-05-224504887555.md) | ❌ Missing | — | `224504887555` |
 | 2026-12-04 | [IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?](posts/2026/2026-12-04-224503929827.md) | ✅ Published | [IonQ의 Nexus Photonics — 양자컴퓨터 속 빛의 손실을 줄일 수 있을까요?](https://netcreat.substack.com/p/ionq-nexus-photonics) | `224503929827` |
 | 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
@@ -1019,9 +1012,9 @@ These are public Substack posts that exist in the sitemap but are not referenced
 | 2026-10-19 | [Cisco Quantum Summit 2026 Day 1 — 양자 네트워크 전송 인프라를 어떻게 봐야 하나](posts/2026/2026-10-19-224446785603.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 1 — How Should We Evaluate Quantum Network Transmission Infrastructure?](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-1-how) | `224446785603` |
 | 2026-10-18 | [Cisco Quantum Summit 2026 Day 1 — 패널 토론](posts/2026/2026-10-18-224445836524.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-panel) | `224445836524` |
 | 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — PsiQuantum, Pete Shadbolt](posts/2026/2026-10-17-224444857373.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — PsiQuantum, Pete Shadbolt](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-psiquantum) | `224444857373` |
-| 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — 패널 토론](posts/2026/2026-10-17-224444553990.md) | ⚠️ Check | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://substack.com/home/post/p-220947419) | `224444553990` |
+| 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — 패널 토론](posts/2026/2026-10-17-224444553990.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://substack.com/home/post/p-220947419) | `224444553990` |
 | 2026-10-16 | [IonQ 3차례 유상증자 분석 — HCM은 주식을 팔고 워런트로 얼마나 벌 수 있을까?](posts/2026/2026-10-16-224443846709.md) | ❌ Missing | — | `224443846709` |
-| 2026-10-16 | [Cashless Exercise라는 옵션](posts/2026/2026-10-16-224443610974.md) | ⚠️ Check | [The Cashless Exercise Option](https://substack.com/home/post/p-220641243) | `224443610974` |
+| 2026-10-16 | [Cashless Exercise라는 옵션](posts/2026/2026-10-16-224443610974.md) | ✅ Published | [The Cashless Exercise Option](https://substack.com/home/post/p-220641243) | `224443610974` |
 | 2026-10-15 | [IonQ의 세 차례 유상증자: HCM이 얻은 옵션 가치와 기존 주주의 주당 손익](posts/2026/2026-10-15-224442909980.md) | ✅ Published | [IonQ’s Three Equity Offerings: HCM’s Option Value and the Per-Share Impact on Existing Shareholders](https://netcreat.substack.com/p/ionqs-three-equity-offerings-hcms) | `224442909980` |
 | 2026-10-15 | [IonQ는 왜 지금 또 20억 달러를 조달했을까?](posts/2026/2026-10-15-224442006517.md) | ✅ Published | [Why Is IonQ Raising Another $2 Billion Now?](https://netcreat.substack.com/p/why-is-ionq-raising-another-2-billion) | `224442006517` |
 | 2026-10-15 | [Cisco Quantum Summit 2026 Day 2 — IonQ, Mihir Bhaskar, 1kHz 이후의 진짜 과제](posts/2026/2026-10-15-224441914933.md) | ✅ Published | [IonQ's Distributed FTQC: The Real Challenge Beyond 1 kHz](https://netcreat.substack.com/p/ionqs-distributed-ftqc-the-real-challenge) | `224441914933` |
@@ -1040,7 +1033,7 @@ These are public Substack posts that exist in the sitemap but are not referenced
 | 2026-10-10 | [백악관의 $6B 과학투자 발표: 새 예산은 얼마이고, 어디로 가는가?](posts/2026/2026-10-10-224437337550.md) | ✅ Published | [The White House's $6 Billion Science Investment Announcement: How Much Is New, and Where Will It Go?](https://netcreat.substack.com/p/the-white-houses-6-billion-science) | `224437337550` |
 | 2026-10-09 | [아이온큐의 다음 빅 허들은 무엇인가?](posts/2026/2026-10-09-224436465772.md) | ✅ Published | [What Is IonQ’s Next Big Hurdle?](https://netcreat.substack.com/p/what-is-ionqs-next-big-hurdle) | `224436465772` |
 | 2026-10-09 | [인터포저가 바꾸는 반도체 생태계](posts/2026/2026-10-09-224435985869.md) | ✅ Published | [How Interposers Are Reshaping the Semiconductor Ecosystem](https://netcreat.substack.com/p/how-interposers-are-reshaping-the) | `224435985869` |
-| 2026-10-09 | [미국 국방부, 양자컴퓨팅에 3억 5천만 달러 투입 — DARPA Stage C와 PsiQuantum 대출, 그리고 국가 양자전략의 변화](posts/2026/2026-10-09-224435960562.md) | ⚠️ Check | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://substack.com/home/post/p-219518246) | `224435960562` |
+| 2026-10-09 | [미국 국방부, 양자컴퓨팅에 3억 5천만 달러 투입 — DARPA Stage C와 PsiQuantum 대출, 그리고 국가 양자전략의 변화](posts/2026/2026-10-09-224435960562.md) | ✅ Published | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://substack.com/home/post/p-219518246) | `224435960562` |
 | 2026-10-09 | [구름을 뚫지 못하는 레이저로 어떻게 우주 양자통신을 할까? — Capella, Skyloom, Starlink 그리고 IonQ의 QKD 전략](posts/2026/2026-10-09-224435941091.md) | ✅ Published | [How Can Space Quantum Communications Work If Lasers Cannot Penetrate Clouds? — Capella, Skyloom, Starlink, and IonQ's QKD Strategy](https://netcreat.substack.com/p/how-can-space-quantum-communications) | `224435941091` |
 | 2026-10-08 | [GlobalFoundries Investor Day 2026 — 광학·전력·양자·IP를 선택한 파운드리](posts/2026/2026-10-08-224435624365.md) | ❌ Missing | — | `224435624365` |
 | 2026-10-08 | [EUV 없는 반도체 혁명 — Kepler Computing의 강유전체 메모리, GlobalFoundries 그리고 머스크의 Terafab](posts/2026/2026-10-08-224435475308.md) | ✅ Published | [A Semiconductor Revolution Without EUV — Kepler Computing, Ferroelectric Memory, GlobalFoundries, and Musk's Terafab](https://netcreat.substack.com/p/a-semiconductor-revolution-without) | `224435475308` |

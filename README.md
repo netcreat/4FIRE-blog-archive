@@ -2,32 +2,34 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-08T10:56:40+00:00_
+_Automatically generated: 2026-12-08T13:08:54+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
+> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
+
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 851 | 130 | 717 | 0 | 4 |
-| Recent 90 days (2026-09-09 → 2026-12-08) | 167 | 91 | 72 | 0 | 4 |
+| All | 851 | 133 | 716 | 0 | 2 |
+| Recent 90 days (2026-09-09 → 2026-12-08) | 167 | 94 | 71 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
-| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ❌ Missing | — | `224508439588` |
+| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [A New Bottleneck Before Q-Day — It’s Not GPUs or Memory](https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its) | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
 | 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ✅ Published | [비트코인은 양자내성으로 전환할 수 있을까?](https://netcreat.substack.com/p/c46) | `224507606703` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
 | 2026-12-06 | [미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환](posts/2026/2026-12-06-224505852669.md) | ❌ Missing | — | `224505852669` |
 | 2026-12-06 | [OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략](posts/2026/2026-12-06-224505710714.md) | ⚠️ Check | [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?](https://netcreat.substack.com/p/ai-d5e) | `224505710714` |
-| 2026-12-06 | [9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석](posts/2026/2026-12-06-224505677117.md) | ✅ Published | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://netcreat.substack.com/p/the-pentagons-350-million-quantum) | `224505677117` |
+| 2026-12-06 | [9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석](posts/2026/2026-12-06-224505677117.md) | ⚠️ Check | — | `224505677117` |
 | 2026-12-05 | [슈크렐리의 P = BQP 루머를 파헤쳐본다.](posts/2026/2026-12-05-224504887555.md) | ❌ Missing | — | `224504887555` |
 | 2026-12-04 | [IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?](posts/2026/2026-12-04-224503929827.md) | ✅ Published | [IonQ의 Nexus Photonics — 양자컴퓨터 속 빛의 손실을 줄일 수 있을까요?](https://netcreat.substack.com/p/ionq-nexus-photonics) | `224503929827` |
 | 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
