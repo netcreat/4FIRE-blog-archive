@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 08 Dec 2026 15:36:20 +0900</pubDate>
+            <pubDate>Tue, 08 Dec 2026 19:56:27 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[Q-Networking]]></category>
+                <title><![CDATA[PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224508753837?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224508753837</guid>
+                
+                <description><![CDATA[✅ 누구의 기술이고, 누가 돈을 버는가? 2026년 12월 8일 기준. 최근 양자 보안 이슈가 부각되면서 “PQC를 잘하는 기업은 어디인가?”라는 질문을 자주 받는다. 답변으로 실스큐(SEALSQ)가 등장하는 경우가 많은데, 과연 그렇게 단순하게 답할 수 있을까? 이는 마치 “RSA를 잘하는 기업은 어디인가?”라고 묻는 것과 비슷하다. 알고리즘을 개발하는 기업, 이를 구현하는 기업, 보안 반도체를 제조하는 기업, 실제 네트워크에서 운영하는 기업은 서로 다르다. 암호 알고리즘의 안전성과 암호키의 안전성은 별개의 문제다. 그리고 양자 보안 기술과 양자 컴퓨터를 연결하는 기술도 구분해야 한다. 이미 2025년부터 이 문제를 여러 글에서 다뤄왔....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfNTMg/MDAxNzk2NzE1MzAzNjM2.qdqlwy1l6vZ51qXYes5UyKtIqEHofdzlfxLuzDp_9DMg.a3XXJNqcfnsjFPwKyRKygd4mNzNB3PbxN7pYEk6NGnog.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 08 Dec 2026 16:53:58 +0900</pubDate>
+                <tag><![CDATA[5586,PQC,QKD,양자내성암호,양자보안,SEALSQ,IonQ,IDQuantique,TPM,HSM,SecureElement,Cloudflare,Zscaler,QSPM,CryptoAgility,포토닉인터커넥트,양자컴퓨터]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ FAA 전국 항공 운항 중단 2026년 11월 16일 기준 분석. 11월 13일 미국 FAA는 전국 출발 항공편의 운항을 일시 중단했다. 통신망의 이상이 여러 항로관제센터에 영향을 주었기 때문이다. 핵심은 “광케이블 전환 작업 중 신형 라우터를 연결했다”라는 사건 자체보다, 원격 시설의 비정상적인 동작이 국가 공통 통신 기반에 어떻게 전파됐고 왜 충분히 격리되지 않았는가라는 질문이다. 이번 글은 확인된 사실, 기술적 가설, 제안 가능한 해결책을 분리한다. IonQ의 Elisity를 비롯한 보안·통신 기술도 실제 지원 범위 안에서 평가한다. 이 글은 FAA·미 교통부·장비사·사업자 공식 자료와 언론 보도에 기반한 독립 분석이며, FAA 공식 사고 원....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTZfMTk4/MDAxNzk0ODI0NDc4NjQ2.uhJ-KSUbBAQkQhngl4VRHBqb64D-6M5wM3WXdPm1Qm0g.y1IGPrhVPdtU1VYW5YcTTevk-4QJPvZr6EGXqBP6WU0g.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Mon, 16 Nov 2026 19:46:16 +0900</pubDate>
                 <tag><![CDATA[FAA,IonQ,Elisity,FTI,FENS,BNATCS]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ 임원 보상은 적절한가? 연봉·성과급·RSU·PSU의 신·구 경영진 비교]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224477127723?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224477127723</guid>
-                <description><![CDATA[✅ 연봉·성과급·정기 PSU와 타사 비교 IonQ의 2025년 신임 경영진 보상은 공시상 총액이 매우 크지만, 상당 부분은 3년치 조건부 PSU의 회계상 평가액과 일회성 영입·이직 보전 RSU다. 공시 총액을 1년 실제 수령액으로 해석하면 결론이 왜곡된다. 이 글에서는 ① 연봉·연간 성과급 ② 일회성 보상을 제외한 정기 장기보상 ③ PSU 지급 주식 수 ④ 구 경영진·비슷한 시기 상장한 기술기업 비교 순으로 분석한다. 분석 기준: 2025 회계연도, 2026년 공개된 SEC Proxy Statement. 모든 금액은 미국 달러(USD)이며, 확인된 사실과 비교 계산을 구분한다. ✅ 1. 보상 항목을 먼저 구분해야 한다 PSU는 성과 100% 달성을 가정해 설정한 목표 주식보상.......]]></description>
-                
-                <pubDate>Sat, 14 Nov 2026 20:05:58 +0900</pubDate>
-                <tag><![CDATA[Ionq,PSU,RSU,LTI]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

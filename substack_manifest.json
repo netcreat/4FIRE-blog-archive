@@ -1549,6 +1549,36 @@
         }
       ],
       "reason": "Mapping explicitly confirmed by the author on 2026-12-08. Display title uses the Naver title; Substack title and exact publication date could not be independently verified."
+    },
+    "224505677117": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy",
+          "url": "https://netcreat.substack.com/p/the-pentagons-350-million-quantum",
+          "published_date": "2026-10-09"
+        }
+      ],
+      "auto_match": {
+        "method": "shared_sources_and_identifiers",
+        "score": 190,
+        "matched_at": "2026-12-08T10:56:40+00:00",
+        "shared_urls": [
+          "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage"
+        ],
+        "shared_identifiers": [
+          "CMOS",
+          "DARPA",
+          "FTQC",
+          "IBM",
+          "NVIDIA",
+          "QBI",
+          "QEC",
+          "QPU",
+          "US2QC"
+        ]
+      }
     }
   }
 }

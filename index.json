@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 850,
+  "totalArchivedPosts": 851,
   "posts": [
+    {
+      "date": "2026-12-08",
+      "published": "2026-12-08T18:53:58+11:00",
+      "title": "PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실",
+      "logNo": "224508753837",
+      "source": "https://blog.naver.com/4-fire/224508753837?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-08-224508753837.md",
+      "content_source": "naver_post",
+      "characters": 23713
+    },
     {
       "date": "2026-12-08",
       "published": "2026-12-08T14:57:31+11:00",
