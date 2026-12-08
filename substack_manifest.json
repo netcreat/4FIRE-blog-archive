@@ -1567,18 +1567,18 @@
         ]
       }
     },
-    "224508439588": {
+    "224507606703": {
       "status": "published",
       "relationship": "one_to_one",
       "substack": [
         {
-          "title": "IonQ’s Quantum Security Strategy — The Real Bottleneck Before Q-Day",
-          "english_title": "IonQ’s Quantum Security Strategy — The Real Bottleneck Before Q-Day",
+          "title": "비트코인은 양자내성으로 전환할 수 있을까?",
+          "english_title": "Can Bitcoin Transition to Post-Quantum Cryptography?",
           "url": "https://netcreat.substack.com/p/c46",
           "published_date": "2026-12-08"
         }
       ],
-      "reason": "Publication URL supplied by author on 2026-12-08 in context of Naver post 224508439588. Display title is provisional; live Substack title and publication timestamp could not be independently verified."
+      "reason": "Mapping explicitly confirmed by the author on 2026-12-08. Display title uses the Naver title; Substack title and exact publication date could not be independently verified."
     }
   }
 }
