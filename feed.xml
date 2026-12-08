@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 08 Dec 2026 07:52:38 +0900</pubDate>
+            <pubDate>Tue, 08 Dec 2026 15:31:58 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224508439588?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224508439588</guid>
+                
+                <description><![CDATA[✅ IonQ의 양자보안 경쟁력 — Q-Day보다 먼저 찾아오는 구축 병목(Deployment Bottleneck) 12월 7일 Decode39에 공개된 IonQ Italia CEO 마르코 피스토이아(Marco Pistoia)의 인터뷰는 양자보안 시장의 수요뿐 아니라 실제 전환을 완료할 수 있는 시간에 주목하게 한다. 양자컴퓨터가 언제 기존 암호를 위협할 것인지도 중요하지만, 그 전에 수많은 기업이 얼마나 빠르게 보안 체계를 전환할 수 있는지가 더 현실적인 문제다. 이번 글의 핵심은 Mosca의 부등식에서 Y, 즉 전환 시간을 줄이는 것이 IonQ의 제품 통합 전략과 어떻게 연결되는가이다. 시장 수요와 공급 능력이라는 관점에, 공급된 제품을 실제 운영 환경에 설치하고 검증할 수 있는....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMTQg/MDAxNzk2NzAxNTEzMDY1.6PU4yxfvrGe1Es5u3AE92p5Emx1mX4--GpPpwVg5iRgg.BdQRZaXxTlx4IWSFrPb3CTKTDAeRs9wpz-Koa9ttwrUg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 08 Dec 2026 12:57:31 +0900</pubDate>
+                <tag><![CDATA[IonQ,아이온큐,MarcoPistoia,양자보안,PQC,QKD,Elisity,IDQuantique,MoscaInequality,DeploymentBottleneck,ZeroTrust,QSPM,CryptoAgility,QDay,HNDL,양자내성암호]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IonQ의 민간 시장 확대와 크로스 셀링]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224508116028?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224508116028</guid>
+                
+                <description><![CDATA[✅ 유타주 Notch 계약부터 2027년 신규 수주 후보까지 2026년 12월 7일 미국 현지 시간, IonQ는 유타주의 민간 클라우드 기업 Notch Compute와 3년간 양자컴퓨팅·보안·센싱 제품 및 서비스를 공급하는 계획을 발표했다. 공식 자료 이번 계약에서 중요한 것은 Tempo 한 대보다 민간 자본이 복수 제품을 구매하고 다시 최종 고객에게 서비스하는 사업 모델이다. 미국 주별 양자 정책, 지역 거점 계약, 순수 민간 수요, 관계사 거래 및 향후 수주 후보를 나누어 살펴본다. 기준일은 2026년 12월 8일(시드니)이다. 공개 발표를 기준으로 한 주요 사례 목록이다. 비공개 계약을 포함한 전수 목록은 아니며, 계약 금액은 미국 달러 기준이다. ✅ 1. Not....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMjU4/MDAxNzk2Njg1NzE2OTk5.FcagT-eL_hRzkKIsL4m5pXwQ2M3VRGDuCfKFZs65pKYg.7CxKzwJ8XA-Tu3U0xRZcPrSIbooeiD1xh79oPdyUGSEg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 08 Dec 2026 08:37:13 +0900</pubDate>
+                <tag><![CDATA[아이온큐,IONQ,NotchCompute,HorizonQuantum,SDT,QuantumBasel,Congruity360,SkyWater,Qolab,DWave,Elisity,IDQuantique,FloridaLambdaRail,FIU,Superion256,Tempo,양자컴퓨팅,양자보안,크로스셀링,민간계약,AQ]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -691,34 +719,6 @@
                 
                 <pubDate>Sat, 14 Nov 2026 20:05:58 +0900</pubDate>
                 <tag><![CDATA[Ionq,PSU,RSU,LTI]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ CFO·COO Inder Singh 퇴임]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224476946010?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224476946010</guid>
-                
-                <description><![CDATA[✅ 9월 1일 355,094주 매도계획이 말해주는 것 2026년 11월 14일 기준 분석. 인더 싱(Inder M. Singh)의 경영진 퇴임 발표를 2026년 9월 1일의 Rule 10b5-1 거래계획, RSU 베스팅 일정, 실제 Form 4 세금 납부 거래, IonQ 퇴직보상계약과 함께 대조했다. 핵심: 355,094주는 이미 행사·현금화한 주식이 아니라, 거래계획 기간인 2027년 말까지 베스팅될 것으로 예상되는 RSU의 세전 총수량이다. 정확히 80,147주와 274,947주의 합계로 계산된다. 쟁점: 계획 채택일이 9월 8일 Investor Day 이전이고 약 70일 뒤 Inder가 직책에서 물러난 것은 사실이다. 그러나 이것만으로 계획된 퇴임, 회사 주도 해고, 건강 문제를 입증할 수 없다. 자료의 성격....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTRfNTEg/MDAxNzk0NjM4NzExODUx._PHK8Cz_lkapMdu8hRL9zQMfX26e4D2s7cseRmkvT8sg.C6vF79aJx3iPlBgQUN1niwG5-Dzcraus9tVEhEPGzigg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sat, 14 Nov 2026 16:21:47 +0900</pubDate>
-                <tag><![CDATA[IonQ,InderSingh,CFO,COO]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Superconductor]]></category>
-                <title><![CDATA[IBM vs IonQ 2026–2033+ 로드맵 심층 비교]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224476241770?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224476241770</guid>
-                
-                <description><![CDATA[✅ 충실도, 논리 큐비트와 진짜 확장성의 승부 2026년 11월 11일, IBM이 Nighthawk r3와 2029년 Starling 개발 현황을 공개했다. Nighthawk r3는 칩당 520개 프로그래밍 가능 큐비트, 두 칩을 결합한 1,040큐비트 시스템을 2027년에 목표로 한다. Starling은 2029년 논리 큐비트 200개에서 1억 회 연산을 목표로 한다. [1][2] IonQ 역시 2026년 Superion 256을 발표하고, 2027년 10,000개 물리 큐비트·800개 논리 큐비트, 2030년 200만 물리 큐비트·8만 논리 큐비트라는 훨씬 공격적인 로드맵을 제시했다. [3][4] 핵심 질문은 단순한 큐비트 수의 우열이 아니다. IBM은 극저온·칩 연결·오류정정·실시간 디코더를 해결해야 하고, IonQ는 대규모 이....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTNfMjY2/MDAxNzk0NTcyMjA4NzMw.UyIE_tQAPx548hhREmjn4N7ptmV6ma7Xj7DYSOQU20Ug.JfoboNpCpZZ-onkdfG4JyR1vdNRmg8_3uwxZpfFfsFog.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sat, 14 Nov 2026 08:00:00 +0900</pubDate>
-                <tag><![CDATA[IBM,Nighthawk,Starling]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
