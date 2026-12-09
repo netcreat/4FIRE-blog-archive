@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Wed, 09 Dec 2026 08:33:49 +0900</pubDate>
+            <pubDate>Wed, 09 Dec 2026 13:47:02 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자일반]]></category>
+                <title><![CDATA[비트코인의 양자내성 전환은 어디까지 왔는가?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224509790110?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224509790110</guid>
+                
+                <description><![CDATA[✅ SHRINCS, P-521 그리고 사토시의 코인 12월 7일 미국 시간, Antoine Poinsot이 공개한 개발자 10인의 설계안이 주목받고 있다. 핵심은 기존 secp256k1을 신규 출력 형식에서 제외하고 SHA-256 기반 SHRINCS와 선택적 P-521 경로, 그리고 ECC 폐기 정책을 결합하는 것이다. 이틀 전 비트코인은 양자내성으로 전환할 수 있을까?에서 Lamport 일회용 서명, Espresso의 PQSB, 거래 수수료와 마이그레이션의 현실을 분석했다. 이번에는 그 설명을 반복하기보다 신규 설계의 기술적 의미와 다른 후보들의 절충점을 집중적으로 살펴본다. 결론부터 말하면, 비트코인은 기술적으로 양자내성으로 전환할 수 있다. 그러나 새로운 서명 알고리즘을 도입하....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDlfMTY5/MDAxNzk2Nzg0NDE3MTQ5.tFLT68B7Cji7a68so8QJpnFcbY4tcRcuBp_yfByVstQg.eBeRK-KDuLZRaHA2gi6VrwqFIBGrJiNk9EElFra1ZVwg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 09 Dec 2026 13:27:53 +0900</pubDate>
+                <tag><![CDATA[비트코인,양자컴퓨터,양자내성암호,PQC,SHRINCS,P521,P2MR,Tripwire,BIP360,BIP361,PQSB,SHA256,NIST,QDay,암호민첩성]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -207,7 +221,7 @@
 
             <item>
                 <author>4-fire</author>
-                <category><![CDATA[투자전략]]></category>
+                <category><![CDATA[건강]]></category>
                 <title><![CDATA[근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해]]></title>
                 <link><![CDATA[https://blog.naver.com/4-fire/224502768972?fromRss=true&trackingCode=rss]]></link>
                 <guid>https://blog.naver.com/4-fire/224502768972</guid>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 86계단 상승과 136계단 하락, 기관들은 실제로 얼마나 사고팔았나? 2026년 3분기 IonQ 기관투자자 자료에서 가장 눈에 띄는 수치는 기관 보유주식 -15.97%와 계산상 보유비율 55.47% → 43.43%다. 그러나 이 두 수치만으로 기관투자자들이 일제히 이탈했다고 결론 내릴 수는 없다. 이번 분석에서는 Q2·Q3 상위 200개 기관의 순위 이동, Nasdaq 기관별 보고자료의 실제 보유주식 증감, 그리고 신규 매수·재진입·Top 200 진입·목록 이탈을 각각 구분했다. 분석 기준: 2026년 11월 17일에 정리된 Nasdaq Q2·Q3 자료 및 자체 기관명 표준화 시트. 기관명 기반 비교 결과이며 기관별 CIK 전수 검증과는 다를 수 있다.  핵심 결론을 먼저 정리하....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTdfMTA0/MDAxNzk0OTA2ODU1MjYx.Qo1_PrRABwXikfgzHtnno9QOmjGHnNabbOf55sHZZykg.x0ud-bi8dV7zLViHbtqEuThb2VV5T2D-Ov6YAY7QV8Yg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 17 Nov 2026 18:15:07 +0900</pubDate>
                 <tag><![CDATA[IonQ,13F]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[라우터 한 대가 아니라 장애 격리 실패가 남긴 질문]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224479524660?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224479524660</guid>
-                
-                <description><![CDATA[✅ FAA 전국 항공 운항 중단 2026년 11월 16일 기준 분석. 11월 13일 미국 FAA는 전국 출발 항공편의 운항을 일시 중단했다. 통신망의 이상이 여러 항로관제센터에 영향을 주었기 때문이다. 핵심은 “광케이블 전환 작업 중 신형 라우터를 연결했다”라는 사건 자체보다, 원격 시설의 비정상적인 동작이 국가 공통 통신 기반에 어떻게 전파됐고 왜 충분히 격리되지 않았는가라는 질문이다. 이번 글은 확인된 사실, 기술적 가설, 제안 가능한 해결책을 분리한다. IonQ의 Elisity를 비롯한 보안·통신 기술도 실제 지원 범위 안에서 평가한다. 이 글은 FAA·미 교통부·장비사·사업자 공식 자료와 언론 보도에 기반한 독립 분석이며, FAA 공식 사고 원....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTZfMTk4/MDAxNzk0ODI0NDc4NjQ2.uhJ-KSUbBAQkQhngl4VRHBqb64D-6M5wM3WXdPm1Qm0g.y1IGPrhVPdtU1VYW5YcTTevk-4QJPvZr6EGXqBP6WU0g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Mon, 16 Nov 2026 19:46:16 +0900</pubDate>
-                <tag><![CDATA[FAA,IonQ,Elisity,FTI,FENS,BNATCS]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

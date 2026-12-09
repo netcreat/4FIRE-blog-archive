@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 851,
+  "totalArchivedPosts": 852,
   "posts": [
+    {
+      "date": "2026-12-09",
+      "published": "2026-12-09T15:27:53+11:00",
+      "title": "비트코인의 양자내성 전환은 어디까지 왔는가?",
+      "logNo": "224509790110",
+      "source": "https://blog.naver.com/4-fire/224509790110?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-09-224509790110.md",
+      "content_source": "naver_post",
+      "characters": 25957
+    },
     {
       "date": "2026-12-08",
       "published": "2026-12-08T18:53:58+11:00",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:34:17+00:00",
+  "generated_at": "2026-12-09T04:47:33+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,39 @@
     }
   },
   "summary": {
-    "total": 851,
+    "total": 852,
     "published": 133,
-    "missing": 716,
+    "missing": 717,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-09",
-    "end": "2026-12-08",
-    "total": 167,
+    "start": "2026-09-10",
+    "end": "2026-12-09",
+    "total": 168,
     "published": 94,
-    "missing": 71,
+    "missing": 72,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-09",
+        "title": "비트코인의 양자내성 전환은 어디까지 왔는가?",
+        "logNo": "224509790110",
+        "url": "https://blog.naver.com/4-fire/224509790110?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-09-224509790110.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-08",
