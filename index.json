@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 852,
+  "totalArchivedPosts": 853,
   "posts": [
+    {
+      "date": "2026-12-09",
+      "published": "2026-12-09T17:38:39+11:00",
+      "title": "로켓랩(Rocket Lab), NASA GDC 계약 수주",
+      "logNo": "224509965988",
+      "source": "https://blog.naver.com/4-fire/224509965988?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-09-224509965988.md",
+      "content_source": "naver_post",
+      "characters": 10178
+    },
     {
       "date": "2026-12-09",
       "published": "2026-12-09T15:27:53+11:00",

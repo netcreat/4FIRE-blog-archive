@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Wed, 09 Dec 2026 14:21:40 +0900</pubDate>
+            <pubDate>Wed, 09 Dec 2026 20:24:24 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[스페이스]]></category>
+                <title><![CDATA[로켓랩(Rocket Lab), NASA GDC 계약 수주]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224509965988?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224509965988</guid>
+                
+                <description><![CDATA[✅ 창과 방패, Gauss 전기추진 그리고 수직계열화 2026년 12월 8일(미국 현지), Rocket Lab은 NASA의 GDC 임무에 사용할 위성의 개발부터 궤도 운영까지 맡는 최대 3,680만 달러 규모 계약을 발표했다. 계약 금액보다 중요한 것은 자체 전기추진 시스템 Gauss를 적용한 최초의 All-Electric Photon 위성을 실제 NASA 임무에 투입하고, 위성 제작·발사·운영을 통합 제공한다는 점이다. NASA의 발표에는 Impulse Space도 포함돼 있다. 향후 위성군 전체를 Rocket Lab이 수주했다는 뜻은 아니다. ✅ 1. 계약 주요 내용 NASA는 2026년 초 경쟁 방식으로 진행한 임무 개념 설계 단계에서도 Rocket Lab을 선정했다. 이번 계약은 개념 연구에서 실제 임....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDlfMTk2/MDAxNzk2Nzk4MTMyOTQ2.eVLLZxaM9yK4UvX2b7oxK790Op6UzVrUrsNhDLOW_7gg.eHJ23aGBnYH79S9l3M4uMyFbksy6VKBqjSTH1zRtikEg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 09 Dec 2026 15:38:39 +0900</pubDate>
+                <tag><![CDATA[RocketLab,RKLB,로켓랩,NASA,GDC,Sword,Shield,Photon,Gauss,Electron,ImpulseSpace,전기추진,우주기상,위성,수직계열화]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 들어가며 — 양자컴퓨터 경쟁이 QPU 밖으로 확장되고 있다 2026년 11월 16일 IBM은 Fermilab·NVIDIA와 함께 모듈형 양자컴퓨터를 위한 공동 설계(Co-design) 플랫폼을 추진한다고 발표했다. 이와 함께 양자컴퓨터의 슈퍼컴퓨팅 자원 관리, IBM·RIKEN의 과학 계산 성과가 공개됐고, NVIDIA는 별도로 새로운 QEC 디코더 연구를 발표했다. 겉으로는 서로 다른 발표지만 공통된 메시지는 명확하다. 양자컴퓨터의 발전을 가로막는 문제는 큐비트 숫자만이 아니라 모듈 간 통신, 양자정보 저장, 실시간 디코딩, 고전 연산 자원과의 통합이라는 점이다. 이번 글에서는 그 새로운 발표와 디코딩 기술을 분석한다. IBM Nighthawk r3·Starling의 기존 로....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTdfMzcg/MDAxNzk0OTE3NzA5ODIy.qZksMmk_Wkrfs5leTWTJKg-28vulb2HTLd4gudJhUaMg.19Bw7_412jRIfqjsnt06ZUU8gdlDn9fiLii5D6uFDUQg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Wed, 18 Nov 2026 07:40:00 +0900</pubDate>
                 <tag><![CDATA[IBM,Fermilab,NVIDIA,TCBP,JOBS]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ 2026년 3분기 기관투자자 13F 분석]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224480855724?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224480855724</guid>
-                
-                <description><![CDATA[✅ 86계단 상승과 136계단 하락, 기관들은 실제로 얼마나 사고팔았나? 2026년 3분기 IonQ 기관투자자 자료에서 가장 눈에 띄는 수치는 기관 보유주식 -15.97%와 계산상 보유비율 55.47% → 43.43%다. 그러나 이 두 수치만으로 기관투자자들이 일제히 이탈했다고 결론 내릴 수는 없다. 이번 분석에서는 Q2·Q3 상위 200개 기관의 순위 이동, Nasdaq 기관별 보고자료의 실제 보유주식 증감, 그리고 신규 매수·재진입·Top 200 진입·목록 이탈을 각각 구분했다. 분석 기준: 2026년 11월 17일에 정리된 Nasdaq Q2·Q3 자료 및 자체 기관명 표준화 시트. 기관명 기반 비교 결과이며 기관별 CIK 전수 검증과는 다를 수 있다.  핵심 결론을 먼저 정리하....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTdfMTA0/MDAxNzk0OTA2ODU1MjYx.Qo1_PrRABwXikfgzHtnno9QOmjGHnNabbOf55sHZZykg.x0ud-bi8dV7zLViHbtqEuThb2VV5T2D-Ov6YAY7QV8Yg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Tue, 17 Nov 2026 18:15:07 +0900</pubDate>
-                <tag><![CDATA[IonQ,13F]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

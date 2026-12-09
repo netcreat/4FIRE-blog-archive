@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-09T05:22:09+00:00_
+_Automatically generated: 2026-12-09T11:24:57+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 852 | 134 | 716 | 0 | 2 |
-| Recent 90 days (2026-09-10 → 2026-12-09) | 168 | 95 | 71 | 0 | 2 |
+| All | 853 | 134 | 717 | 0 | 2 |
+| Recent 90 days (2026-09-10 → 2026-12-09) | 169 | 95 | 72 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
 | 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [A New Bottleneck Before Q-Day — It’s Not GPUs or Memory](https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its) | `224508439588` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-11-29 | [미국 FAA 501억 달러 추가 예산과 NSA의 양자보안 전환](posts/2026/2026-11-29-224496726070.md) | ❌ Missing | — | `224496726070` |
 | 2026-11-29 | [근육통의 이해 #02 – 날개죽지가 뻐근한데 어깨와 위팔까지 아프다면? 극하근(Infraspinatus)의 이해](posts/2026/2026-11-29-224496601541.md) | ❌ Missing | — | `224496601541` |
 | 2026-11-29 | [미국 증시 주간 브리핑(2026 W48) — AI 반등과 기술 주권 경쟁](posts/2026/2026-11-29-224496585234.md) | ❌ Missing | — | `224496585234` |
-| 2026-11-29 | [글로벌 경제 위험과 투자자가 추적해야 할 지표](posts/2026/2026-11-29-224496552194.md) | ❌ Missing | — | `224496552194` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

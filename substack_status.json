@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:22:09+00:00",
+  "generated_at": "2026-12-09T11:24:57+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 852,
+    "total": 853,
     "published": 134,
-    "missing": 716,
+    "missing": 717,
     "skip": 0,
     "check": 2
   },
@@ -34,15 +34,29 @@
     "days": 90,
     "start": "2026-09-10",
     "end": "2026-12-09",
-    "total": 168,
+    "total": 169,
     "published": 95,
-    "missing": 71,
+    "missing": 72,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-09",
+        "title": "로켓랩(Rocket Lab), NASA GDC 계약 수주",
+        "logNo": "224509965988",
+        "url": "https://blog.naver.com/4-fire/224509965988?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-09-224509965988.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-09",
