@@ -1570,6 +1570,21 @@
         }
       ],
       "reason": "Publication URL supplied by author on 2026-12-09 Australia/Sydney. Title follows the prepared English edition; exact publication date could not be independently verified."
+    },
+    "224509790110": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?",
+          "english_title": "Can Bitcoin Survive the Age of Quantum Computers?",
+          "url": "https://netcreat.substack.com/p/1f2",
+          "published_date": "2026-12-09",
+          "language": "ko",
+          "format": "summary"
+        }
+      ],
+      "reason": "Publication URL explicitly supplied by the author on 2026-12-09 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
     }
   }
 }
