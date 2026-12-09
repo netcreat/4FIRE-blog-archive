@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:47:33+00:00",
+  "generated_at": "2026-12-09T05:22:09+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -25,8 +25,8 @@
   },
   "summary": {
     "total": 852,
-    "published": 133,
-    "missing": 717,
+    "published": 134,
+    "missing": 716,
     "skip": 0,
     "check": 2
   },
@@ -35,8 +35,8 @@
     "start": "2026-09-10",
     "end": "2026-12-09",
     "total": 168,
-    "published": 94,
-    "missing": 72,
+    "published": 95,
+    "missing": 71,
     "skip": 0,
     "check": 2
   },
@@ -51,11 +51,19 @@
         "url": "https://blog.naver.com/4-fire/224509790110?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-12-09-224509790110.md"
       },
-      "status": "missing",
-      "status_label": "❌ Missing",
-      "relationship": null,
-      "substack": [],
-      "reason": null
+      "status": "published",
+      "status_label": "✅ Published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?",
+          "url": "https://netcreat.substack.com/p/1f2",
+          "published_date": "2026-12-09",
+          "part": null,
+          "public_state": "unverified"
+        }
+      ],
+      "reason": "Publication URL explicitly supplied by the author on 2026-12-09 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
     },
     {
       "naver": {

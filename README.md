@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-09T04:47:33+00:00_
+_Automatically generated: 2026-12-09T05:22:09+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,14 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 852 | 133 | 717 | 0 | 2 |
-| Recent 90 days (2026-09-10 → 2026-12-09) | 168 | 94 | 72 | 0 | 2 |
+| All | 852 | 134 | 716 | 0 | 2 |
+| Recent 90 days (2026-09-10 → 2026-12-09) | 168 | 95 | 71 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ❌ Missing | — | `224509790110` |
+| 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
 | 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [A New Bottleneck Before Q-Day — It’s Not GPUs or Memory](https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its) | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
