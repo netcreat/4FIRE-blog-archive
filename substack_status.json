@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:24:57+00:00",
+  "generated_at": "2026-12-10T03:01:42+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,18 +24,18 @@
     }
   },
   "summary": {
-    "total": 853,
+    "total": 854,
     "published": 134,
-    "missing": 717,
+    "missing": 718,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-10",
-    "end": "2026-12-09",
-    "total": 169,
-    "published": 95,
+    "start": "2026-09-11",
+    "end": "2026-12-10",
+    "total": 168,
+    "published": 94,
     "missing": 72,
     "skip": 0,
     "check": 2
@@ -43,6 +43,20 @@
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-10",
+        "title": "21초 만에 비트코인 개인키를 복원한다?",
+        "logNo": "224510987828",
+        "url": "https://blog.naver.com/4-fire/224510987828?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-10-224510987828.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-09",

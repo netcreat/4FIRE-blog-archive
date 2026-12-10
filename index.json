@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 853,
+  "totalArchivedPosts": 854,
   "posts": [
+    {
+      "date": "2026-12-10",
+      "published": "2026-12-10T13:58:55+11:00",
+      "title": "21초 만에 비트코인 개인키를 복원한다?",
+      "logNo": "224510987828",
+      "source": "https://blog.naver.com/4-fire/224510987828?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-10-224510987828.md",
+      "content_source": "naver_post",
+      "characters": 20793
+    },
     {
       "date": "2026-12-09",
       "published": "2026-12-09T17:38:39+11:00",

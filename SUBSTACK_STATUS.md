@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-09T11:24:57+00:00_
+_Automatically generated: 2026-12-10T03:01:42+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 853 | 134 | 717 | 0 | 2 |
-| Recent 90 days (2026-09-10 → 2026-12-09) | 169 | 95 | 72 | 0 | 2 |
+| All | 854 | 134 | 718 | 0 | 2 |
+| Recent 90 days (2026-09-11 → 2026-12-10) | 168 | 94 | 72 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ❌ Missing | — | `224510987828` |
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
@@ -184,15 +185,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-13 | [IonQ Investor Day 2026 (3) - 256-bit ECC를 깨는 ‘설계도’를 공개](posts/2026/2026-09-13-224409778136.md) | ❌ Missing | — | `224409778136` |
 | 2026-09-12 | [IonQ Investor Day 2026 (2) - Superion의 실체](posts/2026/2026-09-12-224409158640.md) | ❌ Missing | — | `224409158640` |
 | 2026-09-11 | [IonQ Investor Day 2026 (1) - 애널리스트 Q&A](posts/2026/2026-09-11-224408261414.md) | ❌ Missing | — | `224408261414` |
-| 2026-09-10 | [IonQ Investor Day 2026, 왜 주가는 오르지 않았나](posts/2026/2026-09-10-224407142729.md) | ❌ Missing | — | `224407142729` |
-| 2026-09-10 | [1kHz를 넘은 Quantum Interconnect와 Quantum Foundry - IonQ Investor Day 2026](posts/2026/2026-09-09-224406536001.md) | ✅ Published | [Quantum Interconnect Exceeds 1 kHz, and the Rise of the Quantum Foundry — IonQ Investor Day 2026](https://netcreat.substack.com/p/quantum-interconnect-exceeds-1-khz) | `224406536001` |
 
 ## Missing from Substack
 
-Total missing: **717**
+Total missing: **718**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ❌ Missing | — | `224510987828` |
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
@@ -918,10 +918,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 853 Naver posts</summary>
+<summary>Show all 854 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ❌ Missing | — | `224510987828` |
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |

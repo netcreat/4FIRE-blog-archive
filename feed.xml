@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Wed, 09 Dec 2026 20:24:24 +0900</pubDate>
+            <pubDate>Thu, 10 Dec 2026 12:01:11 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[Superconductor]]></category>
+                <title><![CDATA[21초 만에 비트코인 개인키를 복원한다?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224510987828?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224510987828</guid>
+                
+                <description><![CDATA[✅ 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미 2026년 12월 8일, Tanuj Khattar, Adam Zalcman, Martin Ekerå, Ryan Babbush, Craig Gidney 연구진이 타원곡선 암호에 대한 분산 양자 공격 연구를 arXiv에 공개했다. 논문은 충분한 성능의 내결함성 양자컴퓨터 여러 대를 활용하면 공개키가 알려진 이후의 연산 시간을 수분에서 약 21초로 줄일 수 있다고 제시한다. 핵심은 새로운 양자컴퓨터의 실증이 아니라, 기존 양자 알고리즘의 병렬화를 통한 지연시간 감소이다. 구글의 알고리즘 연구와 IonQ의 하드웨어 특화 자원 추정은 서로 보완적이다. 최근 작성한 비트코인의 양자내성 전환은 어디까지 왔는가? 및 비트코인은 양자내성으로 전....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfNTAg/MDAxNzk2ODYxNDE3MDYy.UZRKW_4G2yL4q5BQC38G0TMAjjwtWVtcjdujvlmTNakg.TkMUj8o6Mzk5HiFF3MmTdAPMZJ3lP1ZkeMVfbF3V-7Ug.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 10 Dec 2026 11:58:55 +0900</pubDate>
+                <tag><![CDATA[양자컴퓨팅,분산양자컴퓨팅,아이온큐,IonQ,GoogleQuantumAI,비트코인,이더리움,양자내성암호,QDay,양자오류정정,qLDPC,WalkingCat,양자네트워크,FTQC]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 양자 섹터 동조화와 희석의 실제 영향 아이온큐(IONQ)의 주가 하락을 유상증자와 기업 인수에 따른 희석만으로 설명할 수 있을까? 이를 판단하기 위해 IONQ와 다른 양자컴퓨팅 기업·시장 지표의 일별 수익률 상관관계를 분석하고, 네 기업의 장기 발행주식 수 변화를 SEC 공시로 비교했다. 분석 결과, 최근 60거래일 동안 IONQ는 RGTI·QBTS·QUBT와 매우 높은 동조성을 보였고, 반면 각 기업의 장기 누적 발행주식 수 증가율은 크게 달랐다. 핵심 결론은 희석이 중요하지 않다는 것이 아니다. 희석은 분명히 기존 주주의 소유 지분에 영향을 주지만, 최근 양자주들의 공통적인 주가 방향을 희석만으로 설명하기 어렵다는 것이다. 분석 기준일은....... <img src="https://blogthumb.pstatic.net/MjAyNjExMThfMTUy/MDAxNzk0OTUzNTMzODY4.fHp-8gs894E3PT-sFTNU7qwass3mpkP1pYBj-OnOBKYg.Vc_Skj9pyQb3yQATajSgDwYUHYNVJOQhbF1PDThAfdIg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Wed, 18 Nov 2026 07:51:00 +0900</pubDate>
                 <tag><![CDATA[IonQ,희석,상관관계]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Superconductor]]></category>
-                <title><![CDATA[IBM·Fermilab·NVIDIA 공동 설계 플랫폼과 13,000배 QEC 디코더의 진짜 의미]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224481079676?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224481079676</guid>
-                
-                <description><![CDATA[✅ 들어가며 — 양자컴퓨터 경쟁이 QPU 밖으로 확장되고 있다 2026년 11월 16일 IBM은 Fermilab·NVIDIA와 함께 모듈형 양자컴퓨터를 위한 공동 설계(Co-design) 플랫폼을 추진한다고 발표했다. 이와 함께 양자컴퓨터의 슈퍼컴퓨팅 자원 관리, IBM·RIKEN의 과학 계산 성과가 공개됐고, NVIDIA는 별도로 새로운 QEC 디코더 연구를 발표했다. 겉으로는 서로 다른 발표지만 공통된 메시지는 명확하다. 양자컴퓨터의 발전을 가로막는 문제는 큐비트 숫자만이 아니라 모듈 간 통신, 양자정보 저장, 실시간 디코딩, 고전 연산 자원과의 통합이라는 점이다. 이번 글에서는 그 새로운 발표와 디코딩 기술을 분석한다. IBM Nighthawk r3·Starling의 기존 로....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTdfMzcg/MDAxNzk0OTE3NzA5ODIy.qZksMmk_Wkrfs5leTWTJKg-28vulb2HTLd4gudJhUaMg.19Bw7_412jRIfqjsnt06ZUU8gdlDn9fiLii5D6uFDUQg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 18 Nov 2026 07:40:00 +0900</pubDate>
-                <tag><![CDATA[IBM,Fermilab,NVIDIA,TCBP,JOBS]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
