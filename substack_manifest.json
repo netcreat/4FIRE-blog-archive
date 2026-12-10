@@ -1600,6 +1600,21 @@
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-10 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
+    },
+    "224511646280": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?",
+          "english_title": "Why Is the U.S. Department of Defense Investing in Optical Atomic Clocks and Quantum Sensors?",
+          "url": "https://netcreat.substack.com/p/vector-atomic",
+          "published_date": "2026-12-10",
+          "language": "ko",
+          "format": "summary"
+        }
+      ],
+      "reason": "Publication URL explicitly supplied by the author on 2026-12-10 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
     }
   }
 }
