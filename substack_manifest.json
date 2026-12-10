@@ -1585,6 +1585,21 @@
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-09 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
+    },
+    "224510987828": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "21초 만에 비트코인 개인키를 복원한다? — 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미",
+          "english_title": "Recovering a Bitcoin Private Key in 21 Seconds? — Google’s Distributed Quantum Computing Paper and the Significance of IonQ’s Research",
+          "url": "https://netcreat.substack.com/p/21",
+          "published_date": "2026-12-10",
+          "language": "ko",
+          "format": "summary"
+        }
+      ],
+      "reason": "Publication URL explicitly supplied by the author on 2026-12-10 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
     }
   }
 }
