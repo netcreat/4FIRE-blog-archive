@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:34:12+00:00",
+  "generated_at": "2026-12-10T12:26:27+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 854,
+    "total": 856,
     "published": 135,
-    "missing": 717,
+    "missing": 719,
     "skip": 0,
     "check": 2
   },
@@ -34,15 +34,43 @@
     "days": 90,
     "start": "2026-09-11",
     "end": "2026-12-10",
-    "total": 168,
+    "total": 170,
     "published": 95,
-    "missing": 71,
+    "missing": 73,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-10",
+        "title": "미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?",
+        "logNo": "224511646280",
+        "url": "https://blog.naver.com/4-fire/224511646280?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-10-224511646280.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-10",
+        "title": "Honeywell 협력 확대와 양자센싱 시장·수주·사업 전망 심층 분석",
+        "logNo": "224511359633",
+        "url": "https://blog.naver.com/4-fire/224511359633?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-10-224511359633.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-10",

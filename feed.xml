@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Thu, 10 Dec 2026 12:33:43 +0900</pubDate>
+            <pubDate>Thu, 10 Dec 2026 21:25:56 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224511646280?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224511646280</guid>
+                
+                <description><![CDATA[✅ Vector Atomic의 연구개발 계보 2026년 12월 10일 기준. 기존 기업·시장 분석은 Vector Atomic 및 Honeywell 협력 분석과 IonQ, 양자센싱 기업 Vector Atomic 인수 발표를 참고한다. 이 글은 지금까지 살펴본 공개 연구계약을 기술 계보로 재구성한다. 전체 정부 계약의 전수조사는 아니다. 핵심은 최고 정밀도 자체보다 실환경에서 유지되는 정밀도, GPS 의존성 감소, 분산 시스템 동기화, 반복 생산 가능성이다. 계약 목표, 실측 성과, 제품화, 후속 계약을 구분한다. 기술적 유사성만으로 계약 간 직접적인 성과 이전을 단정하지 않는다. ✅ 1. 연구계약 전체 지도 금액은 계약별 공개 수치이며 최대 한도·의무부담·Phase 합산이 혼재한다....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfMTA0/MDAxNzk2OTA1MTEyOTQ1.JTNMDqZzjnHm2BeQLmnIkIak_sLcT-wtBlJdFaoGgBog.FoNrE07d5QTMvk0KUR3Py4AwsP58l7W4kr7dR6gM_WUg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 10 Dec 2026 21:23:26 +0900</pubDate>
+                <tag><![CDATA[VectorAtomic,IonQ,양자센싱,광원자시계,DARPA,PNT,광주파수빗,양자기술]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[Honeywell 협력 확대와 양자센싱 시장·수주·사업 전망 심층 분석]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224511359633?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224511359633</guid>
+                
+                <description><![CDATA[✅ IonQ는 왜 Vector Atomic을 인수했나? 2026년 12월 10일 Honeywell Aerospace 협력 확대 소식을 계기로 Vector Atomic(VA)의 사업을 종합적으로 살펴본다. 미국 발표일은 12월 9일이다. 핵심 질문은 VA가 양자센싱 전체를 커버하는지, 실제 수주가 양산으로 이어지는지, IonQ가 왜 이 기업을 인수했는지다. 이번 글은 오늘의 토론을 종합한 분석이다. Honeywell 최신 원문은 이번 작성 과정에서 재접근하지 못했으므로 앞선 확인 기록에 근거한 내용과 직접 재검증한 내용을 구분한다. 기존 글에서 VA의 원리와 제품을 상세히 다뤘으므로 이번에는 수주와 경쟁 구도에 집중한다. 관련 글: IonQ, 양자센싱 기업 Vector Atomic 인수 발표 (2025........ <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfMjM3/MDAxNzk2ODg4MjQwNzQ4.f8KPDJbodbNIaB6WnQ3cUbpc1YwnNkWrmyCk2jBHqMkg.em0cnUBhJgIWUiUGraGBOv2IVHkehs-rbLt4U4mHdyog.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 10 Dec 2026 16:42:27 +0900</pubDate>
+                <tag><![CDATA[IonQ,VectorAtomic,양자센싱,광원자시계,양자항법,Honeywell,DARPA,PNT,양자기술,국방기술]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -691,34 +719,6 @@
                 <description><![CDATA[✅ QKD–PQC 연결과 Q-KMS의 진짜 경쟁력 2026년 11월 19일, SK브로드밴드는 부산–싱가포르 SJC2 해저케이블을 활용한 국제 양자보안 시험망 구축 계획을 발표했다. 국내와 싱가포르 현지에서는 QKD(양자키분배), 장거리 해저케이블에서는 PQC(양자내성암호)를 활용해 하나의 보안 네트워크로 연동하는 구상이다. 아이온큐(IonQ)가 NIA 및 SK브로드밴드와 함께 싱가포르를 방문해 기술 협의에 참여했다는 점이 눈에 띈다. 다만 SK브로드밴드의 사업 수행기관 선정과 아이온큐의 신규 장비 공급 계약 확정은 서로 다른 사실이다. 이번 사안을 기술적으로 이해하기 위한 핵심 질문은 두 가지다. 서로 다른 QKD·PQC 보안 구간을 어떻게 연결하는가....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTlfMjg1/MDAxNzk1MDc0MTIwNTQ3.8dxVN3J63MYm0MKcp_wV8HjYFO-zuMb3Xxvw_S0mVx0g.QBkDgTJ4tRWynbZ10VpfMD0prJkFbX8x36UxqbB95kgg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Thu, 19 Nov 2026 16:54:36 +0900</pubDate>
                 <tag><![CDATA[IonQ,QKD,PQC,QKMS]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ, 미국 국가안보의 핵심 인물들을 모으다]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224483141600?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224483141600</guid>
-                
-                <description><![CDATA[✅ IonQ Federal Advisory Board — 8명의 이력을 파헤쳐 보니 NSA·DIA·DARPA·미 육군·Lockheed Martin·Leidos. 이들의 공통점은 무엇일까? 2026년 11월 17일 IonQ는 미국 연방정부 사업을 지원하는 Federal Advisory Board의 구성을 공식 발표했다. 8명의 자문위원 명단에는 전직 NSA 부국장, DIA 국장, DARPA 국장, 미 육군 4성 장군, 글로벌 방산기업의 최고경영진까지 포함되어 있다. 각 인물의 과거 경력을 자세히 조사하면 단순히 유명 인사를 영입한 것 이상의 의미가 드러난다. 이들은 기술을 연구하고, 국가안보 정책을 수립하고, 대규모 국방사업을 운영하고, 신기술을 실제 군사 시스템에 도입해 본 사람들이다. 이 글에서는 확인된 경....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTlfMTIx/MDAxNzk1MDUzMTQzMzcw.jMVZU5lHbi5yzqVIrDgtWdlcdYXlo7zgS-7WAsg04yAg.Q2Rhp0cupamkxVtKRBFTPWYMmzTVaL8cMEix0ELnvxcg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 19 Nov 2026 10:58:53 +0900</pubDate>
-                <tag><![CDATA[IonQ,Federal,Advisory,Board]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IONQ 주가를 움직이는 것은 무엇인가]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224481483550?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224481483550</guid>
-                
-                <description><![CDATA[✅ 양자 섹터 동조화와 희석의 실제 영향 아이온큐(IONQ)의 주가 하락을 유상증자와 기업 인수에 따른 희석만으로 설명할 수 있을까? 이를 판단하기 위해 IONQ와 다른 양자컴퓨팅 기업·시장 지표의 일별 수익률 상관관계를 분석하고, 네 기업의 장기 발행주식 수 변화를 SEC 공시로 비교했다. 분석 결과, 최근 60거래일 동안 IONQ는 RGTI·QBTS·QUBT와 매우 높은 동조성을 보였고, 반면 각 기업의 장기 누적 발행주식 수 증가율은 크게 달랐다. 핵심 결론은 희석이 중요하지 않다는 것이 아니다. 희석은 분명히 기존 주주의 소유 지분에 영향을 주지만, 최근 양자주들의 공통적인 주가 방향을 희석만으로 설명하기 어렵다는 것이다. 분석 기준일은....... <img src="https://blogthumb.pstatic.net/MjAyNjExMThfMTUy/MDAxNzk0OTUzNTMzODY4.fHp-8gs894E3PT-sFTNU7qwass3mpkP1pYBj-OnOBKYg.Vc_Skj9pyQb3yQATajSgDwYUHYNVJOQhbF1PDThAfdIg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 18 Nov 2026 07:51:00 +0900</pubDate>
-                <tag><![CDATA[IonQ,희석,상관관계]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

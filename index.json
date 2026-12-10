@@ -2,8 +2,28 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 854,
+  "totalArchivedPosts": 856,
   "posts": [
+    {
+      "date": "2026-12-10",
+      "published": "2026-12-10T23:23:26+11:00",
+      "title": "미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?",
+      "logNo": "224511646280",
+      "source": "https://blog.naver.com/4-fire/224511646280?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-10-224511646280.md",
+      "content_source": "naver_post",
+      "characters": 26586
+    },
+    {
+      "date": "2026-12-10",
+      "published": "2026-12-10T18:42:27+11:00",
+      "title": "Honeywell 협력 확대와 양자센싱 시장·수주·사업 전망 심층 분석",
+      "logNo": "224511359633",
+      "source": "https://blog.naver.com/4-fire/224511359633?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-10-224511359633.md",
+      "content_source": "naver_post",
+      "characters": 14599
+    },
     {
       "date": "2026-12-10",
       "published": "2026-12-10T13:58:55+11:00",
