@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-10T03:02:54+00:00_
+_Automatically generated: 2026-12-10T03:34:12+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,14 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 854 | 134 | 718 | 0 | 2 |
-| Recent 90 days (2026-09-11 → 2026-12-10) | 168 | 94 | 72 | 0 | 2 |
+| All | 854 | 135 | 717 | 0 | 2 |
+| Recent 90 days (2026-09-11 → 2026-12-10) | 168 | 95 | 71 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ❌ Missing | — | `224510987828` |
+| 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ✅ Published | [21초 만에 비트코인 개인키를 복원한다? — 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미](https://netcreat.substack.com/p/21) | `224510987828` |
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
@@ -188,11 +188,10 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **718**
+Total missing: **717**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ❌ Missing | — | `224510987828` |
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
@@ -922,7 +921,7 @@ _Not calculated because the public sitemap fetch failed._
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ❌ Missing | — | `224510987828` |
+| 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ✅ Published | [21초 만에 비트코인 개인키를 복원한다? — 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미](https://netcreat.substack.com/p/21) | `224510987828` |
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
