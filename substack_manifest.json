@@ -1615,6 +1615,29 @@
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-10 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
+    },
+    "224513211037": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "Can 100 Quantum Computers Work Together as One Giant Quantum Computer?",
+          "english_title": "Can 100 Quantum Computers Work Together as One Giant Quantum Computer?",
+          "url": "https://netcreat.substack.com/p/can-100-quantum-computers-work-together",
+          "published_date": "2026-12-12",
+          "language": "en",
+          "format": "summary"
+        },
+        {
+          "title": "양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?",
+          "english_title": "Can 100 Quantum Computers Work Together as One Giant Quantum Computer?",
+          "url": "https://netcreat.substack.com/p/100",
+          "published_date": "2026-12-12",
+          "language": "ko",
+          "format": "summary"
+        }
+      ],
+      "reason": "Both publication URLs explicitly supplied by the author on 2026-12-12 Australia/Sydney. Two language editions of the same Naver article, not a split article. Titles follow the prepared editions; exact live titles and publication dates could not be independently verified."
     }
   }
 }
