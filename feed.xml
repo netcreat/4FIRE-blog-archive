@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Fri, 11 Dec 2026 18:15:20 +0900</pubDate>
+            <pubDate>Sat, 12 Dec 2026 08:22:20 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IonQ의 분산형 Walking Cat 아키텍처]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224513211037?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224513211037</guid>
+                
+                <description><![CDATA[✅ 2.1kHz의 의미와 100만 큐비트 확장 전략 양자컴퓨터의 규모를 늘리는 방법은 한 가지가 아니다. 하나의 QPU를 대형화할 수도 있고, 여러 개의 QPU를 양자 네트워크로 연결할 수도 있다. 2026년 12월 10일 Aharon Brodutch, Andrii Maksymov, Dhruv Devulapalli, Jeremy Sage, John Chiaverini, Nicolas Delfosse가 발표한 분산형 내결함성 양자컴퓨팅 논문은 이 두 방법의 성능을 비교한다. 핵심 질문은 19대의 독립 QPU가 하나의 대형 QPU처럼 418개 논리 큐비트에 걸친 회로를 실행할 때, 얼마나 많은 물리 자원과 원격 얽힘 공급 능력이 필요한가이다. 연구의 핵심 결과: QPU당 2.1kHz의 Raw Bell Pair 공급률과 97.6% 충실도를 전제로 단....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTJfOTYg/MDAxNzk3MDE5ODc4ODY4.tu__le_jlVT588MKf29-jfwfj3Xj06DfL6knqi2zivYg.LK97L9NKpCObWBgmlbacrkIoIcyL8k5CRPpbveQUeOUg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 12 Dec 2026 08:22:02 +0900</pubDate>
+                <tag><![CDATA[IonQ,양자컴퓨터,분산양자컴퓨팅,WalkingCat,qLDPC,양자오류정정,양자인터커넥트,BellPair,Superion,양자네트워크,Lightsynq,SkyWater,OxfordIonics,FTQC]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 하락장 매수와 장기 보유의 조건 레버리지 ETF는 장기 보유하면 무조건 손해라는 주장이 있다. 하지만 과거 QLD·USD처럼 장기간 놀라운 수익률을 기록한 사례도 존재한다. 따라서 핵심 질문은 레버리지 ETF의 장기 보유가 가능한지가 아니라, 어떤 기초자산에, 어느 시점에, 얼마나 큰 비중으로 투자하느냐이다. 2026년 7월 5일 작성한 「레버리지 ETF 장기 보유의 진실: 2배가 3배보다 나을 때」에서는 QLD·USD와 3배 상품을 비교하며 2배가 3배보다 나은 장기 성과를 내는 구간을 살펴봤다. 이번 글에서는 그 논의를 반복하지 않고, 개별 종목 2배 레버리지인 IONX에 집중한다. 나 역시 이번 하락장에서 IONX를 매수했다. 이미 많이 떨어졌....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjBfMjA4/MDAxNzk1MTMyOTg3NDc5.CeBjE9pUG1gbsQ9A0Lhw32S8C6V-l8Qe1mqe3DAq-VMg.xsSokY38WDMGLmq4S0Lr4wjaeTPmzp7R3TEQ1fUb8hMg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Fri, 20 Nov 2026 10:21:41 +0900</pubDate>
                 <tag><![CDATA[IonQ,IonX]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[NVIDIA]]></category>
-                <title><![CDATA[NVIDIA, Slurm에 QPU를 편입하다 — 그 이면에 담긴 두 가지 의미]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224484048655?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224484048655</guid>
-                
-                <description><![CDATA[✅ HRES·QRMI·QDMI 구조와 양자 슈퍼컴퓨팅의 실제 의미 2026년 11월 SC26에서 NVIDIA는 슈퍼컴퓨터의 대표적인 작업 스케줄러 Slurm에 양자처리장치(QPU)를 정식 공유 자원으로 통합하는 구조를 발표했다. 기술적 핵심은 Slurm 26.11의 HRES(Hierarchical Resources) 플러그인 인터페이스다. IonQ의 채드 사카크(Chad Sakac)는 이 소식에 “마법은 아니지만 필수적이다(Not magic but essential)”라며, 대규모 시스템에서는 오케스트레이션과 같은 기반 인프라가 중요하다고 평가했다. "I’m super excited about this. Not magic but essential. Experience is that fundamental plumbing (orchestration) is fundamental, particularly ....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTlfMjc0/MDAxNzk1MDk2Nzk4NTI1.3TvKsZKxT1AdhjFFHzyO1bNzL2RkdIbgAzhXec5IAhgg.tEaprww4NilIQFVjEtrl7u7cyuUYCIJKRCbPYNV-zYUg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Fri, 20 Nov 2026 07:28:00 +0900</pubDate>
-                <tag><![CDATA[NVIDIA,Slurm,QPU,QRMI,QDMI]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

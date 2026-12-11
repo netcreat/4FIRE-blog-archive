@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-11T09:15:53+00:00_
+_Automatically generated: 2026-12-11T23:22:51+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 858 | 136 | 720 | 0 | 2 |
-| Recent 90 days (2026-09-12 → 2026-12-11) | 171 | 96 | 73 | 0 | 2 |
+| All | 859 | 136 | 721 | 0 | 2 |
+| Recent 90 days (2026-09-13 → 2026-12-12) | 171 | 96 | 73 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ❌ Missing | — | `224513211037` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
 | 2026-12-11 | [Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?](posts/2026/2026-12-11-224512266349.md) | ❌ Missing | — | `224512266349` |
 | 2026-12-10 | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](posts/2026/2026-12-10-224511646280.md) | ✅ Published | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](https://netcreat.substack.com/p/vector-atomic) | `224511646280` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-02 | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](posts/2026/2026-12-02-224500695447.md) | ✅ Published | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](https://netcreat.substack.com/p/anthropic-pqc-2-q-day) | `224500695447` |
 | 2026-12-01 | [NATO 3.0과 튀르키예의 부상](posts/2026/2026-12-01-224499932709.md) | ✅ Published | [NATO 3.0과 튀르키예의 부상](https://netcreat.substack.com/p/nato-30) | `224499932709` |
 | 2026-12-01 | [EU Quantum Act와 IonQ Italia의 전략적 격상](posts/2026/2026-12-01-224499191071.md) | ✅ Published | [유럽의 양자산업 전략, IonQ는 왜 이탈리아에 주목해야 할까요?](https://netcreat.substack.com/p/ionq-05f) | `224499191071` |
-| 2026-12-01 | [근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해](posts/2026/2026-12-01-224498798987.md) | ❌ Missing | — | `224498798987` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

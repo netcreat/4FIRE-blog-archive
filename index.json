@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 858,
+  "totalArchivedPosts": 859,
   "posts": [
+    {
+      "date": "2026-12-12",
+      "published": "2026-12-12T10:22:02+11:00",
+      "title": "IonQ의 분산형 Walking Cat 아키텍처",
+      "logNo": "224513211037",
+      "source": "https://blog.naver.com/4-fire/224513211037?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-12-224513211037.md",
+      "content_source": "naver_post",
+      "characters": 41898
+    },
     {
       "date": "2026-12-11",
       "published": "2026-12-11T16:00:22+11:00",

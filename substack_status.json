@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:15:53+00:00",
+  "generated_at": "2026-12-11T23:22:51+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,16 +24,16 @@
     }
   },
   "summary": {
-    "total": 858,
+    "total": 859,
     "published": 136,
-    "missing": 720,
+    "missing": 721,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-12",
-    "end": "2026-12-11",
+    "start": "2026-09-13",
+    "end": "2026-12-12",
     "total": 171,
     "published": 96,
     "missing": 73,
@@ -43,6 +43,20 @@
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-12",
+        "title": "IonQ의 분산형 Walking Cat 아키텍처",
+        "logNo": "224513211037",
+        "url": "https://blog.naver.com/4-fire/224513211037?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-12-224513211037.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-11",

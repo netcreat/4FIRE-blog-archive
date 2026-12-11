@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-11T09:15:53+00:00_
+_Automatically generated: 2026-12-11T23:22:51+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 858 | 136 | 720 | 0 | 2 |
-| Recent 90 days (2026-09-12 → 2026-12-11) | 171 | 96 | 73 | 0 | 2 |
+| All | 859 | 136 | 721 | 0 | 2 |
+| Recent 90 days (2026-09-13 → 2026-12-12) | 171 | 96 | 73 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ❌ Missing | — | `224513211037` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
 | 2026-12-11 | [Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?](posts/2026/2026-12-11-224512266349.md) | ❌ Missing | — | `224512266349` |
 | 2026-12-10 | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](posts/2026/2026-12-10-224511646280.md) | ✅ Published | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](https://netcreat.substack.com/p/vector-atomic) | `224511646280` |
@@ -187,14 +188,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-17 | [Walking Cat을 256Qubit에 넣으면 어떻게 되는가?](posts/2026/2026-09-17-224415285596.md) | ✅ Published | [What Happens If We Put Walking Cat Into 256 Qubits?](https://netcreat.substack.com/p/what-happens-if-we-put-walking-cat) | `224415285596` |
 | 2026-09-14 | [IonQ Investor Day 2026 (4) - Tiling이란?](posts/2026/2026-09-14-224410686481.md) | ❌ Missing | — | `224410686481` |
 | 2026-09-13 | [IonQ Investor Day 2026 (3) - 256-bit ECC를 깨는 ‘설계도’를 공개](posts/2026/2026-09-13-224409778136.md) | ❌ Missing | — | `224409778136` |
-| 2026-09-12 | [IonQ Investor Day 2026 (2) - Superion의 실체](posts/2026/2026-09-12-224409158640.md) | ❌ Missing | — | `224409158640` |
 
 ## Missing from Substack
 
-Total missing: **720**
+Total missing: **721**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ❌ Missing | — | `224513211037` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
 | 2026-12-11 | [Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?](posts/2026/2026-12-11-224512266349.md) | ❌ Missing | — | `224512266349` |
 | 2026-12-10 | [Honeywell 협력 확대와 양자센싱 시장·수주·사업 전망 심층 분석](posts/2026/2026-12-10-224511359633.md) | ❌ Missing | — | `224511359633` |
@@ -923,10 +924,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 858 Naver posts</summary>
+<summary>Show all 859 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ❌ Missing | — | `224513211037` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
 | 2026-12-11 | [Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?](posts/2026/2026-12-11-224512266349.md) | ❌ Missing | — | `224512266349` |
 | 2026-12-10 | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](posts/2026/2026-12-10-224511646280.md) | ✅ Published | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](https://netcreat.substack.com/p/vector-atomic) | `224511646280` |
