@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Fri, 11 Dec 2026 03:12:45 +0900</pubDate>
+            <pubDate>Fri, 11 Dec 2026 18:15:20 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[Networking]]></category>
+                <title><![CDATA[해킹은 왜 끊이지 않는가?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224512405008?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224512405008</guid>
+                
+                <description><![CDATA[✅ PQC·QKD·Zero Trust의 한계와 사이버 보안 시장의 선도 기업 2026년 12월 11일 기준. 해킹 관련 뉴스가 끊이지 않는다. 양자내성암호(PQC), 양자키분배(QKD), 제로트러스트(Zero Trust)가 주목받고 있지만, 이 기술들이 해결하는 문제는 서로 다르다. Verizon의 2026년 DBIR에서는 소프트웨어 취약점 악용이 확인된 침해의 최초 진입 경로 중 가장 큰 비중(31%)을 차지했다. 이는 공개키 암호를 해독하지 않고도 침해가 발생한다는 사실을 보여준다. Verizon 공식 발표 특정 기업의 솔루션을 도입하면 모든 해킹을 막을 수 있다는 생각은 대단히 위험하다. 아무리 강력한 암호와 보안 제품이라도 보호하지 못하는 공격 유형이 존재한다. 보안....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTFfMTQ0/MDAxNzk2OTY0Njg5MTY5.8JoD41LwPTshOwfqn5tiGJOa--FpTHLbKH-X7Ib6tXQg.bDcMLkdahXvEGZM1HPHSRlWTJsY-GEWezlU7iyx9ZiIg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Fri, 11 Dec 2026 14:00:22 +0900</pubDate>
+                <tag><![CDATA[사이버보안,해킹,양자보안,PQC,QKD,ZeroTrust,Microsegmentation,랜섬웨어,EDR,XDR,PAM,DLP,SIEM,CyberResilience,DefenseInDepth,IonQ,Elisity,IDQuantique,CrowdStrike,Fortinet,PaloAltoNetworks]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자일반]]></category>
+                <title><![CDATA[Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224512266349?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224512266349</guid>
+                
+                <description><![CDATA[✅ Black Forest Labs 심층 분석 2026년 12월 10일 독일 AI 기업 Black Forest Labs(BFL)가 스위스 mimic robotics를 인수했다. 이미지 생성 모델 FLUX로 알려진 기업이 산업용 로봇의 지능과 하드웨어를 동시에 확보한 사건이다. 이번 거래의 핵심은 이미지 생성 사업을 포기하는 것이 아니라, 시각적 세계를 학습한 모델을 실제 행동으로 확장하는 것이다. 특히 로봇 학습에 필요한 데이터의 부족을 어떻게 극복하고, 모델과 하드웨어를 결합해 사업화하려는지 살펴볼 필요가 있다. ✅ 1. Black Forest Labs는 어떤 기업인가? 2024년 독일 프라이부르크에서 출발한 BFL은 Stable Diffusion 개발에 참여한 연구자들이 설립한 독립 AI 연구기업이....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTFfMjM3/MDAxNzk2OTU3NTAzODc5.WXfKthfyt7p1OF7FXulSZqnE4DI48Z6kN1TTxdntoqEg.kBpWdSwPkKpv9tL_1bi76tIEKL_vH-q1iyWXeydbP9og.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Fri, 11 Dec 2026 11:57:10 +0900</pubDate>
+                <tag><![CDATA[BlackForestLabs,FLUX,StableDiffusion,mimicrobotics,PhysicalAI,WorldModel,VideoActionModel,로봇,인공지능,엔비디아,산업자동화]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -691,34 +719,6 @@
                 <description><![CDATA[✅ HRES·QRMI·QDMI 구조와 양자 슈퍼컴퓨팅의 실제 의미 2026년 11월 SC26에서 NVIDIA는 슈퍼컴퓨터의 대표적인 작업 스케줄러 Slurm에 양자처리장치(QPU)를 정식 공유 자원으로 통합하는 구조를 발표했다. 기술적 핵심은 Slurm 26.11의 HRES(Hierarchical Resources) 플러그인 인터페이스다. IonQ의 채드 사카크(Chad Sakac)는 이 소식에 “마법은 아니지만 필수적이다(Not magic but essential)”라며, 대규모 시스템에서는 오케스트레이션과 같은 기반 인프라가 중요하다고 평가했다. "I’m super excited about this. Not magic but essential. Experience is that fundamental plumbing (orchestration) is fundamental, particularly ....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTlfMjc0/MDAxNzk1MDk2Nzk4NTI1.3TvKsZKxT1AdhjFFHzyO1bNzL2RkdIbgAzhXec5IAhgg.tEaprww4NilIQFVjEtrl7u7cyuUYCIJKRCbPYNV-zYUg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Fri, 20 Nov 2026 07:28:00 +0900</pubDate>
                 <tag><![CDATA[NVIDIA,Slurm,QPU,QRMI,QDMI]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Computing]]></category>
-                <title><![CDATA[AI 모델을 반도체로 만드는 시대, AMD는 무엇을 노리는가?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224483933214?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224483933214</guid>
-                
-                <description><![CDATA[✅ Taalas 심층 분석 2026년 11월 19일 기준. Taalas의 기술, AMD의 인수, 모델 라이선스, 경쟁 구도와 투자 관점을 통합 정리한다. 핵심 질문: 범용 GPU에서 실행하던 AI 모델을 특정 칩에 고정하면 무엇을 얻고 무엇을 잃는가? 공식 발표·기업 자체 벤치마크·필자의 기술적 해석과 가설을 구분한다. ✅ 1. Taalas는 어떤 회사인가? Taalas는 2023년 설립된 캐나다 토론토 기반의 AI 반도체 기업으로, 학습된 AI 모델에 최적화한 특수 목적 추론 실리콘을 개발한다. 핵심 철학은 “The Model is the Computer”이다. 범용 칩 위에서 모델을 실행하는 대신, 모델 자체를 반도체 설계의 출발점으로 삼는다. 공동 창업자 겸 CEO Ljubisa Bajic는 Te....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTlfMzMg/MDAxNzk1MDkyNTE5ODg3.sxWcPgKnACuU8d36muyo6-f4cHDloeYKArvzUhK9aWsg.s-s0gMcEtT5mNV5Ly-OLcuty5a5g9INmhc8aQHAF87Eg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 19 Nov 2026 21:55:55 +0900</pubDate>
-                <tag><![CDATA[Taalas,AMD]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ의 국제 양자보안망 전략]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224483612297?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224483612297</guid>
-                
-                <description><![CDATA[✅ QKD–PQC 연결과 Q-KMS의 진짜 경쟁력 2026년 11월 19일, SK브로드밴드는 부산–싱가포르 SJC2 해저케이블을 활용한 국제 양자보안 시험망 구축 계획을 발표했다. 국내와 싱가포르 현지에서는 QKD(양자키분배), 장거리 해저케이블에서는 PQC(양자내성암호)를 활용해 하나의 보안 네트워크로 연동하는 구상이다. 아이온큐(IonQ)가 NIA 및 SK브로드밴드와 함께 싱가포르를 방문해 기술 협의에 참여했다는 점이 눈에 띈다. 다만 SK브로드밴드의 사업 수행기관 선정과 아이온큐의 신규 장비 공급 계약 확정은 서로 다른 사실이다. 이번 사안을 기술적으로 이해하기 위한 핵심 질문은 두 가지다. 서로 다른 QKD·PQC 보안 구간을 어떻게 연결하는가....... <img src="https://blogthumb.pstatic.net/MjAyNjExMTlfMjg1/MDAxNzk1MDc0MTIwNTQ3.8dxVN3J63MYm0MKcp_wV8HjYFO-zuMb3Xxvw_S0mVx0g.QBkDgTJ4tRWynbZ10VpfMD0prJkFbX8x36UxqbB95kgg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 19 Nov 2026 16:54:36 +0900</pubDate>
-                <tag><![CDATA[IonQ,QKD,PQC,QKMS]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

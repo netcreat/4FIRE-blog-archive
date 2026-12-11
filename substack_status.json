@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:13:14+00:00",
+  "generated_at": "2026-12-11T09:15:53+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,53 @@
     }
   },
   "summary": {
-    "total": 856,
+    "total": 858,
     "published": 136,
-    "missing": 718,
+    "missing": 720,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-11",
-    "end": "2026-12-10",
-    "total": 170,
+    "start": "2026-09-12",
+    "end": "2026-12-11",
+    "total": 171,
     "published": 96,
-    "missing": 72,
+    "missing": 73,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-11",
+        "title": "해킹은 왜 끊이지 않는가?",
+        "logNo": "224512405008",
+        "url": "https://blog.naver.com/4-fire/224512405008?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-11-224512405008.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-11",
+        "title": "Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?",
+        "logNo": "224512266349",
+        "url": "https://blog.naver.com/4-fire/224512266349?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-11-224512266349.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-10",
