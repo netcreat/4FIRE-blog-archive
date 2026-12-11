@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:22:51+00:00",
+  "generated_at": "2026-12-11T23:54:06+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -25,8 +25,8 @@
   },
   "summary": {
     "total": 859,
-    "published": 136,
-    "missing": 721,
+    "published": 137,
+    "missing": 720,
     "skip": 0,
     "check": 2
   },
@@ -35,8 +35,8 @@
     "start": "2026-09-13",
     "end": "2026-12-12",
     "total": 171,
-    "published": 96,
-    "missing": 73,
+    "published": 97,
+    "missing": 72,
     "skip": 0,
     "check": 2
   },
@@ -51,11 +51,26 @@
         "url": "https://blog.naver.com/4-fire/224513211037?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-12-12-224513211037.md"
       },
-      "status": "missing",
-      "status_label": "❌ Missing",
-      "relationship": null,
-      "substack": [],
-      "reason": null
+      "status": "published",
+      "status_label": "✅ Published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "Can 100 Quantum Computers Work Together as One Giant Quantum Computer?",
+          "url": "https://netcreat.substack.com/p/can-100-quantum-computers-work-together",
+          "published_date": "2026-12-12",
+          "part": null,
+          "public_state": "unverified"
+        },
+        {
+          "title": "양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?",
+          "url": "https://netcreat.substack.com/p/100",
+          "published_date": "2026-12-12",
+          "part": null,
+          "public_state": "unverified"
+        }
+      ],
+      "reason": "Both publication URLs explicitly supplied by the author on 2026-12-12 Australia/Sydney. Two language editions of the same Naver article, not a split article. Titles follow the prepared editions; exact live titles and publication dates could not be independently verified."
     },
     {
       "naver": {

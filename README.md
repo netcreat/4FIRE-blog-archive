@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-11T23:22:51+00:00_
+_Automatically generated: 2026-12-11T23:54:06+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,14 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 859 | 136 | 721 | 0 | 2 |
-| Recent 90 days (2026-09-13 → 2026-12-12) | 171 | 96 | 73 | 0 | 2 |
+| All | 859 | 137 | 720 | 0 | 2 |
+| Recent 90 days (2026-09-13 → 2026-12-12) | 171 | 97 | 72 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ❌ Missing | — | `224513211037` |
+| 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ✅ Published | [Can 100 Quantum Computers Work Together as One Giant Quantum Computer?](https://netcreat.substack.com/p/can-100-quantum-computers-work-together)<br>[양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?](https://netcreat.substack.com/p/100) | `224513211037` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
 | 2026-12-11 | [Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?](posts/2026/2026-12-11-224512266349.md) | ❌ Missing | — | `224512266349` |
 | 2026-12-10 | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](posts/2026/2026-12-10-224511646280.md) | ✅ Published | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](https://netcreat.substack.com/p/vector-atomic) | `224511646280` |
