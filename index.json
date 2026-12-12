@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 859,
+  "totalArchivedPosts": 860,
   "posts": [
+    {
+      "date": "2026-12-12",
+      "published": "2026-12-12T15:57:11+11:00",
+      "title": "미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름",
+      "logNo": "224513469970",
+      "source": "https://blog.naver.com/4-fire/224513469970?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-12-224513469970.md",
+      "content_source": "naver_post",
+      "characters": 20825
+    },
     {
       "date": "2026-12-12",
       "published": "2026-12-12T10:22:02+11:00",

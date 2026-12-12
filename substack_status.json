@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:33:43+00:00",
+  "generated_at": "2026-12-12T18:15:23+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 859,
+    "total": 860,
     "published": 137,
-    "missing": 720,
+    "missing": 721,
     "skip": 0,
     "check": 2
   },
@@ -34,15 +34,29 @@
     "days": 90,
     "start": "2026-09-13",
     "end": "2026-12-12",
-    "total": 171,
+    "total": 172,
     "published": 97,
-    "missing": 72,
+    "missing": 73,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-12",
+        "title": "미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름",
+        "logNo": "224513469970",
+        "url": "https://blog.naver.com/4-fire/224513469970?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-12-224513469970.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-12",

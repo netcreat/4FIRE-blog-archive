@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sat, 12 Dec 2026 11:33:15 +0900</pubDate>
+            <pubDate>Sun, 13 Dec 2026 03:14:52 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224513469970?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224513469970</guid>
+                
+                <description><![CDATA[✅ NSPM-19 심층 분석 2026년 12월 11일(미국 현지 시간), 미국 대통령은 AI 발전에 대응해 연방정부와 핵심 기반시설의 사이버보안을 강화하는 국가안보 대통령 각서를 발표했다. 호주·한국에서는 12월 12일에 관련 보도가 전해졌다. 이번 정책을 IonQ와 Elisity만의 호재로 보는 것은 범위를 지나치게 좁히는 해석이다. 자산 탐지, 취약점 관리, AI 기반 방어, 제로 트러스트, 산업용 제어장비 보안, 네트워크·서버 교체, 시스템 통합까지 연결될 수 있다. 핵심 질문은 어떤 기술이 필요한지, 어느 기관이 비용을 부담하는지, 실제로 얼마의 예산이 배정되는지다. ✅ 1. NSPM은 행정명령인가? NSPM은 National Security Presidential Memorandu....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTJfMTA1/MDAxNzk3MDUxNDE2MDI4.OJMDYe_XJR9kDjFDYL3xO33dpJ3qtIgj0rrOODMZ1Eog.pOhtzAUBV-6zXLM05yLj6io0ioWWBgo-QKlwVl1EhNMg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 12 Dec 2026 13:57:11 +0900</pubDate>
+                <tag><![CDATA[NSPM19,국가안보,사이버보안,제로트러스트,마이크로세그멘테이션,OT보안,핵심기반시설,미국예산,PQC,Elisity,IonQ,CISA,AI보안]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 증자·공매도·워런트·인수주식의 수급 분석 분석 기준: 2026년 9월 30일~11월 19일 미국 시장 종가, 11월 20일 현재 공개된 공시·공매도 자료. 판단은 확정 사실, 수급에 대한 추론, 아직 확인되지 않은 가설로 구분한다. 핵심 질문: 3분기 기관 보유량이 줄어든 가운데 10~11월 주가까지 지속적으로 하락했다. 이 하락은 기관의 추가 매도 때문일까, HCM의 Pre-funded 워런트 때문일까, 아니면 다른 이유가 겹쳤을까? 먼저 결론: 특정 기관의 비밀스러운 연속 매도를 확인한 것은 아니다. 현재 근거가 강한 설명은 업종 전체의 투자심리 악화 + 20억 달러 증자 + 공매도 잔고 확대 + Elisity 인수주식 공급 우려가 서로 겹쳤다는 것이다. ✅ 1....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjBfMTY0/MDAxNzk1MTYwNzczNTMy.eJS91zKUngM6wO_mcEfWhUQLM2ldLlfI8_vTKMTZi7og.MP2JAYOWc5_FI4m3P7vUZ-JyaKBI2J_1RHLoTK--KlAg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Fri, 20 Nov 2026 16:45:38 +0900</pubDate>
                 <tag><![CDATA[IonQ]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[(설령)IONQ를 믿어도 IONX는 다르게 접근해야 한다]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224484434423?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224484434423</guid>
-                
-                <description><![CDATA[✅ 하락장 매수와 장기 보유의 조건 레버리지 ETF는 장기 보유하면 무조건 손해라는 주장이 있다. 하지만 과거 QLD·USD처럼 장기간 놀라운 수익률을 기록한 사례도 존재한다. 따라서 핵심 질문은 레버리지 ETF의 장기 보유가 가능한지가 아니라, 어떤 기초자산에, 어느 시점에, 얼마나 큰 비중으로 투자하느냐이다. 2026년 7월 5일 작성한 「레버리지 ETF 장기 보유의 진실: 2배가 3배보다 나을 때」에서는 QLD·USD와 3배 상품을 비교하며 2배가 3배보다 나은 장기 성과를 내는 구간을 살펴봤다. 이번 글에서는 그 논의를 반복하지 않고, 개별 종목 2배 레버리지인 IONX에 집중한다. 나 역시 이번 하락장에서 IONX를 매수했다. 이미 많이 떨어졌....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjBfMjA4/MDAxNzk1MTMyOTg3NDc5.CeBjE9pUG1gbsQ9A0Lhw32S8C6V-l8Qe1mqe3DAq-VMg.xsSokY38WDMGLmq4S0Lr4wjaeTPmzp7R3TEQ1fUb8hMg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Fri, 20 Nov 2026 10:21:41 +0900</pubDate>
-                <tag><![CDATA[IonQ,IonX]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
