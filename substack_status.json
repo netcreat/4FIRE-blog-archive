@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:15:23+00:00",
+  "generated_at": "2026-12-13T04:48:36+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,53 @@
     }
   },
   "summary": {
-    "total": 860,
+    "total": 862,
     "published": 137,
-    "missing": 721,
+    "missing": 723,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-13",
-    "end": "2026-12-12",
-    "total": 172,
+    "start": "2026-09-14",
+    "end": "2026-12-13",
+    "total": 173,
     "published": 97,
-    "missing": 73,
+    "missing": 74,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-13",
+        "title": "중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)",
+        "logNo": "224514273865",
+        "url": "https://blog.naver.com/4-fire/224514273865?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-13-224514273865.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-13",
+        "title": "미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담",
+        "logNo": "224514187610",
+        "url": "https://blog.naver.com/4-fire/224514187610?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-13-224514187610.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-12",

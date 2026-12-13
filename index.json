@@ -2,8 +2,28 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 860,
+  "totalArchivedPosts": 862,
   "posts": [
+    {
+      "date": "2026-12-13",
+      "published": "2026-12-13T13:45:23+11:00",
+      "title": "중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)",
+      "logNo": "224514273865",
+      "source": "https://blog.naver.com/4-fire/224514273865?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-13-224514273865.md",
+      "content_source": "naver_post",
+      "characters": 18055
+    },
+    {
+      "date": "2026-12-13",
+      "published": "2026-12-13T11:47:11+11:00",
+      "title": "미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담",
+      "logNo": "224514187610",
+      "source": "https://blog.naver.com/4-fire/224514187610?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-13-224514187610.md",
+      "content_source": "naver_post",
+      "characters": 7688
+    },
     {
       "date": "2026-12-12",
       "published": "2026-12-12T15:57:11+11:00",

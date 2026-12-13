@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-12T18:15:23+00:00_
+_Automatically generated: 2026-12-13T04:48:36+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,15 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 860 | 137 | 721 | 0 | 2 |
-| Recent 90 days (2026-09-13 → 2026-12-12) | 172 | 97 | 73 | 0 | 2 |
+| All | 862 | 137 | 723 | 0 | 2 |
+| Recent 90 days (2026-09-14 → 2026-12-13) | 173 | 97 | 74 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
+| 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
 | 2026-12-12 | [미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름](posts/2026/2026-12-12-224513469970.md) | ❌ Missing | — | `224513469970` |
 | 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ✅ Published | [Can 100 Quantum Computers Work Together as One Giant Quantum Computer?](https://netcreat.substack.com/p/can-100-quantum-computers-work-together)<br>[양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?](https://netcreat.substack.com/p/100) | `224513211037` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
@@ -188,14 +190,15 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-18 | [2028 양자 시계가 시작됐다 — DOE가 정한 진짜 FTQC의 기준과 업체별 현재 위치](posts/2026/2026-09-18-224416205363.md) | ❌ Missing | — | `224416205363` |
 | 2026-09-17 | [Walking Cat을 256Qubit에 넣으면 어떻게 되는가?](posts/2026/2026-09-17-224415285596.md) | ✅ Published | [What Happens If We Put Walking Cat Into 256 Qubits?](https://netcreat.substack.com/p/what-happens-if-we-put-walking-cat) | `224415285596` |
 | 2026-09-14 | [IonQ Investor Day 2026 (4) - Tiling이란?](posts/2026/2026-09-14-224410686481.md) | ❌ Missing | — | `224410686481` |
-| 2026-09-13 | [IonQ Investor Day 2026 (3) - 256-bit ECC를 깨는 ‘설계도’를 공개](posts/2026/2026-09-13-224409778136.md) | ❌ Missing | — | `224409778136` |
 
 ## Missing from Substack
 
-Total missing: **721**
+Total missing: **723**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
+| 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
 | 2026-12-12 | [미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름](posts/2026/2026-12-12-224513469970.md) | ❌ Missing | — | `224513469970` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
 | 2026-12-11 | [Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?](posts/2026/2026-12-11-224512266349.md) | ❌ Missing | — | `224512266349` |
@@ -925,10 +928,12 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 860 Naver posts</summary>
+<summary>Show all 862 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
+| 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
 | 2026-12-12 | [미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름](posts/2026/2026-12-12-224513469970.md) | ❌ Missing | — | `224513469970` |
 | 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ✅ Published | [Can 100 Quantum Computers Work Together as One Giant Quantum Computer?](https://netcreat.substack.com/p/can-100-quantum-computers-work-together)<br>[양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?](https://netcreat.substack.com/p/100) | `224513211037` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |

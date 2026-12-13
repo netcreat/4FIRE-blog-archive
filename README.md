@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-12T18:15:23+00:00_
+_Automatically generated: 2026-12-13T04:48:36+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,15 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 860 | 137 | 721 | 0 | 2 |
-| Recent 90 days (2026-09-13 → 2026-12-12) | 172 | 97 | 73 | 0 | 2 |
+| All | 862 | 137 | 723 | 0 | 2 |
+| Recent 90 days (2026-09-14 → 2026-12-13) | 173 | 97 | 74 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
+| 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
 | 2026-12-12 | [미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름](posts/2026/2026-12-12-224513469970.md) | ❌ Missing | — | `224513469970` |
 | 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ✅ Published | [Can 100 Quantum Computers Work Together as One Giant Quantum Computer?](https://netcreat.substack.com/p/can-100-quantum-computers-work-together)<br>[양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?](https://netcreat.substack.com/p/100) | `224513211037` |
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
@@ -49,7 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-02 | [근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해](posts/2026/2026-12-02-224501075829.md) | ❌ Missing | — | `224501075829` |
 | 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
 | 2026-12-02 | [미국 증시 월간 브리핑 (2026년 11월) — AI 성장과 자본 효율성의 시험대](posts/2026/2026-12-02-224500762809.md) | ❌ Missing | — | `224500762809` |
-| 2026-12-02 | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](posts/2026/2026-12-02-224500695447.md) | ✅ Published | [Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성](https://netcreat.substack.com/p/anthropic-pqc-2-q-day) | `224500695447` |
-| 2026-12-01 | [NATO 3.0과 튀르키예의 부상](posts/2026/2026-12-01-224499932709.md) | ✅ Published | [NATO 3.0과 튀르키예의 부상](https://netcreat.substack.com/p/nato-30) | `224499932709` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).
