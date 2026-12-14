@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-13T07:35:59+00:00_
+_Automatically generated: 2026-12-14T00:55:46+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 862 | 137 | 723 | 0 | 2 |
-| Recent 90 days (2026-09-14 → 2026-12-13) | 173 | 97 | 74 | 0 | 2 |
+| All | 863 | 137 | 724 | 0 | 2 |
+| Recent 90 days (2026-09-14 → 2026-12-13) | 174 | 97 | 75 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
 | 2026-12-12 | [미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름](posts/2026/2026-12-12-224513469970.md) | ❌ Missing | — | `224513469970` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-02 | [IonQ와 미국 국립연구소의 양자물질 연구](posts/2026/2026-12-02-224501737970.md) | ✅ Published | [IonQ와 미국 국립연구소의 양자물질 연구](https://netcreat.substack.com/p/ibm-ionq-36) | `224501737970` |
 | 2026-12-02 | [근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해](posts/2026/2026-12-02-224501075829.md) | ❌ Missing | — | `224501075829` |
 | 2026-12-02 | [AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?](posts/2026/2026-12-02-224500974611.md) | ❌ Missing | — | `224500974611` |
-| 2026-12-02 | [미국 증시 월간 브리핑 (2026년 11월) — AI 성장과 자본 효율성의 시험대](posts/2026/2026-12-02-224500762809.md) | ❌ Missing | — | `224500762809` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

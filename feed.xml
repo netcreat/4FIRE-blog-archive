@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sun, 13 Dec 2026 16:35:31 +0900</pubDate>
+            <pubDate>Mon, 14 Dec 2026 09:55:16 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[SDT, 아이온큐에 이어 Maybell과 계약]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224514638547?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224514638547</guid>
+                
+                <description><![CDATA[✅ 아시아 양자 제조 허브가 될 역량은 충분한가? 2026년 12월 13일 기준 분석. SDT가 아이온큐에 이어 미국의 Maybell Quantum과도 협력한다. 하지만 Maybell은 양자컴퓨터 제조사가 아니라 극저온 냉각 인프라 공급업체다. 핵심은 파트너의 숫자가 아니라 SDT가 확보한 기술·인력·자금으로 계약을 실제 납품과 운영 실적으로 전환할 수 있느냐이다. SDT는 이미 자체 제어장비와 외부 QPU를 결합한 시스템을 보유한다. 다만 아시아 여러 국가를 대상으로 하는 제조·통합·유지보수 역량을 현재 확보했다고 단정하기에는 공개된 근거가 부족하다. ✅ 1. Maybell은 어떤 기업인가? Maybell Quantum은 2021년 미국에서 설립된 극저온 양자 인프라 기....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTNfMjEx/MDAxNzk3MTU1Mjc3ODk0.cKC2w8poxkiHx1-blqviTMt07p1bnHeF2mzmj9iRyA4g.Sh9YG1Q4o2nqDGXkbby-f65ttz6FtTudIIXh6I7vG5kg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sun, 13 Dec 2026 18:49:26 +0900</pubDate>
+                <tag><![CDATA[SDT,IonQ,아이온큐,MaybellQuantum,양자컴퓨터,양자컴퓨팅,극저온냉각,양자메모리,구미,양자산업,시스템통합]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 발행일 평가에서 2033년 주당가치까지 IonQ는 2025년 7월·10월, 2026년 10월 세 차례에 걸쳐 총 약 50억 달러($5B)를 조달했다. 세 번 모두 보통주 1주 상당과 별도의 7년 만기 추가 워런트 2개를 결합하는 구조였다. 회사의 규모가 커지는 것과 기존 주식 1주의 가치가 커지는 것은 동일하지 않다. 기존 글 「IonQ의 세 차례 유상증자: HCM이 얻은 옵션 가치와 기존 주주의 주당 손익」에서는 계약조건·공통 60% 변동성·주당 희석의 기본 원리를 다뤘고, 「IonQ 3차례 유상증자 분석 — HCM은 주식을 팔고 워런트로 얼마나 벌 수 있을까?」에서는 가상의 주식 조기매각·미래 행사 손익을 다뤘다. 본문에서 필요한 기초만 다시 연결하고 상세....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjNfMjAg/MDAxNzk1NDA2MTQ4NTY1.niZodysakytneEJ3XMJGSQSdU2IgXeJGPZ7HUinFqnIg.4yOkGcu96hEYLdqRLR7G9ceKel9qxaqbvEffI9RELh4g.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Mon, 23 Nov 2026 17:18:33 +0900</pubDate>
                 <tag><![CDATA[IonQ,워런트]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ가 커질수록 누가 더 이익을 얻는가?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224486437455?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224486437455</guid>
-                <description><![CDATA[✅ dMY 인맥·50억 달러 증자·이해관계의 비대칭 이 글은 IonQ의 양자컴퓨터 기술력을 평가하는 글이 아니다. 최근 기업 확장을 추진하는 사람들의 경제적 목표와, 그 확장에 자본을 제공하는 기존 주주들의 목표가 실제로 얼마나 일치하는지 검토하는 글이다. 출발점은 세 가지 사실이다. ① dMY 공동창업자인 Niccolo de Masi가 IonQ의 CEO이자 이사회 의장을 맡고 있다. ② dMY 공동창업자 Harry You가 추진한 Horizon Quantum과 Berto–AMPERA 거래에 IonQ가 투자했다. ③ IonQ는 2025~2026년 Heights Capital Management(HCM) 관련 세 차례 거래로 총 약 50억 달러를 조달하면서 대규모 장기 워런트도 발행했다. 기업을 키우기 위한 자본조달.......]]></description>
-                
-                <pubDate>Sat, 21 Nov 2026 23:19:33 +0900</pubDate>
-                <tag><![CDATA[IonQ]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

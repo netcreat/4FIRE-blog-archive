@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:35:59+00:00",
+  "generated_at": "2026-12-14T00:55:46+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 862,
+    "total": 863,
     "published": 137,
-    "missing": 723,
+    "missing": 724,
     "skip": 0,
     "check": 2
   },
@@ -34,15 +34,29 @@
     "days": 90,
     "start": "2026-09-14",
     "end": "2026-12-13",
-    "total": 173,
+    "total": 174,
     "published": 97,
-    "missing": 74,
+    "missing": 75,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-13",
+        "title": "SDT, 아이온큐에 이어 Maybell과 계약",
+        "logNo": "224514638547",
+        "url": "https://blog.naver.com/4-fire/224514638547?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-13-224514638547.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-13",

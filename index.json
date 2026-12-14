@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 862,
+  "totalArchivedPosts": 863,
   "posts": [
+    {
+      "date": "2026-12-13",
+      "published": "2026-12-13T20:49:26+11:00",
+      "title": "SDT, 아이온큐에 이어 Maybell과 계약",
+      "logNo": "224514638547",
+      "source": "https://blog.naver.com/4-fire/224514638547?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-13-224514638547.md",
+      "content_source": "naver_post",
+      "characters": 9244
+    },
     {
       "date": "2026-12-13",
       "published": "2026-12-13T13:45:23+11:00",
