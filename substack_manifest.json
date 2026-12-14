@@ -1638,6 +1638,29 @@
         }
       ],
       "reason": "Both publication URLs explicitly supplied by the author on 2026-12-12 Australia/Sydney. Two language editions of the same Naver article, not a split article. Titles follow the prepared editions; exact live titles and publication dates could not be independently verified."
+    },
+    "224515955541": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction",
+          "english_title": "IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction",
+          "url": "https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the",
+          "published_date": "2026-12-14",
+          "language": "en",
+          "format": "summary"
+        },
+        {
+          "title": "IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀",
+          "english_title": "IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction",
+          "url": "https://netcreat.substack.com/p/idq-97",
+          "published_date": "2026-12-14",
+          "language": "ko",
+          "format": "summary"
+        }
+      ],
+      "reason": "Both publication URLs explicitly supplied by the author on 2026-12-14 Australia/Sydney. Two Level 2 language editions of the same Naver article, not a split article. Titles follow the prepared editions; exact live titles and publication dates could not be independently verified."
     }
   }
 }
