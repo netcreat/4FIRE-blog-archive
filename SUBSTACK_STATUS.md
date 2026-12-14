@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-14T09:30:31+00:00_
+_Automatically generated: 2026-12-14T12:09:53+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,14 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 864 | 137 | 725 | 0 | 2 |
-| Recent 90 days (2026-09-15 → 2026-12-14) | 174 | 97 | 75 | 0 | 2 |
+| All | 864 | 138 | 724 | 0 | 2 |
+| Recent 90 days (2026-09-15 → 2026-12-14) | 174 | 98 | 74 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ❌ Missing | — | `224515955541` |
+| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97) | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
@@ -194,11 +194,10 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **725**
+Total missing: **724**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ❌ Missing | — | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
@@ -935,7 +934,7 @@ _Not calculated because the public sitemap fetch failed._
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ❌ Missing | — | `224515955541` |
+| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97) | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
