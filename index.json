@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 864,
+  "totalArchivedPosts": 865,
   "posts": [
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T23:55:13+11:00",
+      "title": "아제르바이잔은 왜 아이온큐와 손을 잡았나?",
+      "logNo": "224516196989",
+      "source": "https://blog.naver.com/4-fire/224516196989?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-14-224516196989.md",
+      "content_source": "naver_post",
+      "characters": 15034
+    },
     {
       "date": "2026-12-14",
       "published": "2026-12-14T20:29:39+11:00",

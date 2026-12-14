@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:09:53+00:00",
+  "generated_at": "2026-12-14T19:18:18+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 864,
+    "total": 865,
     "published": 138,
-    "missing": 724,
+    "missing": 725,
     "skip": 0,
     "check": 2
   },
@@ -34,15 +34,29 @@
     "days": 90,
     "start": "2026-09-15",
     "end": "2026-12-14",
-    "total": 174,
+    "total": 175,
     "published": 98,
-    "missing": 74,
+    "missing": 75,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-14",
+        "title": "아제르바이잔은 왜 아이온큐와 손을 잡았나?",
+        "logNo": "224516196989",
+        "url": "https://blog.naver.com/4-fire/224516196989?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-14-224516196989.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-14",
