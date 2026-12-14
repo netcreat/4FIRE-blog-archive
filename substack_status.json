@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:55:46+00:00",
+  "generated_at": "2026-12-14T09:30:31+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,16 +24,16 @@
     }
   },
   "summary": {
-    "total": 863,
+    "total": 864,
     "published": 137,
-    "missing": 724,
+    "missing": 725,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-14",
-    "end": "2026-12-13",
+    "start": "2026-09-15",
+    "end": "2026-12-14",
     "total": 174,
     "published": 97,
     "missing": 75,
@@ -43,6 +43,20 @@
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-14",
+        "title": "IDQ의 새로운 Encrypted Key Relay",
+        "logNo": "224515955541",
+        "url": "https://blog.naver.com/4-fire/224515955541?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-14-224515955541.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-13",

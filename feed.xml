@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Mon, 14 Dec 2026 09:55:16 +0900</pubDate>
+            <pubDate>Mon, 14 Dec 2026 18:29:59 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IDQ의 새로운 Encrypted Key Relay]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224515955541?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224515955541</guid>
+                
+                <description><![CDATA[✅ QKD 키 소비를 97% 줄이는 방법과 HEPUF 비교 2026년 12월 3일, ID Quantique(IDQ)의 Encrypted Key Relay(EKR) 관련 미국 특허 출원 US20260389978A1이 공개됐다. 다만 최근에 개발된 기술은 아니다. 최초 특허 출원은 2023년 6월 26일이며, 2025년 4월 공개 연구 논문을 통해 프랑스 파리의 57km 실제 광섬유 네트워크에서 동일한 핵심 구조가 구현·시연됐다는 사실도 확인됐다. 본격적인 기술 분석에 앞서 PQC와 QKD의 역할을 구분해야 한다. 키 설정(Key Establishment): 통신 당사자가 실제 데이터 암호화에 사용할 동일한 비밀키를 안전하게 확보하는 과정이다. ECDH, PQC의 ML-KEM, QKD가 여기에 해당한다. 인증 및 전자서명(Authentic....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTRfMjY4/MDAxNzk3MjQwMDcwMTUx.gVgjgIzeG-bseA8Q-HWsOhulxGD1Y3l98GYwPnWNzzYg.n77NoGmtbSW6dkI0H2LL6wnnuestV42O4m9WeFd7N3sg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Mon, 14 Dec 2026 18:29:39 +0900</pubDate>
+                <tag><![CDATA[IonQ,IDQuantique,QKD,PQC,EKR,OTP,AES256,MLKEM,HEPUF,MDIQKD,QuantumSecurity,양자보안,양자키분배,양자내성암호]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 양자보안, GPS 없는 정밀 시간, 그리고 미국 정부 조달 2026년 11월 23일 IonQ는 양자보안, GPS 단절 시 시간 유지, 연방정부 계약업체의 PQC 전환이라는 세 주제의 블로그를 공개했다. 세 글은 신규 수주 발표가 아니라 잠재 고객이 요구사항을 정의하도록 돕는 기술·정책 설명이다. 이미 다룬 기술은 기존 글로 연결하고, 이번 공개 자료에서 특히 주목할 부분과 사업적 함의를 분석한다. ✅ 1. PQC와 QKD — 경쟁 관계가 아니라 서로 다른 실패 모드 기존 RSA·ECC의 취약점, AES와 키 설정의 차이, HNDL은 이미 상세히 다뤘다. 양자보안 심화 (1) — RSA·ECC·PQC·AES / 양자보안 심화 (2) — AES 비밀키의 공유와 보호 이번 글의 핵심은 PQ....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjRfNCAg/MDAxNzk1NTEzMTExMDYx.AQvbp37KGuwYxTb8HxTb8BFK2xMdRcAP8NHCjh3OJv0g.T1reswc40mgXvzxEwPE7sNvKvNih7QdtxFaA6zO9Mr4g.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 24 Nov 2026 18:40:06 +0900</pubDate>
                 <tag><![CDATA[IonQ,Blog,PQC,PNT]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ 워런트의 진짜 위험과 주주의 몫 (1)]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224488652843?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224488652843</guid>
-                
-                <description><![CDATA[✅ 발행일 평가에서 2033년 주당가치까지 IonQ는 2025년 7월·10월, 2026년 10월 세 차례에 걸쳐 총 약 50억 달러($5B)를 조달했다. 세 번 모두 보통주 1주 상당과 별도의 7년 만기 추가 워런트 2개를 결합하는 구조였다. 회사의 규모가 커지는 것과 기존 주식 1주의 가치가 커지는 것은 동일하지 않다. 기존 글 「IonQ의 세 차례 유상증자: HCM이 얻은 옵션 가치와 기존 주주의 주당 손익」에서는 계약조건·공통 60% 변동성·주당 희석의 기본 원리를 다뤘고, 「IonQ 3차례 유상증자 분석 — HCM은 주식을 팔고 워런트로 얼마나 벌 수 있을까?」에서는 가상의 주식 조기매각·미래 행사 손익을 다뤘다. 본문에서 필요한 기초만 다시 연결하고 상세....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjNfMjAg/MDAxNzk1NDA2MTQ4NTY1.niZodysakytneEJ3XMJGSQSdU2IgXeJGPZ7HUinFqnIg.4yOkGcu96hEYLdqRLR7G9ceKel9qxaqbvEffI9RELh4g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Mon, 23 Nov 2026 17:18:33 +0900</pubDate>
-                <tag><![CDATA[IonQ,워런트]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

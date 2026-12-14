@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 863,
+  "totalArchivedPosts": 864,
   "posts": [
+    {
+      "date": "2026-12-14",
+      "published": "2026-12-14T20:29:39+11:00",
+      "title": "IDQ의 새로운 Encrypted Key Relay",
+      "logNo": "224515955541",
+      "source": "https://blog.naver.com/4-fire/224515955541?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-14-224515955541.md",
+      "content_source": "naver_post",
+      "characters": 41565
+    },
     {
       "date": "2026-12-13",
       "published": "2026-12-13T20:49:26+11:00",

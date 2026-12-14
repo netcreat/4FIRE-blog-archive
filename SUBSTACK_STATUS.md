@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-14T00:55:46+00:00_
+_Automatically generated: 2026-12-14T09:30:31+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 863 | 137 | 724 | 0 | 2 |
-| Recent 90 days (2026-09-14 → 2026-12-13) | 174 | 97 | 75 | 0 | 2 |
+| All | 864 | 137 | 725 | 0 | 2 |
+| Recent 90 days (2026-09-15 → 2026-12-14) | 174 | 97 | 75 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ❌ Missing | — | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
@@ -190,14 +191,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-19 | [DOE·NSF·NIST가 동시에 움직인 이유 — ‘Science: A New Golden Age’의 숨은 타임라인](posts/2026/2026-09-19-224416696918.md) | ❌ Missing | — | `224416696918` |
 | 2026-09-18 | [2028 양자 시계가 시작됐다 — DOE가 정한 진짜 FTQC의 기준과 업체별 현재 위치](posts/2026/2026-09-18-224416205363.md) | ❌ Missing | — | `224416205363` |
 | 2026-09-17 | [Walking Cat을 256Qubit에 넣으면 어떻게 되는가?](posts/2026/2026-09-17-224415285596.md) | ✅ Published | [What Happens If We Put Walking Cat Into 256 Qubits?](https://netcreat.substack.com/p/what-happens-if-we-put-walking-cat) | `224415285596` |
-| 2026-09-14 | [IonQ Investor Day 2026 (4) - Tiling이란?](posts/2026/2026-09-14-224410686481.md) | ❌ Missing | — | `224410686481` |
 
 ## Missing from Substack
 
-Total missing: **724**
+Total missing: **725**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ❌ Missing | — | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
@@ -930,10 +931,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 863 Naver posts</summary>
+<summary>Show all 864 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ❌ Missing | — | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
