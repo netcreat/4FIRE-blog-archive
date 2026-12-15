@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-15T12:48:05+00:00_
+_Automatically generated: 2026-12-15T13:13:17+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,14 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 867 | 138 | 727 | 0 | 2 |
-| Recent 90 days (2026-09-16 → 2026-12-15) | 177 | 98 | 77 | 0 | 2 |
+| All | 867 | 139 | 726 | 0 | 2 |
+| Recent 90 days (2026-09-16 → 2026-12-15) | 177 | 99 | 76 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
-| 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ❌ Missing | — | `224517648610` |
+| 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ✅ Published | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat) | `224517648610` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |
 | 2026-12-14 | [아제르바이잔은 왜 아이온큐와 손을 잡았나?](posts/2026/2026-12-14-224516196989.md) | ❌ Missing | — | `224516196989` |
 | 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97) | `224515955541` |
