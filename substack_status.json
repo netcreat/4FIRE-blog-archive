@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:18:18+00:00",
+  "generated_at": "2026-12-15T12:48:05+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,53 @@
     }
   },
   "summary": {
-    "total": 865,
+    "total": 867,
     "published": 138,
-    "missing": 725,
+    "missing": 727,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-15",
-    "end": "2026-12-14",
-    "total": 175,
+    "start": "2026-09-16",
+    "end": "2026-12-15",
+    "total": 177,
     "published": 98,
-    "missing": 75,
+    "missing": 77,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-15",
+        "title": "IonQ의 9월 ECC 모델과 12월 분산 Walking Cat",
+        "logNo": "224517648610",
+        "url": "https://blog.naver.com/4-fire/224517648610?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-15-224517648610.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-15",
+        "title": "아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?",
+        "logNo": "224516546193",
+        "url": "https://blog.naver.com/4-fire/224516546193?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-15-224516546193.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-14",

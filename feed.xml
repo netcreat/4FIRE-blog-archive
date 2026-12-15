@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 15 Dec 2026 04:17:47 +0900</pubDate>
+            <pubDate>Tue, 15 Dec 2026 21:47:32 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[Walking Cat]]></category>
+                <title><![CDATA[IonQ의 9월 ECC 모델과 12월 분산 Walking Cat]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224517648610?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224517648610</guid>
+                
+                <description><![CDATA[✅ IonQ의 9월 ECC 모델과 12월 분산 Walking Cat — 구글의 병렬 양자컴퓨팅은 어떻게 연결되는가? 2026년 4월, IonQ는 Walking Cat Architecture(WCA)를 공개했고 9월에는 이를 secp256k1 타원곡선 이산로그 문제(ECDLP)에 특화했다. 12월에는 19개 QPU를 연결하는 분산형 WCA를 발표했다. 같은 달 Google은 여러 양자컴퓨터의 알고리즘 병렬화를 연구했다. 핵심 결론은 네 연구가 동일한 문제를 다루는 것이 아니라 오류정정, 하드웨어 확장, 알고리즘의 지연시간이라는 서로 다른 층위를 다룬다는 사실이다. 물리 큐비트뿐 아니라 매직 스테이트 생산과 원격 얽힘의 공급 능력이 중요해진다. 19대 구성의 2.1kHz는 418개 논리 큐비트 해밀토....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTVfMjM1/MDAxNzk3MzM1OTg3MjQw.aL5G0_aaAn2hhiGrtHkg4Xq6pAl6QYbLnli5nz1uxIAg.CENxpMq98L0mw7nVcCdBUxcnMMRphI0Kvoqj2MzmGysg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 15 Dec 2026 21:46:59 +0900</pubDate>
+                <tag><![CDATA[IONQ,WalkingCat,양자컴퓨터,분산양자컴퓨팅,양자오류정정,qLDPC,Q102,Q66,양자네트워크,QuantumInterconnect,PQC]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224516546193?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224516546193</guid>
+                
+                <description><![CDATA[✅ 양자컴퓨터 판매를 넘어 국가 양자기술 생태계로 2026년 12월 14일 아이온큐(IonQ)는 아랍에미리트(UAE) 사이버보안위원회(CSC)와 전략적 협력을 발표했다. UAE 국영 통신사 WAM은 이미 12월 12일 GITEX Global 2026에서 발표된 협력 내용을 보도했다. IonQ 발표 / UAE 측 발표 핵심은 양자컴퓨팅·양자네트워킹·양자센싱·양자보안을 포괄하는 양자기술 우수·혁신센터(Quantum Technologies Center of Excellence and Innovation)의 설립 가능성을 검토한다는 점이다. 12월 10일 Help AG와의 양자보안 파트너십, 기존 TII 연구 협력과 함께 살펴보면 정책기관·연구기관·현지 상업화 채널이라는 세 가지 접점이 형성되고 있다. 다만 혁신센터 건....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTVfMyAg/MDAxNzk3Mjg4NDgyNTU1.jp_8NBtQCb9wZJ22xDq8_CODD-gVG9vj_oPzVnM3bJYg.pkPK1OF1C7fyzoIXG_zNxTSW1zxm1YsWXdxgCjdKNEsg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 15 Dec 2026 07:48:28 +0900</pubDate>
+                <tag><![CDATA[아이온큐,IonQ,UAE,양자컴퓨팅,양자네트워크,양자센싱,양자보안,PQC,QKD,HelpAG,QuantumGate,사이버보안,크로스셀링]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -691,34 +719,6 @@
                 <description><![CDATA[✅ P, NP, BPP, BQP와 양자 우위 양자컴퓨터의 대표적인 가치 중 하나는 고전컴퓨터에서 현실적으로 해결하기 어려운 문제를 효율적으로 풀 수 있다는 것이다. 소인수분해와 쇼어 알고리즘이 대표적이다. 최근 AI가 수학적 난제를 해결하고 새로운 고전 알고리즘을 발견하면서, 양자컴퓨터가 등장하기 전에 고전컴퓨터가 먼저 암호를 해독할 가능성도 논의되고 있다. 그러나 고전컴퓨터가 문제를 풀 수 있다는 사실과 양자컴퓨터보다 빠르고 저렴하게 풀 수 있다는 사실은 전혀 다르다. 계산복잡도, 실제 성능, 상용화 시점을 구분해야 한다. ✅ 1. Scott Aaronson의 발언 — 무엇이 확인됐는가? 2026년 11월 24일 Scott Aaronson은 자신의 블로....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjdfMjU2/MDAxNzk1NzUwNzMwMjIz.-1jDjEdgNVEPr-Ca7SrO6c99dPh6Ho73PJJAWUd1uk0g.xqzJlE2pmMKrz617v1Fpte4jvVavPyGOGtMACBsLTkgg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Fri, 27 Nov 2026 12:57:17 +0900</pubDate>
                 <tag><![CDATA[P,NP,BQP,BPP]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ의 양자 중력계의 원리와 DARPA의 전략]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224491867477?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224491867477</guid>
-                
-                <description><![CDATA[✅ GPS가 없어도 항법을 유지하는 양자 중력계 (GRAVMAP)의 원리와 DARPA의 전략 2026년 11월 24일, IonQ는 자회사 Vector Atomic이 DARPA의 GRAVMAP 사업에서 Phase II Option을 수주했다고 발표했다. [1] 이번 발표를 이해하려면 단순한 계약 규모보다 양자 중력계가 무엇을 측정하는지, 항공기에서 왜 구현하기 어려운지, GPS 재밍 시 어떤 역할을 수행하는지를 살펴봐야 한다. 핵심은 양자컴퓨터와 별개로 양자센싱 기술이 실제 제품과 국방 플랫폼으로 발전하고 있다는 점이다. ✅ 1. GRAVMAP 계약의 실체 GRAVMAP은 Gravimeter using Rubidium Atoms with Vibration-immunity for Maritime and Airborne Platforms의 약자다. 루비듐 원자를....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjVfMjEw/MDAxNzk1NTk3NTA0OTY5.QnNlv2_AAuQietdThJPH_UdB4ICWfUQC26Q_KRuOoZwg.si1A35hfqqPvhN0zQjgRzLZ8NQJsNUxHP8M7Mm63UbIg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 25 Nov 2026 18:36:09 +0900</pubDate>
-                <tag><![CDATA[IonQ,GRAVMAP,VectorAtomic,PNT]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Investing]]></category>
-                <title><![CDATA[IonQ 워런트의 진짜 위험과 주주의 몫 (2)]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224491244916?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224491244916</guid>
-                
-                <description><![CDATA[✅ $2B 증자 후, 한 주에 남은 현금은? 작성·검토 기준: 2026년 11월 25일. 2026년 3분기까지는 확정 재무제표, 이후에는 10월 증자 및 11월 SEC 주식 수를 연결한 조건부 분석이다. 단일 시점의 실제 4분기 결산 수치가 아니다. 직전 글 「IonQ 워런트의 진짜 위험과 주주의 몫」(2026.11.23)은 HCM 워런트의 옵션 가치, 매도·헤지 가정, 2032~2033년 행사 시나리오를 다뤘다. 이번 글에서는 그 계산을 반복하지 않고 증자 후 주당 재무적 결과를 따진다. 이번 글의 결론 한 줄: IonQ는 희석을 감수하고 약 $2B를 확보해 주당 유동성을 회복할 수 있었지만, 그 현금이 기존 주주 1주의 영업현금흐름과 지속적 수익성을 높였다는 증거는 아직 없....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjVfMTkz/MDAxNzk1NTcwNDA0NzQ0.Oz-l87FU0kNIdaWVSjHR9JyKrzuCMCTaxQz_kzrM-Lgg.eirOhud49I1mRGcZdUaSDCAQxRWDAQPbNKj4ZiNuWc8g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 25 Nov 2026 11:47:30 +0900</pubDate>
-                <tag><![CDATA[IonQ,워런트]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

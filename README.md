@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-14T19:18:18+00:00_
+_Automatically generated: 2026-12-15T12:48:05+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,15 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 865 | 138 | 725 | 0 | 2 |
-| Recent 90 days (2026-09-15 → 2026-12-14) | 175 | 98 | 75 | 0 | 2 |
+| All | 867 | 138 | 727 | 0 | 2 |
+| Recent 90 days (2026-09-16 → 2026-12-15) | 177 | 98 | 77 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ❌ Missing | — | `224517648610` |
+| 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |
 | 2026-12-14 | [아제르바이잔은 왜 아이온큐와 손을 잡았나?](posts/2026/2026-12-14-224516196989.md) | ❌ Missing | — | `224516196989` |
 | 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97) | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
@@ -49,7 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-04 | [IonQ의 인도 C-DAC 양해각서 — 실제 매출로 이어질 가능성은?](posts/2026/2026-12-04-224503484604.md) | ❌ Missing | — | `224503484604` |
 | 2026-12-03 | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](posts/2026/2026-12-03-224503129810.md) | ✅ Published | [AI가 발전할수록 반도체 기업의 해자는 무너지는가?](https://netcreat.substack.com/p/ai-282) | `224503129810` |
 | 2026-12-03 | [근육통의 이해 #06 – 어깨가 아프고 점점 움직이기 어려워진다면? 오십견(Frozen Shoulder)의 이해](posts/2026/2026-12-03-224502768972.md) | ❌ Missing | — | `224502768972` |
-| 2026-12-03 | [금, 장기금리, 비트코인 그리고 투자자의 대응 전략](posts/2026/2026-12-03-224502726915.md) | ❌ Missing | — | `224502726915` |
-| 2026-12-02 | [IonQ와 미국 국립연구소의 양자물질 연구](posts/2026/2026-12-02-224501737970.md) | ✅ Published | [IonQ와 미국 국립연구소의 양자물질 연구](https://netcreat.substack.com/p/ibm-ionq-36) | `224501737970` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

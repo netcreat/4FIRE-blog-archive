@@ -2,8 +2,28 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 865,
+  "totalArchivedPosts": 867,
   "posts": [
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T23:46:59+11:00",
+      "title": "IonQ의 9월 ECC 모델과 12월 분산 Walking Cat",
+      "logNo": "224517648610",
+      "source": "https://blog.naver.com/4-fire/224517648610?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-15-224517648610.md",
+      "content_source": "naver_post",
+      "characters": 22936
+    },
+    {
+      "date": "2026-12-15",
+      "published": "2026-12-15T09:48:28+11:00",
+      "title": "아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?",
+      "logNo": "224516546193",
+      "source": "https://blog.naver.com/4-fire/224516546193?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-15-224516546193.md",
+      "content_source": "naver_post",
+      "characters": 14910
+    },
     {
       "date": "2026-12-14",
       "published": "2026-12-14T23:55:13+11:00",
