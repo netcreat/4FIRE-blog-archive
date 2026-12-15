@@ -1661,6 +1661,21 @@
         }
       ],
       "reason": "Both publication URLs explicitly supplied by the author on 2026-12-14 Australia/Sydney. Two Level 2 language editions of the same Naver article, not a split article. Titles follow the prepared editions; exact live titles and publication dates could not be independently verified."
+    },
+    "224517648610": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IonQ의 9월 ECC 모델과 12월 분산 Walking Cat",
+          "english_title": "IonQ’s September ECC Model and December Distributed Walking Cat",
+          "url": "https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat",
+          "published_date": "2026-12-16",
+          "language": "ko",
+          "format": "summary"
+        }
+      ],
+      "reason": "Publication URL explicitly supplied by the author on 2026-12-16 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
     }
   }
 }
