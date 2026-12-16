@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Wed, 16 Dec 2026 00:25:13 +0900</pubDate>
+            <pubDate>Wed, 16 Dec 2026 13:10:03 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IonQ의 분산 양자컴퓨팅, 10kHz의 의미]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224518759365?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224518759365</guid>
+                
+                <description><![CDATA[✅ SiV 메모리와 DEJMPS가 인터커넥트 병목을 줄이는 방법 어제와 오늘 블로그와 유튜브를 통해 설명했던 IonQ의 분산 내결함성 양자컴퓨팅(Distributed FTQC)에는 결정적인 전제 조건이 하나 있다. 서로 떨어진 QPU들이 한 대의 거대한 양자컴퓨터처럼 동작하려면 원격 얽힘을 충분한 속도와 충실도로 공급해야 한다는 점이다. 2026년 12월 12일 공개된 IonQ Canada와 University of Toronto의 공동 논문은 바로 이 문제를 다룬다. 목표는 단순히 빠른 링크를 만드는 것이 아니라, 동일한 목표 성능을 달성하는 데 필요한 물리적 인터커넥트의 개수를 최소화하는 것이다. 핵심 결과: 광자 도착 확률과 메모리 저장 오류율이 낮은 조건에서, 정제....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTZfMjI0/MDAxNzk3Mzg4MTcyMjU4.j_7i_MF9Lz4YciobIQaTIp7O5pkFIFgwannp2KhjHQQg.QAEh_8KwyuFHlHdzfxDYRhHkzixaC2Bj2QIm2N9-8mIg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 16 Dec 2026 13:08:41 +0900</pubDate>
+                <tag><![CDATA[IonQ,아이온큐,양자컴퓨팅,분산양자컴퓨팅,DistributedFTQC,QuantumMemory,Lightsynq,SiV,Entanglement,DEJMPS,QuantumInterconnect,QuantumErrorCorrection,WalkingCat,Multiplexing]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 
                 <pubDate>Fri, 27 Nov 2026 18:20:57 +0900</pubDate>
                 <tag><![CDATA[IonQ,IDEMIA,IST]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Computing]]></category>
-                <title><![CDATA[AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224494470959?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224494470959</guid>
-                
-                <description><![CDATA[✅ P, NP, BPP, BQP와 양자 우위 양자컴퓨터의 대표적인 가치 중 하나는 고전컴퓨터에서 현실적으로 해결하기 어려운 문제를 효율적으로 풀 수 있다는 것이다. 소인수분해와 쇼어 알고리즘이 대표적이다. 최근 AI가 수학적 난제를 해결하고 새로운 고전 알고리즘을 발견하면서, 양자컴퓨터가 등장하기 전에 고전컴퓨터가 먼저 암호를 해독할 가능성도 논의되고 있다. 그러나 고전컴퓨터가 문제를 풀 수 있다는 사실과 양자컴퓨터보다 빠르고 저렴하게 풀 수 있다는 사실은 전혀 다르다. 계산복잡도, 실제 성능, 상용화 시점을 구분해야 한다. ✅ 1. Scott Aaronson의 발언 — 무엇이 확인됐는가? 2026년 11월 24일 Scott Aaronson은 자신의 블로....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjdfMjU2/MDAxNzk1NzUwNzMwMjIz.-1jDjEdgNVEPr-Ca7SrO6c99dPh6Ho73PJJAWUd1uk0g.xqzJlE2pmMKrz617v1Fpte4jvVavPyGOGtMACBsLTkgg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Fri, 27 Nov 2026 12:57:17 +0900</pubDate>
-                <tag><![CDATA[P,NP,BQP,BPP]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

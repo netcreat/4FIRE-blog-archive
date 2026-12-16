@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 867,
+  "totalArchivedPosts": 868,
   "posts": [
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T15:08:41+11:00",
+      "title": "IonQ의 분산 양자컴퓨팅, 10kHz의 의미",
+      "logNo": "224518759365",
+      "source": "https://blog.naver.com/4-fire/224518759365?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-16-224518759365.md",
+      "content_source": "naver_post",
+      "characters": 33963
+    },
     {
       "date": "2026-12-15",
       "published": "2026-12-15T23:46:59+11:00",
