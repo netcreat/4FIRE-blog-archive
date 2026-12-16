@@ -2,8 +2,28 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 868,
+  "totalArchivedPosts": 870,
   "posts": [
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T22:36:22+11:00",
+      "title": "하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?",
+      "logNo": "224519334882",
+      "source": "https://blog.naver.com/4-fire/224519334882?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-16-224519334882.md",
+      "content_source": "naver_post",
+      "characters": 17542
+    },
+    {
+      "date": "2026-12-16",
+      "published": "2026-12-16T22:01:57+11:00",
+      "title": "아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?",
+      "logNo": "224519299272",
+      "source": "https://blog.naver.com/4-fire/224519299272?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-16-224519299272.md",
+      "content_source": "naver_post",
+      "characters": 14406
+    },
     {
       "date": "2026-12-16",
       "published": "2026-12-16T15:08:41+11:00",

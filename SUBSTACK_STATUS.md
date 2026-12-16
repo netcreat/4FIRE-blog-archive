@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-16T08:35:07+00:00_
+_Automatically generated: 2026-12-16T19:28:12+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,15 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 868 | 140 | 726 | 0 | 2 |
-| Recent 90 days (2026-09-17 → 2026-12-16) | 178 | 100 | 76 | 0 | 2 |
+| All | 870 | 140 | 728 | 0 | 2 |
+| Recent 90 days (2026-09-17 → 2026-12-16) | 180 | 100 | 78 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
+| 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
 | 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz) | `224518759365` |
 | 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ✅ Published | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat) | `224517648610` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |
@@ -198,10 +200,12 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **726**
+Total missing: **728**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
+| 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |
 | 2026-12-14 | [아제르바이잔은 왜 아이온큐와 손을 잡았나?](posts/2026/2026-12-14-224516196989.md) | ❌ Missing | — | `224516196989` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
@@ -936,10 +940,12 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 868 Naver posts</summary>
+<summary>Show all 870 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
+| 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
 | 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz) | `224518759365` |
 | 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ✅ Published | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat) | `224517648610` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |

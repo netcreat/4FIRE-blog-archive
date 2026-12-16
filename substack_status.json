@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:35:07+00:00",
+  "generated_at": "2026-12-16T19:28:12+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 868,
+    "total": 870,
     "published": 140,
-    "missing": 726,
+    "missing": 728,
     "skip": 0,
     "check": 2
   },
@@ -34,15 +34,43 @@
     "days": 90,
     "start": "2026-09-17",
     "end": "2026-12-16",
-    "total": 178,
+    "total": 180,
     "published": 100,
-    "missing": 76,
+    "missing": 78,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-16",
+        "title": "하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?",
+        "logNo": "224519334882",
+        "url": "https://blog.naver.com/4-fire/224519334882?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-16-224519334882.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-16",
+        "title": "아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?",
+        "logNo": "224519299272",
+        "url": "https://blog.naver.com/4-fire/224519299272?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-16-224519299272.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-16",

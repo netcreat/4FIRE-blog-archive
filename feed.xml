@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Wed, 16 Dec 2026 17:34:38 +0900</pubDate>
+            <pubDate>Thu, 17 Dec 2026 04:27:40 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224519334882?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224519334882</guid>
+                
+                <description><![CDATA[✅ 워런트 1억 7,905만 개와 델타 헤지 아이온큐가 오르면 돈을 버는 투자자가 왜 아이온큐 주식을 빌려서 팔까? 아이온큐가 세 차례 자금을 조달할 때 하이츠 캐피털 매니지먼트(HCM, 이하 하이츠) 측은 나중에 정해진 가격으로 아이온큐 주식을 살 수 있는 권리를 받았다. 이 권리를 워런트라고 한다. 주가가 오르면 이 권리도 대체로 비싸진다. 반대로 주가가 떨어지면 권리의 가치도 줄어든다. 하이츠가 이때의 손실을 줄이고 싶다면 주가가 내려갈 때 이익이 나는 거래를 함께 할 수 있다. 두 거래의 손익을 맞추다 보면 주가가 오를 때 주식을 더 팔고, 내릴 때 되사는 상황이 생긴다. 이런 주문이 충분히 크면 단기 등락폭을 줄일 수 있다....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTZfMjcz/MDAxNzk3NDE5MjkzNzM0.8GcW2E3HvdqCgU9QpPb71qxm0rv1vrIxtYObrPmFCpAg.vdnb8x7tIGrWm2ecLqVZciEgw4PQX5ylTQwBdvLOicwg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 16 Dec 2026 20:36:22 +0900</pubDate>
+                <tag><![CDATA[아이온큐,IONQ,하이츠캐피털,워런트,신주인수권,델타헤지,감마플립,맥스페인,공매도,옵션시장,양자컴퓨팅]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224519299272?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224519299272</guid>
+                
+                <description><![CDATA[✅ 아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까? 2026년 12월 3일에는 인도 첨단컴퓨팅개발센터(C-DAC), 16일에는 인도과학원(IISc). 아이온큐가 13일 간격으로 양해각서(MOU) 체결을 발표한 두 기관 사이에는 어떤 관계가 있을까? 두 기관은 인도 국가 슈퍼컴퓨팅 미션(NSM)을 공동으로 수행한다. C-DAC이 설계한 슈퍼컴퓨터를 IISc가 설치해 연구에 활용한 전례도 있다. 이번 발표에서 내가 주목한 대목은 IISc 연구자들이 아이온큐의 양자컴퓨터를 사용하는 경로다. 앞선 협약에서 거론된 C-DAC의 Qniverse가 아니라 아마존의 클라우드 서비스인 Amazon Braket이다. 그렇다면 두 기관의 오랜 협력 관계는 아이온큐에 어떤 기회를 열어....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTZfNjUg/MDAxNzk3NDE3Nzc1Mzgy.QvO7c4PtHasB-AjrIvYK9kqIjXcHU4CCPNiGi6njYcYg.MNsTfuF3J1Km7EMtxOf3sQiOlOfgo-dSf20r1NHg87Qg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 16 Dec 2026 20:01:57 +0900</pubDate>
+                <tag><![CDATA[아이온큐,IonQ,인도,CDAC,IISc,국가양자미션,양자컴퓨팅,슈퍼컴퓨터,HPC,Qniverse,AmazonBraket,이온트랩]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -691,34 +719,6 @@
                 <description><![CDATA[✅ 1. AI와 양자컴퓨팅의 발전으로 누가 가장 큰 수혜를 받을 것인가? 최근 AI와 양자컴퓨팅의 기술 발전 속도를 지켜보면서 한 가지 고민을 하기 시작했다. 지금까지는 AI 모델을 개발하는 기업, GPU를 생산하는 기업, 양자컴퓨터를 개발하는 기업 등 컴퓨팅 능력 자체를 제공하는 기업에 주로 관심을 가져왔다. 하지만 컴퓨팅 성능이 지속적으로 발전한다면 그 능력을 활용해 새로운 경제적 가치를 창출하는 기업들도 상당한 수혜를 받게 될 것이다. 인터넷의 발전이 인터넷 장비를 생산하는 기업에만 부를 안겨주지 않았고, 스마트폰의 발전이 스마트폰 제조사에만 부를 안겨주지 않았듯이 AI와 양자컴퓨팅 역시 마찬가지일 것이다. 오히려 장....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjhfMTA5/MDAxNzk1ODM5ODc4MzI3.PTe-TjnZThb8pVYwIwaVurYi2bQJc1S9Vg7Nm7C1PbUg.Hdg9JIFiiQQFhRkAciruL5a0P4CDaI-CtLX90zIsriIg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sat, 28 Nov 2026 13:43:13 +0900</pubDate>
                 <tag><![CDATA[Synopsys,SNPS,Ansys,NVIDIA,OpenAI,IonQ,양자컴퓨팅,AI,반도체,EDA,CAE,QuantumATK,PhysicalAI,기업분석]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[스페이스]]></category>
-                <title><![CDATA[지금 SpaceX(SPCX)에 투자한다면?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224494994126?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224494994126</guid>
-                <description><![CDATA[✅ 성장 잠재력과 1.73조 달러의 리스크 분석 기준일: 2026년 11월 27일. 주가는 미국 현지 11월 25일 정규장 종가, 재무자료는 2026년 9월 말 기준이다. 금액은 별도 표시가 없으면 미국 달러다. SpaceX에 투자한다는 것은 이제 단순히 우주산업의 성장에 투자한다는 의미가 아니다. 스타링크의 글로벌 통신 사업, xAI의 인공지능 사업, 지상 및 우주 데이터센터, 차세대 발사체까지 하나의 기업에 투자하는 것이다. 2026년 xAI 합병과 Cursor 인수를 통해 기업의 성격이 크게 달라졌다. 최근 FCC의 최대 100만 기 우주 데이터센터 위성군 조건부 승인과 애리조나 6GW 지상 데이터센터 계획은 이러한 방향을 잘 보여준다. 하지만 위대한 기업과.......]]></description>
-                
-                <pubDate>Fri, 27 Nov 2026 20:00:27 +0900</pubDate>
-                <tag><![CDATA[SPCX,SpaceX]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ는 왜 IDEMIA와 손잡았나?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224494897401?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224494897401</guid>
-                <description><![CDATA[✅ QKD·PQC·HSM에서 읽히는 양자보안 사업 전략 IonQ의 IDEMIA 상호운용성 검증, OPSWAT 기술 시연, Congruity360의 818만 달러 계약, HSM·PQC 가속기 인력 채용, Elisity 인수는 독립적인 뉴스처럼 보이지만 하나의 사업 전략으로 연결될 가능성이 있다. 그 전략의 핵심은 양자키분배(QKD) 장비만 판매하는 데 머물지 않고, 기업이 기존에 사용하는 HSM·키 관리·네트워크 보안·Zero Trust 체계와 결합하는 것이다. 다만 여기서 확인된 기술 성과, 실제 상용 계약, 채용을 통해 드러난 개발 의도, 아직 실현되지 않은 사업 가설을 반드시 구분해야 한다. 분석 기준일은 2026년 11월 27일이며, 본문은 공식 기업 발표·정부 자료·표준 문서를 우선.......]]></description>
-                
-                <pubDate>Fri, 27 Nov 2026 18:20:57 +0900</pubDate>
-                <tag><![CDATA[IonQ,IDEMIA,IST]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
