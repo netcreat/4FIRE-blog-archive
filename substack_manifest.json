@@ -1676,6 +1676,21 @@
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-16 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
+    },
+    "224518759365": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IonQ의 분산 양자컴퓨팅, 10kHz의 의미",
+          "english_title": "IonQ’s Distributed Quantum Computing: What 10 kHz Means",
+          "url": "https://netcreat.substack.com/p/ionq-10khz",
+          "published_date": "2026-12-16",
+          "language": "ko",
+          "format": "summary"
+        }
+      ],
+      "reason": "Publication URL explicitly supplied by the author on 2026-12-16 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
     }
   }
 }
