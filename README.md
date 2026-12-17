@@ -2,20 +2,18 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-17T09:52:43+00:00_
+_Automatically generated: 2026-12-17T17:56:08+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
-> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
-
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 871 | 140 | 729 | 0 | 2 |
-| Recent 90 days (2026-09-18 → 2026-12-17) | 180 | 99 | 79 | 0 | 2 |
+| All | 871 | 139 | 727 | 0 | 5 |
+| Recent 90 days (2026-09-18 → 2026-12-17) | 180 | 98 | 77 | 0 | 5 |
 
 ## Latest 30 Naver posts
 
@@ -37,13 +35,13 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
 | 2026-12-11 | [Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?](posts/2026/2026-12-11-224512266349.md) | ❌ Missing | — | `224512266349` |
 | 2026-12-10 | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](posts/2026/2026-12-10-224511646280.md) | ✅ Published | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](https://netcreat.substack.com/p/vector-atomic) | `224511646280` |
-| 2026-12-10 | [Honeywell 협력 확대와 양자센싱 시장·수주·사업 전망 심층 분석](posts/2026/2026-12-10-224511359633.md) | ❌ Missing | — | `224511359633` |
+| 2026-12-10 | [Honeywell 협력 확대와 양자센싱 시장·수주·사업 전망 심층 분석](posts/2026/2026-12-10-224511359633.md) | ✅ Published | [Why the Pentagon Is Betting on Optical Atomic Clocks — The Strategic Logic Behind IonQ’s Vector Atomic Acquisition](https://netcreat.substack.com/p/why-the-pentagon-is-betting-on-optical) | `224511359633` |
 | 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ✅ Published | [21초 만에 비트코인 개인키를 복원한다? — 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미](https://netcreat.substack.com/p/21) | `224510987828` |
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
 | 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [A New Bottleneck Before Q-Day — It’s Not GPUs or Memory](https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its) | `224508439588` |
-| 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ❌ Missing | — | `224508116028` |
+| 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ✅ Published | [IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장](https://netcreat.substack.com/p/ionq-vector-atomic-honeywell) | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
 | 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ✅ Published | [비트코인은 양자내성으로 전환할 수 있을까?](https://netcreat.substack.com/p/c46) | `224507606703` |
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |

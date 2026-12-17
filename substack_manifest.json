@@ -1691,6 +1691,84 @@
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-16 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
+    },
+    "224511359633": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "Why the Pentagon Is Betting on Optical Atomic Clocks — The Strategic Logic Behind IonQ’s Vector Atomic Acquisition",
+          "url": "https://netcreat.substack.com/p/why-the-pentagon-is-betting-on-optical",
+          "published_date": "2026-12-11"
+        }
+      ],
+      "auto_match": {
+        "method": "shared_sources_and_identifiers",
+        "score": 1110,
+        "matched_at": "2026-12-17T17:56:07+00:00",
+        "shared_urls": [
+          "https://investors.ionq.com/news/news-details/2026/IonQ-and-Notch-Compute-Sign-a-Multi-Year-Multi-Product-Agreement-to-Bring-Quantum-Computing-Networking-and-Sensing-to-Utah/default.aspx",
+          "https://investors.ionq.com/news/news-details/2026/UPDATED-DARPA-Selects-IonQ-to-Produce-Next-Generation-Atomic-Clocks/default.aspx",
+          "https://ionq.com/news/ionq-and-honeywell-aerospace-expand-partnership-to-advance-next-generation-quantum-navigation-for-national-security",
+          "https://s28.q4cdn.com/828571518/files/doc_events/2026/10/2026-IonQ-Investor-Day-Transcript-Sept-8-2026-Corrected.pdf",
+          "https://www.energy.gov/technologycommercialization/articles/doe-strengthens-quantum-space-collaboration-three-new-partners",
+          "https://www.ion.org/jnc/abstracts.cfm",
+          "https://www.ionq.com/news/ionq-and-honeywell-aerospace-expand-partnership-to-advance-next-generation-quantum-navigation-for-national-security",
+          "https://www.sbir.gov/awards/216049",
+          "https://www.vectoratomic.com/"
+        ],
+        "shared_identifiers": [
+          "CRUISE",
+          "DARPA",
+          "DOE",
+          "GAINS",
+          "GPS",
+          "GRAVMAP",
+          "IMU",
+          "INS",
+          "MAGIC",
+          "MINT",
+          "MOU",
+          "MUSIC",
+          "NIST",
+          "PNT",
+          "Q-CTRL",
+          "QED-C",
+          "QIMU",
+          "SMARTS",
+          "TAC",
+          "TIC",
+          "UPDATED-DARPA-"
+        ]
+      }
+    },
+    "224508116028": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장",
+          "url": "https://netcreat.substack.com/p/ionq-vector-atomic-honeywell",
+          "published_date": "2026-12-10"
+        }
+      ],
+      "auto_match": {
+        "method": "shared_sources_and_identifiers",
+        "score": 350,
+        "matched_at": "2026-12-17T17:56:07+00:00",
+        "shared_urls": [
+          "https://investors.ionq.com/news/news-details/2026/IonQ-and-Notch-Compute-Sign-a-Multi-Year-Multi-Product-Agreement-to-Bring-Quantum-Computing-Networking-and-Sensing-to-Utah/default.aspx",
+          "https://www.ion.org/jnc/abstracts.cfm",
+          "https://www.vectoratomic.com/"
+        ],
+        "shared_identifiers": [
+          "DARPA",
+          "GPS",
+          "PNT",
+          "Q-CTRL",
+          "SEC"
+        ]
+      }
     }
   }
 }
