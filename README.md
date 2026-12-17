@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-17T01:47:21+00:00_
+_Automatically generated: 2026-12-17T01:55:48+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 870 | 140 | 728 | 0 | 2 |
-| Recent 90 days (2026-09-17 → 2026-12-16) | 180 | 100 | 78 | 0 | 2 |
+| All | 871 | 140 | 729 | 0 | 2 |
+| Recent 90 days (2026-09-18 → 2026-12-17) | 180 | 99 | 79 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
 | 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz) | `224518759365` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-06 | [OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략](posts/2026/2026-12-06-224505710714.md) | ⚠️ Check | [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?](https://netcreat.substack.com/p/ai-d5e) | `224505710714` |
 | 2026-12-06 | [9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석](posts/2026/2026-12-06-224505677117.md) | ⚠️ Check | — | `224505677117` |
 | 2026-12-05 | [슈크렐리의 P = BQP 루머를 파헤쳐본다.](posts/2026/2026-12-05-224504887555.md) | ❌ Missing | — | `224504887555` |
-| 2026-12-04 | [IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?](posts/2026/2026-12-04-224503929827.md) | ✅ Published | [IonQ의 Nexus Photonics — 양자컴퓨터 속 빛의 손실을 줄일 수 있을까요?](https://netcreat.substack.com/p/ionq-nexus-photonics) | `224503929827` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 870,
+  "totalArchivedPosts": 871,
   "posts": [
+    {
+      "date": "2026-12-17",
+      "published": "2026-12-17T12:54:31+11:00",
+      "title": "피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?",
+      "logNo": "224519958953",
+      "source": "https://blog.naver.com/4-fire/224519958953?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-17-224519958953.md",
+      "content_source": "naver_post",
+      "characters": 22788
+    },
     {
       "date": "2026-12-16",
       "published": "2026-12-16T22:36:22+11:00",

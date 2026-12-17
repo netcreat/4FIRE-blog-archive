@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-17T01:47:21+00:00_
+_Automatically generated: 2026-12-17T01:55:48+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 870 | 140 | 728 | 0 | 2 |
-| Recent 90 days (2026-09-17 → 2026-12-16) | 180 | 100 | 78 | 0 | 2 |
+| All | 871 | 140 | 729 | 0 | 2 |
+| Recent 90 days (2026-09-18 → 2026-12-17) | 180 | 99 | 79 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
 | 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz) | `224518759365` |
@@ -196,14 +197,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-19 | [미국 과학의 황금시대, 이제 각 기관이 움직이기 시작했다 — DOE·NSF·NIST·NASA·DOW의 실행계획과 양자기술 전략](posts/2026/2026-09-19-224417175293.md) | ❌ Missing | — | `224417175293` |
 | 2026-09-19 | [DOE·NSF·NIST가 동시에 움직인 이유 — ‘Science: A New Golden Age’의 숨은 타임라인](posts/2026/2026-09-19-224416696918.md) | ❌ Missing | — | `224416696918` |
 | 2026-09-18 | [2028 양자 시계가 시작됐다 — DOE가 정한 진짜 FTQC의 기준과 업체별 현재 위치](posts/2026/2026-09-18-224416205363.md) | ❌ Missing | — | `224416205363` |
-| 2026-09-17 | [Walking Cat을 256Qubit에 넣으면 어떻게 되는가?](posts/2026/2026-09-17-224415285596.md) | ✅ Published | [What Happens If We Put Walking Cat Into 256 Qubits?](https://netcreat.substack.com/p/what-happens-if-we-put-walking-cat) | `224415285596` |
 
 ## Missing from Substack
 
-Total missing: **728**
+Total missing: **729**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |
@@ -940,10 +941,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 870 Naver posts</summary>
+<summary>Show all 871 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
 | 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz) | `224518759365` |

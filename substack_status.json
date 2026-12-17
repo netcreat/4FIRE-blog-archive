@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:47:21+00:00",
+  "generated_at": "2026-12-17T01:55:48+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,39 @@
     }
   },
   "summary": {
-    "total": 870,
+    "total": 871,
     "published": 140,
-    "missing": 728,
+    "missing": 729,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-17",
-    "end": "2026-12-16",
+    "start": "2026-09-18",
+    "end": "2026-12-17",
     "total": 180,
-    "published": 100,
-    "missing": 78,
+    "published": 99,
+    "missing": 79,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-17",
+        "title": "피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?",
+        "logNo": "224519958953",
+        "url": "https://blog.naver.com/4-fire/224519958953?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-17-224519958953.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-16",

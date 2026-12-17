@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Thu, 17 Dec 2026 10:46:53 +0900</pubDate>
+            <pubDate>Thu, 17 Dec 2026 10:55:17 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224519958953?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224519958953</guid>
+                
+                <description><![CDATA[✅ 피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은? 지난 12월 11일, 「Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?」라는 글에서 독일의 블랙 포레스트 랩스(Black Forest Labs, 이하 BFL)가 스위스의 로봇 기업 mimic을 인수한 배경을 살펴봤다. 이미지와 영상을 만들던 회사가 로봇 손까지 직접 만들겠다고 나섰다. 그런데 정작 필자의 눈길을 끈 것은 이 회사가 로봇으로 다뤄 보겠다는 전선 한 가닥이었다. 작업대 위의 전선을 집어 커넥터에 연결하는 로봇을 상상해 보자. 손가락을 오므린 순간 전선이 옆으로 미끄러졌다. 로봇은 빈손으로 다음 동작을 계속할까? 손을 멈추고 전선이 어디로 갔는지 다시 살필까? 필자가 보....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTdfOCAg/MDAxNzk3NDY4NjU0NDcx.NCdjQ0yaZX4uuka_wYRKRH_n-OFJWZxTgayqQ5dAhS0g.mzeD_VBSkzYvoWfI_uvioabyhZrHojM51q1PBq6Mu0gg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 17 Dec 2026 10:54:31 +0900</pubDate>
+                <tag><![CDATA[피지컬AI,PhysicalAI,로봇학습,월드모델,디퓨전모델,DiffusionPolicy,로봇파운데이션모델,BlackForestLabs,Genmo,PhysicalIntelligence,SkildAI,산업자동화]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 들어가며 경제적 자유만큼 중요한 것이 건강이다. 아무리 많은 부를 축적하더라도 건강을 잃으면 그 자유를 온전히 누리기 어렵다. 필자는 직업 특성상 하루 대부분을 앉아서 일하고, 퇴근 후에도 관심 분야를 공부하느라 컴퓨터 앞에서 많은 시간을 보낸다. 틈틈이 스마트폰까지 들여다보는 생활을 반복하면서 근골격계 질환을 비롯한 여러 건강 문제를 경험해 왔다. 그럴 때마다 단순히 통증을 완화하는 데 그치지 않고, 왜 이런 문제가 발생했는지, 우리 몸은 어떤 구조로 이루어져 있는지, 어떻게 관리하고 개선할 수 있는지를 스스로 공부하는 습관을 들여왔다. 이번에 신설한 '건강의 과학(Science of Health)' 카테고리는 필....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjhfMTg3/MDAxNzk1ODYxMTY4Nzk3.F2v2fczTbg7Ka-QnwQrWVe2Bb8XV1Wl6IBE1C6meVcwg.XE3U9QD7MjAaCbeu75VsnrpxBw27PePzp_FtBMCTr4Ag.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sat, 28 Nov 2026 19:46:59 +0900</pubDate>
                 <tag><![CDATA[건강의과학,근육통의이해,어깨통증,소원근,작은원근,TeresMinor,회전근개,RotatorCuff,근골격계,재활운동,인체해부학]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[포트폴리오]]></category>
-                <title><![CDATA[AI와 양자컴퓨팅이 발전할수록 강해지는 기업 – Synopsys(SNPS) 재분석]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224495834704?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224495834704</guid>
-                
-                <description><![CDATA[✅ 1. AI와 양자컴퓨팅의 발전으로 누가 가장 큰 수혜를 받을 것인가? 최근 AI와 양자컴퓨팅의 기술 발전 속도를 지켜보면서 한 가지 고민을 하기 시작했다. 지금까지는 AI 모델을 개발하는 기업, GPU를 생산하는 기업, 양자컴퓨터를 개발하는 기업 등 컴퓨팅 능력 자체를 제공하는 기업에 주로 관심을 가져왔다. 하지만 컴퓨팅 성능이 지속적으로 발전한다면 그 능력을 활용해 새로운 경제적 가치를 창출하는 기업들도 상당한 수혜를 받게 될 것이다. 인터넷의 발전이 인터넷 장비를 생산하는 기업에만 부를 안겨주지 않았고, 스마트폰의 발전이 스마트폰 제조사에만 부를 안겨주지 않았듯이 AI와 양자컴퓨팅 역시 마찬가지일 것이다. 오히려 장....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjhfMTA5/MDAxNzk1ODM5ODc4MzI3.PTe-TjnZThb8pVYwIwaVurYi2bQJc1S9Vg7Nm7C1PbUg.Hdg9JIFiiQQFhRkAciruL5a0P4CDaI-CtLX90zIsriIg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sat, 28 Nov 2026 13:43:13 +0900</pubDate>
-                <tag><![CDATA[Synopsys,SNPS,Ansys,NVIDIA,OpenAI,IonQ,양자컴퓨팅,AI,반도체,EDA,CAE,QuantumATK,PhysicalAI,기업분석]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
