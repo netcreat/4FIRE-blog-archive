@@ -2,20 +2,18 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-18T04:44:30+00:00_
+_Automatically generated: 2026-12-18T05:24:59+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
-> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
-
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 872 | 142 | 728 | 0 | 2 |
-| Recent 90 days (2026-09-19 → 2026-12-18) | 180 | 101 | 77 | 0 | 2 |
+| All | 872 | 139 | 728 | 0 | 5 |
+| Recent 90 days (2026-09-19 → 2026-12-18) | 180 | 98 | 77 | 0 | 5 |
 
 ## Latest 30 Naver posts
 
