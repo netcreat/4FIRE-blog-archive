@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:06:35+00:00",
+  "generated_at": "2026-12-18T04:44:30+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,16 +24,16 @@
     }
   },
   "summary": {
-    "total": 871,
+    "total": 872,
     "published": 142,
-    "missing": 727,
+    "missing": 728,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-18",
-    "end": "2026-12-17",
+    "start": "2026-09-19",
+    "end": "2026-12-18",
     "total": 180,
     "published": 101,
     "missing": 77,
@@ -43,6 +43,20 @@
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-18",
+        "title": "피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?",
+        "logNo": "224521576254",
+        "url": "https://blog.naver.com/4-fire/224521576254?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-18-224521576254.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-17",

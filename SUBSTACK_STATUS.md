@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-17T22:06:35+00:00_
+_Automatically generated: 2026-12-18T04:44:30+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 871 | 142 | 727 | 0 | 2 |
-| Recent 90 days (2026-09-18 → 2026-12-17) | 180 | 101 | 77 | 0 | 2 |
+| All | 872 | 142 | 728 | 0 | 2 |
+| Recent 90 days (2026-09-19 → 2026-12-18) | 180 | 101 | 77 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
 | 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
@@ -196,14 +197,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-20 | [IonQ Superion 256 vs 10K — 능동 CMOS가 바꾸는 양자컴퓨터의 제어 방식](posts/2026/2026-09-20-224417528589.md) | ✅ Published | [IonQ Superion 256 vs. 10K — How Active CMOS Changes Quantum Computer Control](https://netcreat.substack.com/p/ionq-superion-256-vs-10k-how-active) | `224417528589` |
 | 2026-09-19 | [미국 과학의 황금시대, 이제 각 기관이 움직이기 시작했다 — DOE·NSF·NIST·NASA·DOW의 실행계획과 양자기술 전략](posts/2026/2026-09-19-224417175293.md) | ❌ Missing | — | `224417175293` |
 | 2026-09-19 | [DOE·NSF·NIST가 동시에 움직인 이유 — ‘Science: A New Golden Age’의 숨은 타임라인](posts/2026/2026-09-19-224416696918.md) | ❌ Missing | — | `224416696918` |
-| 2026-09-18 | [2028 양자 시계가 시작됐다 — DOE가 정한 진짜 FTQC의 기준과 업체별 현재 위치](posts/2026/2026-09-18-224416205363.md) | ❌ Missing | — | `224416205363` |
 
 ## Missing from Substack
 
-Total missing: **727**
+Total missing: **728**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
 | 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
@@ -939,10 +940,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 871 Naver posts</summary>
+<summary>Show all 872 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
 | 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |

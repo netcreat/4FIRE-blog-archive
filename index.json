@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 871,
+  "totalArchivedPosts": 872,
   "posts": [
+    {
+      "date": "2026-12-18",
+      "published": "2026-12-18T15:42:40+11:00",
+      "title": "피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?",
+      "logNo": "224521576254",
+      "source": "https://blog.naver.com/4-fire/224521576254?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-18-224521576254.md",
+      "content_source": "naver_post",
+      "characters": 22555
+    },
     {
       "date": "2026-12-17",
       "published": "2026-12-17T12:54:31+11:00",

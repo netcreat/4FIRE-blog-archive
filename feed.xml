@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Fri, 18 Dec 2026 07:06:06 +0900</pubDate>
+            <pubDate>Fri, 18 Dec 2026 13:43:59 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224521576254?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224521576254</guid>
+                
+                <description><![CDATA[✅ 피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까? 피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?에서 필자가 보고 싶었던 장면은 로봇이 전선을 놓친 직후였다. 그 질문에 힌트를 주는 장면이 컬럼비아대·도요타 리서치 인스티튜트·MIT 연구진의 실험 영상에 나온다. 이번에 로봇 앞에 놓인 물건은 T자 모양의 블록이다. 로봇이 블록을 목표 위치에 맞춰 놓고 물러난다. 이때 사람이 기껏 맞춰 놓은 블록을 슬쩍 밀어 버린다. 로봇은 가던 길을 되돌아와 블록을 다시 밀어 넣는다. 실험 페이지의 Real World Push-T Task 항목에서 손으로 블록을 밀어 내는 영상의 39초 지점을 보자. 연구진은 이 로봇을 가르치는 데 이....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMThfNDEg/MDAxNzk3NTY4MDkzMTE0.nYDLDw0YL_6gfpAiu3uJ4L0Eq09Ea2S63Reha5-Ywr8g.MXtTqFNzg9ItuS7RlAHIA4a4aZMYF-a6WIqcYgqUyY4g.GIF/pushTRecovery.gif?type=s3" />]]></description>
+                <pubDate>Fri, 18 Dec 2026 13:42:40 +0900</pubDate>
+                <tag><![CDATA[피지컬AI,PhysicalAI,로봇학습,생성형AI,디퓨전,DiffusionPolicy,FlowMatching,StableDiffusion,PhysicalIntelligence,BlackForestLabs,로봇제어,산업자동화]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 호주는 스태그플레이션의 전조인가? 호주에서는 물가가 다시 오르고 실업률이 상승하는 가운데 기준금리마저 코로나 이후 이전 고점을 넘어섰다. 2025년의 금리 인하가 너무 성급했던 것일까? 아니면 중동전쟁에 따른 에너지 공급 충격이 없었다면 연착륙할 수 있었던 것일까? 이 질문은 호주 거주자뿐 아니라 글로벌 주식 투자자에게도 중요하다. 미국·중국·유럽·일본 등에서 같은 문제가 동시에 나타나는지 관찰해야 하기 때문이다. 핵심 판단: 호주는 스태그플레이션 위험이 높아진 상태이나 경제 전체의 지속적인 침체가 확인된 것은 아니다. 세계적으로도 물가 재상승과 경기 둔화가 관찰되지만 모든 국가가 동일한 국면에 있는 것은 아....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjlfMjI2/MDAxNzk1OTAwNzIxOTQ1.Q00-I_Fa3V43UrJ6qY9SG8mpkHrLy_3zayNEIoBr96sg.Z9AlrLwHf_JwcDOnb7X9EFHEDCgoaxSO7of1_iZH3FUg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 29 Nov 2026 06:42:35 +0900</pubDate>
                 <tag><![CDATA[스태그플레이션,글로벌경제,호주경제,RBA,기준금리,인플레이션,금리인상,유가,PMI,미국증시,거시경제,투자전략,AI,반도체,4FIRE]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[건강]]></category>
-                <title><![CDATA[근육통의 이해 #01 – 어깨 뒤쪽이 아프다면? 소원근(Teres Minor)의 이해]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224496160303?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224496160303</guid>
-                
-                <description><![CDATA[✅ 들어가며 경제적 자유만큼 중요한 것이 건강이다. 아무리 많은 부를 축적하더라도 건강을 잃으면 그 자유를 온전히 누리기 어렵다. 필자는 직업 특성상 하루 대부분을 앉아서 일하고, 퇴근 후에도 관심 분야를 공부하느라 컴퓨터 앞에서 많은 시간을 보낸다. 틈틈이 스마트폰까지 들여다보는 생활을 반복하면서 근골격계 질환을 비롯한 여러 건강 문제를 경험해 왔다. 그럴 때마다 단순히 통증을 완화하는 데 그치지 않고, 왜 이런 문제가 발생했는지, 우리 몸은 어떤 구조로 이루어져 있는지, 어떻게 관리하고 개선할 수 있는지를 스스로 공부하는 습관을 들여왔다. 이번에 신설한 '건강의 과학(Science of Health)' 카테고리는 필....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjhfMTg3/MDAxNzk1ODYxMTY4Nzk3.F2v2fczTbg7Ka-QnwQrWVe2Bb8XV1Wl6IBE1C6meVcwg.XE3U9QD7MjAaCbeu75VsnrpxBw27PePzp_FtBMCTr4Ag.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sat, 28 Nov 2026 19:46:59 +0900</pubDate>
-                <tag><![CDATA[건강의과학,근육통의이해,어깨통증,소원근,작은원근,TeresMinor,회전근개,RotatorCuff,근골격계,재활운동,인체해부학]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
