@@ -2,23 +2,26 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-18T19:46:06+00:00_
+_Automatically generated: 2026-12-19T00:30:39+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
+> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
+
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 872 | 139 | 728 | 0 | 5 |
-| Recent 90 days (2026-09-19 → 2026-12-18) | 180 | 98 | 77 | 0 | 5 |
+| All | 873 | 142 | 729 | 0 | 2 |
+| Recent 90 days (2026-09-20 → 2026-12-19) | 179 | 101 | 76 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | `224522479551` |
 | 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
 | 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
@@ -48,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-07 | [미국은 왜 스테이블코인에 베팅하는가?](posts/2026/2026-12-07-224507569366.md) | ❌ Missing | — | `224507569366` |
 | 2026-12-06 | [미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환](posts/2026/2026-12-06-224505852669.md) | ❌ Missing | — | `224505852669` |
 | 2026-12-06 | [OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략](posts/2026/2026-12-06-224505710714.md) | ⚠️ Check | [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요?](https://netcreat.substack.com/p/ai-d5e) | `224505710714` |
-| 2026-12-06 | [9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석](posts/2026/2026-12-06-224505677117.md) | ⚠️ Check | — | `224505677117` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

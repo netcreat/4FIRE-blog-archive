@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sat, 19 Dec 2026 04:45:53 +0900</pubDate>
+            <pubDate>Sat, 19 Dec 2026 09:30:08 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224522479551?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224522479551</guid>
+                
+                <description><![CDATA[✅ 백악관 행정명령 180일  브리지워터주립대의 QKD 실습실에서 엘리시티 인수의 의미를 다시 읽다 76일 전인 10월 4일, 나는 미국 국가안보국(NSA)의 국가안보시스템(NSS) 전환을 분석한 글 말미에 이렇게 썼다. “특히 12월 19일은 주목할 가치가 있다. NSA의 NSS 전환 보고뿐 아니라 연방 조달 규정 개정안도 같은 180일 기한에 해당한다.” 그로부터 50일 뒤인 11월 23일, 아이온큐도 연방 계약업체를 대상으로 쓴 글에서 12월 19일을 직접 지목했다. 미 연방조달규정 개정안 공개 기한을 26일 앞둔 시점이었다. “That proposed rule is due by December 19, 2026.” 그때 주목했던 날이 왔다. 내 눈길을 붙든 건 아이온큐가 기한을 이....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTlfMTIz/MDAxNzk3NjM4ODk5MTYw.FS4LU-rv_JgfaKyq8flulNjHOF4tUDHztkf5spCk7kYg.bocXYAyjLvf8sw91V4Cj7txrC1SDXjSCGvxcFhilwKog.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 19 Dec 2026 09:09:38 +0900</pubDate>
+                <tag><![CDATA[아이온큐,IONQ,엘리시티,브리지워터주립대,백악관행정명령,EO14412,EO14413,양자보안,PQC,QKD,제로트러스트,IDQuantique]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 이번 주 핵심 요약 추수감사절로 단축된 거래주간에 미국 증시가 강하게 반등했다. AI 서버 수요와 대형 보안 인수합병은 성장 기회를 보여줬지만, 부채와 수출 통제는 투자 위험으로 남아 있다. 유럽 Quantum Act는 양자산업의 경쟁이 국가 기술 주권과 공급망 경쟁으로 확대되고 있음을 보여준다. ✅ 1. 미국 증시 주간 수익률 11월 26일은 휴장, 27일은 조기 폐장일이었다. 전주 급락 후 반등했으나 AI 기업의 투자수익성과 금리에 대한 우려는 남아 있다. 출처: AP · 주간 시장 자료 ✅ 2. 산업별 주간 수익률 11월 20일 대비 27일 종가 기준 가격 수익률이다. 배당 포함 총수익률과 다를 수 있다. 출처: Merlin Trader · SquawkFlow ✅ 3....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjlfMTky/MDAxNzk1OTA1OTYzMTQ5.kxAIswdep9dyotBEgNjDdSrpU_ABWXoTVpdSaDp_T0Ig.uD1evzERNYvQe3mBNTCDQCZ99Y7LY59U39gng2ge7Zog.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 29 Nov 2026 08:01:09 +0900</pubDate>
                 <tag><![CDATA[미국증시,주간브리핑,나스닥,AI,반도체,양자컴퓨팅,IonQ,사이버보안,전력인프라]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[투자일반]]></category>
-                <title><![CDATA[글로벌 경제 위험과 투자자가 추적해야 할 지표]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224496552194?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224496552194</guid>
-                
-                <description><![CDATA[✅ 호주는 스태그플레이션의 전조인가? 호주에서는 물가가 다시 오르고 실업률이 상승하는 가운데 기준금리마저 코로나 이후 이전 고점을 넘어섰다. 2025년의 금리 인하가 너무 성급했던 것일까? 아니면 중동전쟁에 따른 에너지 공급 충격이 없었다면 연착륙할 수 있었던 것일까? 이 질문은 호주 거주자뿐 아니라 글로벌 주식 투자자에게도 중요하다. 미국·중국·유럽·일본 등에서 같은 문제가 동시에 나타나는지 관찰해야 하기 때문이다. 핵심 판단: 호주는 스태그플레이션 위험이 높아진 상태이나 경제 전체의 지속적인 침체가 확인된 것은 아니다. 세계적으로도 물가 재상승과 경기 둔화가 관찰되지만 모든 국가가 동일한 국면에 있는 것은 아....... <img src="https://blogthumb.pstatic.net/MjAyNjExMjlfMjI2/MDAxNzk1OTAwNzIxOTQ1.Q00-I_Fa3V43UrJ6qY9SG8mpkHrLy_3zayNEIoBr96sg.Z9AlrLwHf_JwcDOnb7X9EFHEDCgoaxSO7of1_iZH3FUg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sun, 29 Nov 2026 06:42:35 +0900</pubDate>
-                <tag><![CDATA[스태그플레이션,글로벌경제,호주경제,RBA,기준금리,인플레이션,금리인상,유가,PMI,미국증시,거시경제,투자전략,AI,반도체,4FIRE]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

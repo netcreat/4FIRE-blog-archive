@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 872,
+  "totalArchivedPosts": 873,
   "posts": [
+    {
+      "date": "2026-12-19",
+      "published": "2026-12-19T11:09:38+11:00",
+      "title": "백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?",
+      "logNo": "224522479551",
+      "source": "https://blog.naver.com/4-fire/224522479551?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-19-224522479551.md",
+      "content_source": "naver_post",
+      "characters": 20078
+    },
     {
       "date": "2026-12-18",
       "published": "2026-12-18T15:42:40+11:00",
