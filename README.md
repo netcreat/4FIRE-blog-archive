@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-20T05:02:12+00:00_
+_Automatically generated: 2026-12-20T07:05:48+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 876 | 142 | 732 | 0 | 2 |
-| Recent 90 days (2026-09-21 → 2026-12-20) | 179 | 99 | 78 | 0 | 2 |
+| All | 877 | 142 | 733 | 0 | 2 |
+| Recent 90 days (2026-09-21 → 2026-12-20) | 180 | 99 | 79 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | — | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | `224523769340` |
 | 2026-12-20 | [앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | `224523636256` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [A New Bottleneck Before Q-Day — It’s Not GPUs or Memory](https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its) | `224508439588` |
 | 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ✅ Published | [IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장](https://netcreat.substack.com/p/ionq-vector-atomic-honeywell) | `224508116028` |
 | 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
-| 2026-12-07 | [비트코인은 양자내성으로 전환할 수 있을까?](posts/2026/2026-12-07-224507606703.md) | ✅ Published | [비트코인은 양자내성으로 전환할 수 있을까?](https://netcreat.substack.com/p/c46) | `224507606703` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

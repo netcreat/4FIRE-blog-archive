@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 876,
+  "totalArchivedPosts": 877,
   "posts": [
+    {
+      "date": "2026-12-20",
+      "published": "2026-12-20T18:04:16+11:00",
+      "title": "피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?",
+      "logNo": "224523942743",
+      "source": "https://blog.naver.com/4-fire/224523942743?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-20-224523942743.md",
+      "content_source": "naver_post",
+      "characters": 21966
+    },
     {
       "date": "2026-12-20",
       "published": "2026-12-20T14:47:42+11:00",

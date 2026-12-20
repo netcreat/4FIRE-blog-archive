@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:02:12+00:00",
+  "generated_at": "2026-12-20T07:05:48+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,9 +24,9 @@
     }
   },
   "summary": {
-    "total": 876,
+    "total": 877,
     "published": 142,
-    "missing": 732,
+    "missing": 733,
     "skip": 0,
     "check": 2
   },
@@ -34,15 +34,29 @@
     "days": 90,
     "start": "2026-09-21",
     "end": "2026-12-20",
-    "total": 179,
+    "total": 180,
     "published": 99,
-    "missing": 78,
+    "missing": 79,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-20",
+        "title": "피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?",
+        "logNo": "224523942743",
+        "url": "https://blog.naver.com/4-fire/224523942743?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-20-224523942743.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-20",
