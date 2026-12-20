@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+  <title>IONQ Weekly Option Structure — design example only</title>
+  <desc>Illustrative values from user reference. Replace all dates and values with verified comparable weekly snapshots.</desc>
+  <rect width="640" height="400" fill="white"/>
+  <g font-family="Arial, sans-serif" fill="#222222">
+    <text x="12" y="26" font-size="17">IONQ Weekly Option Structure</text>
+    <g stroke="#D6D6D6" stroke-width="1.5" stroke-dasharray="3 6">
+      <path d="M106 82V300M256 82V300M406 82V300M556 82V300"/>
+    </g>
+    <g font-size="19" font-weight="bold"><text x="16" y="86">Dec 11</text><text x="16" y="199">Dec 18</text></g>
+    <g stroke="#9AC0DC" stroke-width="9" stroke-linecap="round"><path d="M106 113H286"/><path d="M241 228H556"/></g>
+    <g fill="#C62828"><circle cx="106" cy="113" r="9"/><circle cx="241" cy="228" r="9"/></g>
+    <g fill="#2478B4"><circle cx="226" cy="113" r="9"/><circle cx="457.6" cy="228" r="9"/></g>
+    <g fill="#16803C"><circle cx="286" cy="113" r="9"/><circle cx="556" cy="228" r="9"/></g>
+    <g font-size="16" text-anchor="middle">
+      <text x="106" y="144">$25</text><text x="226" y="144">$29</text><text x="286" y="144">$31</text>
+      <text x="241" y="259">$29.5</text><text x="457.6" y="259">$36.72</text><text x="556" y="259">$40</text>
+      <text x="106" y="331">$25</text><text x="256" y="331">$30</text><text x="406" y="331">$35</text><text x="556" y="331">$40</text>
+    </g>
+    <g font-size="13"><circle cx="196" cy="378" r="4" fill="#C62828"/><text x="206" y="382">Put Wall</text><circle cx="282" cy="378" r="4" fill="#2478B4"/><text x="292" y="382">Closing Price</text><circle cx="399" cy="378" r="4" fill="#16803C"/><text x="409" y="382">Call Wall</text></g>
+  </g>
+</svg>
