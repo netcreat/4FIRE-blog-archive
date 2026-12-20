@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:53:21+00:00",
+  "generated_at": "2026-12-20T05:02:12+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,67 @@
     }
   },
   "summary": {
-    "total": 873,
+    "total": 876,
     "published": 142,
-    "missing": 729,
+    "missing": 732,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-20",
-    "end": "2026-12-19",
+    "start": "2026-09-21",
+    "end": "2026-12-20",
     "total": 179,
-    "published": 101,
-    "missing": 76,
+    "published": 99,
+    "missing": 78,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-20",
+        "title": "미 국방부의 5억 달러 반도체 계약의 의미",
+        "logNo": "224523769340",
+        "url": "https://blog.naver.com/4-fire/224523769340?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-20-224523769340.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-20",
+        "title": "앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’",
+        "logNo": "224523752331",
+        "url": "https://blog.naver.com/4-fire/224523752331?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-20-224523752331.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-20",
+        "title": "미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대",
+        "logNo": "224523636256",
+        "url": "https://blog.naver.com/4-fire/224523636256?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-20-224523636256.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-19",

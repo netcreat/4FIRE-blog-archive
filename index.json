@@ -2,8 +2,38 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 873,
+  "totalArchivedPosts": 876,
   "posts": [
+    {
+      "date": "2026-12-20",
+      "published": "2026-12-20T14:47:42+11:00",
+      "title": "미 국방부의 5억 달러 반도체 계약의 의미",
+      "logNo": "224523769340",
+      "source": "https://blog.naver.com/4-fire/224523769340?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-20-224523769340.md",
+      "content_source": "naver_post",
+      "characters": 22310
+    },
+    {
+      "date": "2026-12-20",
+      "published": "2026-12-20T14:27:50+11:00",
+      "title": "앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’",
+      "logNo": "224523752331",
+      "source": "https://blog.naver.com/4-fire/224523752331?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-20-224523752331.md",
+      "content_source": "naver_post",
+      "characters": 25612
+    },
+    {
+      "date": "2026-12-20",
+      "published": "2026-12-20T12:17:24+11:00",
+      "title": "미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대",
+      "logNo": "224523636256",
+      "source": "https://blog.naver.com/4-fire/224523636256?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-20-224523636256.md",
+      "content_source": "naver_post",
+      "characters": 12499
+    },
     {
       "date": "2026-12-19",
       "published": "2026-12-19T11:09:38+11:00",
