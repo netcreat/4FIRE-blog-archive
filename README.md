@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-21T00:24:15+00:00_
+_Automatically generated: 2026-12-21T08:42:48+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,16 +14,19 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 877 | 142 | 733 | 0 | 2 |
-| Recent 90 days (2026-09-21 → 2026-12-20) | 180 | 99 | 79 | 0 | 2 |
+| All | 880 | 142 | 736 | 0 | 2 |
+| Recent 90 days (2026-09-22 → 2026-12-21) | 181 | 98 | 81 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
+| 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
+| 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
 | 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | — | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | `224523769340` |
-| 2026-12-20 | [앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
+| 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | `224523636256` |
 | 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | `224522479551` |
 | 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
@@ -48,8 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
 | 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
-| 2026-12-08 | [Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)](posts/2026/2026-12-08-224508439588.md) | ✅ Published | [A New Bottleneck Before Q-Day — It’s Not GPUs or Memory](https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its) | `224508439588` |
-| 2026-12-08 | [IonQ의 민간 시장 확대와 크로스 셀링](posts/2026/2026-12-08-224508116028.md) | ✅ Published | [IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장](https://netcreat.substack.com/p/ionq-vector-atomic-honeywell) | `224508116028` |
-| 2026-12-08 | [IonQ가 공개한 Elisity와 IDQ의 연결고리](posts/2026/2026-12-08-224508061350.md) | ❌ Missing | — | `224508061350` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

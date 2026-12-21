@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:24:15+00:00",
+  "generated_at": "2026-12-21T08:42:48+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,67 @@
     }
   },
   "summary": {
-    "total": 877,
+    "total": 880,
     "published": 142,
-    "missing": 733,
+    "missing": 736,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-21",
-    "end": "2026-12-20",
-    "total": 180,
-    "published": 99,
-    "missing": 79,
+    "start": "2026-09-22",
+    "end": "2026-12-21",
+    "total": 181,
+    "published": 98,
+    "missing": 81,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-21",
+        "title": "앱셀레라(ABCL) 심층 분석 1부",
+        "logNo": "224525363793",
+        "url": "https://blog.naver.com/4-fire/224525363793?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-21-224525363793.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-21",
+        "title": "AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성",
+        "logNo": "224525314537",
+        "url": "https://blog.naver.com/4-fire/224525314537?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-21-224525314537.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-21",
+        "title": "Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?",
+        "logNo": "224524860589",
+        "url": "https://blog.naver.com/4-fire/224524860589?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-21-224524860589.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-20",
@@ -74,7 +116,7 @@
     {
       "naver": {
         "published_date": "2026-12-20",
-        "title": "앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’",
+        "title": "Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’",
         "logNo": "224523752331",
         "url": "https://blog.naver.com/4-fire/224523752331?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-12-20-224523752331.md"

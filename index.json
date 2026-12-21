@@ -2,8 +2,38 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 877,
+  "totalArchivedPosts": 880,
   "posts": [
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T19:41:38+11:00",
+      "title": "앱셀레라(ABCL) 심층 분석 1부",
+      "logNo": "224525363793",
+      "source": "https://blog.naver.com/4-fire/224525363793?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-21-224525363793.md",
+      "content_source": "naver_post",
+      "characters": 10643
+    },
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T19:05:44+11:00",
+      "title": "AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성",
+      "logNo": "224525314537",
+      "source": "https://blog.naver.com/4-fire/224525314537?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-21-224525314537.md",
+      "content_source": "naver_post",
+      "characters": 21669
+    },
+    {
+      "date": "2026-12-21",
+      "published": "2026-12-21T13:43:37+11:00",
+      "title": "Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?",
+      "logNo": "224524860589",
+      "source": "https://blog.naver.com/4-fire/224524860589?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-21-224524860589.md",
+      "content_source": "naver_post",
+      "characters": 15155
+    },
     {
       "date": "2026-12-20",
       "published": "2026-12-20T18:04:16+11:00",
@@ -27,7 +57,7 @@
     {
       "date": "2026-12-20",
       "published": "2026-12-20T14:27:50+11:00",
-      "title": "앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’",
+      "title": "Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’",
       "logNo": "224523752331",
       "source": "https://blog.naver.com/4-fire/224523752331?fromRss=true&trackingCode=rss",
       "archive": "posts/2026/2026-12-20-224523752331.md",

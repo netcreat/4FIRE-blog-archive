@@ -21,7 +21,49 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Mon, 21 Dec 2026 09:23:45 +0900</pubDate>
+            <pubDate>Mon, 21 Dec 2026 17:42:15 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[앱셀레라(ABCL) 심층 분석 1부]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224525363793?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224525363793</guid>
+                
+                <description><![CDATA[✅ 항체를 잘 찾는 회사가 왜 직접 신약을 만들기 시작했을까? 하루 열 번씩 갑자기 열이 오르고 땀이 나던 사람이 주사를 한 번 맞았다. 4주 뒤 이런 증상이 하루 평균 8.8회 줄었다. 그런데 위약 주사를 맞은 사람도 3.5회 줄었다. 두 집단의 차이는 하루 5.3회다. 내가 앱셀레라를 다시 들여다본 출발점이다. 이 회사의 기술적 해자가 궁금하다면 다음 질문까지 가야 한다. 전혀 다른 질환의 두 번째 약에서도 이런 결과를 만들어 낼 수 있을까? 지난 9월에는 단백질 접힘에서 신약 개발·제조·IP 확보까지와 P450 연구에서 계산이 맡는 역할을 살펴봤다. 이번에는 실제 세포를 가지고 실험하는 회사가 그 결과를 어디까지 자기 자산으로 만드....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjFfMjk5/MDAxNzk3ODQyMzAyNzYy.eOfNwsHCCVcpmMpy4U8B3bMC_ewCBnKnYPVTeob5W4Qg.IbGnGOh9jTtK7_4nc90OYO71jtkf9CIes8IgzQzugj0g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Mon, 21 Dec 2026 17:41:38 +0900</pubDate>
+                <tag><![CDATA[앱셀레라,AbCellera,ABCL,항체신약,미세유체,GPCR,칼한센,자본배분,ABCL575,ABCL635]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224525314537?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224525314537</guid>
+                
+                <description><![CDATA[✅ AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성 좋은 AI 반도체를 만드는 것보다 더 어려운 문제가 있다. 새로운 반도체에서 실제 AI 모델을 안정적으로, 그리고 충분히 빠르게 실행할 수 있도록 만드는 일이다. 12월 18일 OpenAI와 Etched는 OpenAI의 AI 모델이 Etched의 낯선 프로그래밍 환경을 문서로 익힌 뒤, 추론용 커널을 개발하고 성능을 개선했다고 발표했다. 특정 커널을 28시간 만에 추정 성능 상한의 97%까지 끌어올린 것이 대표적인 성과다. 다만 이번 연구는 Etched의 칩을 설계한 것이 아니다. 이미 개발된 가속기에서 AI 모델이 실행되는 소프트웨어를 개선한 것이다. 바로 이 지점에서....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjFfMTg5/MDAxNzk3ODI4NTYyMjg4.76OKCYo1jJHefJDdL1d8hurVBQn_1rtsviKjbiudUa4g.opgJsSUARGhon9ZpWlTuVzhus70KUKoA84HMSU6ax0sg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Mon, 21 Dec 2026 17:05:44 +0900</pubDate>
+                <tag><![CDATA[NVIDIA,OpenAI,Etched,CUDA,Synopsys,AMD,Broadcom,Cadence,AI반도체,EDA,ASIC]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224524860589?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224524860589</guid>
+                
+                <description><![CDATA[✅ Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가? AI를 만드는 데 필요한 지식은 개방할수록 좋을까, 통제할수록 좋을까? 어제 글 Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’에서는 Anthropic이 최신 Claude의 사전학습 연구 능력을 외부에 제한하면서 자사의 내부 연구 능력은 유지하는 문제를 장하준 교수의 ‘사다리 걷어차기’에 비유했다. 그런데 거의 같은 시기에 NVIDIA는 Mistral과 함께 사전학습한 오픈웨이트 모델을 공개하고, 코딩에 특화된 Nemotron-Labs Cascade-3도 내놓았다. 12월 초에는 차세대 Nemotron 4 제품군을 발표했다. Anthropic은 후발 주자가 올라오는 사다리를 통제하려 한다....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjFfMjMy/MDAxNzk3ODE4NjY5NTA2.jMaumjx-mUsRKPDIJKyeCB_fBG4CoT_fFqUwBrp94-4g.KtHceFQfot8AF_N84I0ZxMM0YwaBInZd0jxMcuJ6R94g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Mon, 21 Dec 2026 11:43:37 +0900</pubDate>
+                <tag><![CDATA[NVIDIA,NVDA,Nemotron,Anthropic,오픈모델,OpenWeight,Mistral,OpenAI,CUDA,AI반도체,인공지능,AI생태계]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -54,13 +96,13 @@
             <item>
                 <author>4-fire</author>
                 <category><![CDATA[뉴스]]></category>
-                <title><![CDATA[앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’]]></title>
+                <title><![CDATA[Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’]]></title>
                 <link><![CDATA[https://blog.naver.com/4-fire/224523752331?fromRss=true&trackingCode=rss]]></link>
                 <guid>https://blog.naver.com/4-fire/224523752331</guid>
                 
-                <description><![CDATA[✅ 앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’ 다음 세대의 AI를 독자적으로 개발할 수 있는 기업은 얼마나 남을까? 한 스타트업의 연구실을 떠올려 보자. 어제까지 잘 쓰던 AI가 오늘은 실험을 도와줄 수 없다고 한다. 그래도 연구팀이 남아 있다면 다른 방법을 찾아볼 수 있다. 그런데 그 팀마저 경쟁사로 옮긴다면 어떨까? 2026년 12월, 하루 간격으로 나온 두 소식을 읽으며 떠올린 가상의 상황이다. 두 발표가 서로 연계됐다는 근거는 없다. 한 소식은 연구에 쓸 도구를, 다른 소식은 그 도구를 다룰 사람을 생각하게 했다. ✅ 1부. 앤트로픽의 AI 연구 제한, 안전 대책인가 ‘내로남불’인가? 12월 18일, 앤트로픽(Anthropic)은....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjBfMjUz/MDAxNzk3NzM1MDA5MjEz.mjlfCxvB8OBzCyN9l4nMGKXAkofJ-hzyurV1oC9EIo4g.DkfLXZ4ot8yGW6HD7PiFjDjfwiOk5vvmxfV1W13iN24g.PNG/image.png?type=s3" />]]></description>
+                <description><![CDATA[✅ Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’ 다음 세대의 AI를 독자적으로 개발할 수 있는 기업은 얼마나 남을까? 한 스타트업의 연구실을 떠올려 보자. 어제까지 잘 쓰던 AI가 오늘은 실험을 도와줄 수 없다고 한다. 그래도 연구팀이 남아 있다면 다른 방법을 찾아볼 수 있다. 그런데 그 팀마저 경쟁사로 옮긴다면 어떨까? 2026년 12월, 하루 간격으로 나온 두 소식을 읽으며 떠올린 가상의 상황이다. 두 발표가 서로 연계됐다는 근거는 없다. 한 소식은 연구에 쓸 도구를, 다른 소식은 그 도구를 다룰 사람을 생각하게 했다. ✅ 1부. Anthropic의 AI 연구 제한, 안전 대책인가 ‘내로남불’인가? 12월 18일, Anthropic은 차기 C....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjBfMjUz/MDAxNzk3NzM1MDA5MjEz.mjlfCxvB8OBzCyN9l4nMGKXAkofJ-hzyurV1oC9EIo4g.DkfLXZ4ot8yGW6HD7PiFjDjfwiOk5vvmxfV1W13iN24g.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 20 Dec 2026 12:27:50 +0900</pubDate>
-                <tag><![CDATA[앤트로픽,Anthropic,Claude,클로드,사다리걷어차기,AI안전,오픈웨이트,오픈소스AI,DeepSeek,ComputeMultiplier,ReverseAcquihire,AI반독점]]></tag>
+                <tag><![CDATA[Anthropic,Claude,클로드,사다리걷어차기,AI안전,오픈웨이트,오픈소스AI,DeepSeek,ComputeMultiplier,ReverseAcquihire,AI반독점]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
@@ -677,48 +719,6 @@
                 <description><![CDATA[✅ 유럽 재무장이 양자·우준산업에 미치는 영향 2026년 11월 30일, 미국 국방장관 피트 헤그세스는 펜타곤에서 튀르키예 국방장관 야샤르 귈레르와 만나 NATO 3.0에서 튀르키예가 중요한 역할을 담당한다고 강조했다. 이번 발언은 단순한 양국 군사협력이 아니라, 유럽이 자체 재래식 방위에 더 많은 책임을 지고 방산 생산 및 첨단기술 조달을 확대하는 흐름 속에서 이해할 필요가 있다. 하지만 NATO는 이미 존재했던 시장이다. 투자자에게 중요한 것은 새로운 명칭이 아니라 미국의 부담 이전이 실제 추가 인프라와 조달 수요로 연결되는가 하는 문제다. 이 글은 2026년 12월 1일 기준 공개 자료와 정책을 바탕으로 분석한다. 확정된 사업과 잠....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDFfMTUy/MDAxNzk2MTEwNjA3OTQx.pMfCSV7tj4V7sVaZxq9N4ZaaqB-5E3csXVwAGkS08xsg.im1Fa7_oTndrWBPAa4L3XMgXNr80zk9f8JZGWYBUUcMg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 01 Dec 2026 16:45:23 +0900</pubDate>
                 <tag><![CDATA[NATO,NATO3_0,튀르키예,유럽재무장,방위산업,아이온큐,IonQ,RocketLab,SpaceX,Elisity,PQC,QKD,ZeroTrust,양자컴퓨팅,양자보안,우주산업,STARLIFT,HALO,IRIS2]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[건강]]></category>
-                <title><![CDATA[근육통의 이해 #04 – 등 뒤로 손을 올리거나 어깨 앞쪽을 움직일 때 아프다면? 견갑하근(Subscapularis)의 이해]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224498798987?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224498798987</guid>
-                
-                <description><![CDATA[✅ 들어가며 이전 세 편에서는 어깨를 바깥으로 돌리는 소원근과 극하근, 팔을 들어 올리는 극상근을 살펴봤다. 이번에는 회전근개의 마지막 근육인 견갑하근(Subscapularis, 어깨밑근)을 알아본다. 어깨 앞쪽이 아프거나 바지 뒷주머니에 손을 넣고, 등을 씻거나 옷을 입을 때 불편하다면 어깨 내회전과 관절 안정화에 관여하는 구조를 살펴볼 필요가 있다. 필자는 의료 전문가가 아니다. 이 글은 개인적인 학습과 정보 공유 목적이며, 증상만으로 특정 근육을 진단하거나 무리하게 운동하지 않기를 권한다.  평소 이런 통증을 경험하는가? 어깨 앞쪽 깊은 곳이 뻐근하거나 팔을 몸 안쪽으로 돌릴 때 불편하다. 등 뒤로 손을 올리거나 셔츠....... <img src="https://blogthumb.pstatic.net/MjAyNjExMzBfOTIg/MDAxNzk2MDQwODY5NDM1.XWOKx63zT3-95Za5IqnASi-_D97NybCO1n-SYEmx4wEg.Qc7y2HT2etZPGpdHyMCU4v8B1JftftguLDuc58ecIV8g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Tue, 01 Dec 2026 16:00:00 +0900</pubDate>
-                <tag><![CDATA[건강의과학,근육통의이해,견갑하근,어깨밑근,회전근개,어깨통증,내회전,오십견,재활운동]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[EU Quantum Act와 IonQ Italia의 전략적 격상]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224499191071?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224499191071</guid>
-                
-                <description><![CDATA[✅ EU Quantum Act와 유럽 양자산업 전략 – 미국 기업의 숙제와 IonQ Italia의 전략적 격상 유럽은 2025년 Quantum Europe Strategy에 이어 2026년 11월 25일 Quantum Act 입법안을 발표했다. 연구개발에서 제조·인프라·조달·상용화까지 연결하는 종합 양자산업 전략이다. IonQ의 컴퓨팅·네트워킹·보안·센싱·파운드리 포트폴리오는 이러한 정책 방향과 상당 부분 일치한다. 그러나 미국 기업인 IonQ가 유럽의 전략적 산업 프로젝트와 공공조달에 참여하려면 기술력 이외에 지배구조, 공급망, 보안, 현지 산업화라는 숙제를 해결해야 한다. 이런 관점에서 9월 8일 Investor Day에 발표된 IonQ Italia와 Lutech의 협력, 그리고 10월 14일 ComoLake....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDFfMTIg/MDAxNzk2MDc0NTE5MzQ1.cRpeRlQNUQjjbdTy6yGwfURfmhFneaTDd4weNKjw9GMg.2ALTOq-6nzlBVbrmRwcIZmjZdheMbAZtwl7e6l4QM3Mg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Tue, 01 Dec 2026 07:04:53 +0900</pubDate>
-                <tag><![CDATA[IonQ,아이온큐,Lutech,IonQItalia,MarcoPistoia,QuantumComputing,QuantumAct,양자컴퓨터,양자산업,유럽양자법,HPC,ComoLake]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[뉴스]]></category>
-                <title><![CDATA[2026년 12월 주요 투자 일정 — IonQ·양자·우주산업]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224498768444?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224498768444</guid>
-                
-                <description><![CDATA[✅ 2026년 12월 주요 투자 일정 및 예상 이벤트 — IonQ·양자산업·우주산업 작성 기준: 2026년 11월 30일. 일반적인 경제지표 발표보다 IonQ, 양자컴퓨팅, 양자보안, 우주산업, 미국 정부 예산 및 기업의 기술·사업 마일스톤에 초점을 맞췄다. 공개 일정, 정책·계약상 제출 기한, 기업의 연말 목표, 필자의 예상은 서로 구분한다. 날짜는 별도 표시가 없으면 미국 현지 기준이며, 기존 글 작성 이후의 변경 여부는 별도로 재검증하지 않았다. ✅ 1. 날짜가 명시된 주요 일정  FAA 청문회와 국방포럼 12월 1일 하원 항공소위원회와 12월 2일 상원 항공·우주·혁신 소위원회에서는 항공교통관제 시스템 현대화와 네트워크 신뢰성·이중화 등을 논....... <img src="https://blogthumb.pstatic.net/MjAyNjExMzBfMTY2/MDAxNzk2MDQwMjgxODU5._HquBYD5K_yM7XWnKOG28g41u7NgH2IxEbYzhbjoAXIg.92FUQOjuUDUuFXJsUBITQxyjhMM5E8omE6AnPHxr6A4g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Mon, 30 Nov 2026 21:05:50 +0900</pubDate>
-                <tag><![CDATA[IonQ,아이온큐,양자컴퓨터,양자컴퓨팅,양자보안,PQC,QKD,QuantumGenesis,NATO,NSA,AFRL,FAA,SpaceX,Synopsys,RocketLab,PlanetLabs,미국증시,12월투자일정]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

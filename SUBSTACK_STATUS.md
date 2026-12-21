@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-21T00:24:15+00:00_
+_Automatically generated: 2026-12-21T08:42:48+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,16 +10,19 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 877 | 142 | 733 | 0 | 2 |
-| Recent 90 days (2026-09-21 → 2026-12-20) | 180 | 99 | 79 | 0 | 2 |
+| All | 880 | 142 | 736 | 0 | 2 |
+| Recent 90 days (2026-09-22 → 2026-12-21) | 181 | 98 | 81 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
+| 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
+| 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
 | 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | — | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | `224523769340` |
-| 2026-12-20 | [앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
+| 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | `224523636256` |
 | 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | `224522479551` |
 | 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
@@ -195,18 +198,19 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-22 | [크리스 먼로의 광학 집게 연구, IonQ는 왜 EQC 이후의 기술까지 연구하는가?](posts/2026/2026-09-22-224420150495.md) | ❌ Missing | — | `224420150495` |
 | 2026-09-22 | [미국이 그린란드에서 얻는 것 — 북극 안보 재편과 투자자가 봐야 할 기업들](posts/2026/2026-09-22-224420079308.md) | ❌ Missing | — | `224420079308` |
 | 2026-09-22 | [IonQ와 SDT의 전략적 협력 — 한국의 양자컴퓨터 제조거점과 암센터 프로젝트가 연결되는 이유](posts/2026/2026-09-22-224419854098.md) | ✅ Published | [IonQ and SDT’s Strategic Partnership](https://netcreat.substack.com/p/ionq-and-sdts-strategic-partnership) | `224419854098` |
-| 2026-09-21 | [IonQ의 네 가지 양자 응용 연구 — AI, 산업용 HPC, 단백질 접힘을 관통하는 하나의 전략](posts/2026/2026-09-21-224419051220.md) | ❌ Missing | — | `224419051220` |
-| 2026-09-21 | [IonQ의 100만 큐비트 확장 전략 — SkyWater, 양자산업의 반도체 제조 플랫폼이 될 수 있을까?](posts/2026/2026-09-21-224418682921.md) | 🔵 Split / Published | [Part 1: IonQ’s Million-Qubit Scaling Strategy - Part 1](https://netcreat.substack.com/p/ionqs-million-qubit-scaling-strategy)<br>[Part 2: IonQ’s Million-Qubit Scaling Strategy - Part 2](https://netcreat.substack.com/p/ionqs-million-qubit-scaling-strategy-c08) | `224418682921` |
 
 ## Missing from Substack
 
-Total missing: **733**
+Total missing: **736**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
+| 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
+| 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
 | 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | — | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | `224523769340` |
-| 2026-12-20 | [앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
+| 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | `224523636256` |
 | 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | `224522479551` |
 | 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
@@ -945,13 +949,16 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 877 Naver posts</summary>
+<summary>Show all 880 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
+| 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
+| 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
 | 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | — | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | `224523769340` |
-| 2026-12-20 | [앤트로픽의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
+| 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | `224523636256` |
 | 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | `224522479551` |
 | 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
