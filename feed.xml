@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 22 Dec 2026 12:31:25 +0900</pubDate>
+            <pubDate>Tue, 22 Dec 2026 19:14:55 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[AI 시대, 해자는 어디에 남는가? 2부]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224526609232?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224526609232</guid>
+                
+                <description><![CDATA[✅ AI가 온톨로지까지 만든다면 Palantir의 해자는 사라질까? 1부 「GPT-Ada가 CUDA와 Synopsys에 던진 질문」에서는 GPT-Ada가 CPU 코어를 설계하고 AMD와 NVIDIA의 GPU를 최적화한 결과를 살펴봤다. 글을 마무리하면서 내가 주목한 것은 설계안을 만드는 비용이 낮아진 뒤에도 남는 일이었다. CPU를 설계했다면 그 회로가 제대로 동작하는지 확인해야 한다. GPU의 연산 코드를 바꿨다면 실제 장비에서 돌려봐야 한다. 결국 어떤 방법이 현실에서 통하는지 남들보다 빨리 확인하고 그 결과를 다음 결정에 반영할 수 있는 기업이 유리할 수 있다는 생각이었다. 그런데 이 논리를 소프트웨어 기업인 Palantir에 적용해 보니 한 가지 의문이 생겼다....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjJfNDkg/MDAxNzk3OTE0Mjk5NTM5.Uc-IxKLVkoMoig60FjrzYODGtNw9xjs8x7Fgbn1PI4og.o-Tft31jrI2CqgOEJtdeTaWcutSvad4yMCCoCR7JkeYg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 22 Dec 2026 17:00:00 +0900</pubDate>
+                <tag><![CDATA[Palantir,PLTR,온톨로지,Foundry,AIP,AI에이전트,MicrosoftFabric,경제적해자,기업분석,피지컬AI]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 들어가며 앞선 네 편에서는 소원근(Teres Minor), 극하근(Infraspinatus), 극상근(Supraspinatus), 견갑하근(Subscapularis)을 하나씩 살펴봤다. 이제 각각의 근육을 따로 보는 것에서 벗어나 이들이 어떻게 하나의 시스템으로 작동하는지 알아보고자 한다. 어깨가 아프면 근육이 뭉쳤다고 생각하기 쉽다. 그러나 실제로는 근육 자체의 문제, 힘줄의 문제, 관절낭의 문제, 신경의 문제 등이 비슷한 증상을 만들 수 있다. 특히 회전근개 힘줄이 파열됐다는 말을 들으면 무조건 수술해야 하는지, 운동만으로 회복될 수 있는지 궁금해진다. 이번 글에서는 통증과 기능의 회복, 조직의 구조적 회복을 구분해 살펴본다. 필자는 의료 전문가가 아니....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfMjcx/MDAxNzk2MTc5ODE2NDgz.fxq3yEs17CQqQOSsrVUPggHXok5qHX1L8EVhdcJXMdQg.GAv8opiIEIpgh2uFiCoDTOLlDGhxpWNS5AjvSURVJ4wg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Wed, 02 Dec 2026 16:00:00 +0900</pubDate>
                 <tag><![CDATA[건강한부자되기,건강의과학,근육통의이해,회전근개,소원근,극하근,극상근,견갑하근,어깨통증,회전근개파열,오십견,재활운동,예방운동]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[뉴스]]></category>
-                <title><![CDATA[AI가 설계를 장악하는 시대, 진짜 희소해지는 것은 무엇인가?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224500974611?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224500974611</guid>
-                
-                <description><![CDATA[✅ Synopsys에서 IonQ·SkyWater까지 최근 AI와 양자컴퓨팅의 발전 속도를 지켜보면서 컴퓨팅 능력을 공급하는 기업뿐 아니라 그 능력을 활용하는 기업에 관심을 갖게 됐다. 신약, 신소재, 반도체, 산업용 시뮬레이션 등을 비교하면서 작년에 분석했던 Synopsys를 다시 살펴봤다. 그러던 중 레오폴드 아셴브레너(Leopold Aschenbrenner)의 11월 24일자 투자자 서한을 접했다. 내용을 따라가다 보니 단순히 AI가 칩 설계를 얼마나 빠르게 할 것인가를 넘어, AI 시대의 산업 가치가 어디로 이동할 것인가라는 질문에 도달하게 됐다. 특히 IonQ의 SkyWater 인수를 다른 각도에서 바라볼 필요가 있겠다는 생각이 들었다. 기존 기업 분석: AI와 양자컴....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfNjMg/MDAxNzk2MTc3NTM3NTE1.PZtNGAuCuXrdw2z6-yu4b0eRlUNXXkgXtAI6z01w8b8g.xSMmQwNehGu34g_DPC9tM1temzf8sGof6Crzlpo_EC8g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 02 Dec 2026 11:16:30 +0900</pubDate>
-                <tag><![CDATA[AI,양자컴퓨팅,PhysicalRSI,레오폴드,Synopsys,SNPS,NVIDIA,CUDA,EDA,반도체,파운드리,IonQ,IONQ,SkyWater,OxfordIonics,Superion,기업분석]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
