@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-22T10:15:25+00:00_
+_Automatically generated: 2026-12-22T19:20:42+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 884 | 142 | 740 | 0 | 2 |
-| Recent 90 days (2026-09-23 → 2026-12-22) | 181 | 97 | 82 | 0 | 2 |
+| All | 885 | 142 | 741 | 0 | 2 |
+| Recent 90 days (2026-09-23 → 2026-12-22) | 182 | 97 | 83 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | — | `224526316841` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
@@ -201,10 +202,11 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **740**
+Total missing: **741**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | — | `224526316841` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
@@ -953,10 +955,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 884 Naver posts</summary>
+<summary>Show all 885 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | — | `224526316841` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |

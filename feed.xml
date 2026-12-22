@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 22 Dec 2026 19:14:55 +0900</pubDate>
+            <pubDate>Wed, 23 Dec 2026 04:20:12 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[AI 시대, 해자는 어디에 남는가? 3부]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224526933240?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224526933240</guid>
+                
+                <description><![CDATA[✅ 로봇이 일을 더 잘하면 누가 돈을 벌까? 2부에서 창고에 하나 남은 모터를 두 공장이 동시에 요청했다. 담당자는 A공장으로 보내기로 결정했고, 창고는 정확히 한 개를 출고했다. 이제 모터가 공장에 도착했다. 로봇이 낡은 모터를 떼어내고 새 모터를 장착했다. 작업 완료라는 메시지가 화면에 뜬다. 그런데 두 시간 뒤 진동이 심해지더니 생산라인이 다시 멈췄다. 이 경우 모터 교체에 성공한 것일까? 로봇을 만든 회사는 정해진 위치에 모터를 정확히 장착했다고 할 수 있다. 모터를 납품한 회사도 출고 검사 때는 정상이라고 한다. 정작 공장장이 알고 싶은 것은 훨씬 단순하다. “다음번에는 어디를 고쳐야 같은 이유로 생산라인이 멈추....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjJfMjUx/MDAxNzk3OTM2MDUzMDkz.9na6Kyax6dwCvjHE67xG7YdHaUj7eifRdwKxnIaE550g.aqyh2jOqrFZSP8MPoKrJc2306-lXCx4lxWvjySOn3ZQg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 22 Dec 2026 19:48:40 +0900</pubDate>
+                <tag><![CDATA[PhysicalAI,피지컬AI,로봇,산업자동화,경제적해자,NVIDIA,IntuitiveSurgical,Symbotic,Siemens,Deere,IonQ]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ QSC는 왜 All-to-All에 주목하는가? 2026년 12월 1일 IonQ는 미국 오크리지 국립연구소(ORNL), 로스앨러모스 국립연구소(LANL)와 수행한 응집물질물리학 연구를 소개했다. 원 논문은 10월 2일 공개된 프리프린트다. 이번 연구는 36큐비트 Forte Enterprise로 자성물질의 스핀 동역학을 재현한 실험이다. 하지만 더 주목할 것은 두 국립연구소가 왜 IonQ를 활용했고 앞으로 어떤 문제를 풀려 하는가이다. 나의 핵심 가설은 QSC가 더 복잡한 상호작용을 가진 물질 연구를 위해 이온트랩의 유연한 연결성을 검증하고 있을 가능성이다. IBM을 대체하기로 결정했다는 뜻은 아니다. 논문의 결론과 기존 IBM 협력, QSC의 공식 전략을 함께 검토한다. ....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfMjky/MDAxNzk2MjA5NDM0Mjc5.pL4sHMTKeLhUWj6xVEzwQxUdskTdq4Fw8114BQnMUHEg.bs8vRgdGCl7YslGeG70O4xzeoDBH-Zbvz9-2gkYXA80g.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Wed, 02 Dec 2026 21:05:39 +0900</pubDate>
                 <tag><![CDATA[IonQ,아이온큐,QuantumScienceCenter,QSC,ORNL,LANL,DOE,양자컴퓨터,응집물질물리학,AllToAll,양자시뮬레이션,양자오류정정,Superion,QHPC,IBM]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[건강]]></category>
-                <title><![CDATA[근육통의 이해 #05 – 어깨를 움직이는 네 개의 근육, 회전근개(Rotator Cuff)의 이해]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224501075829?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224501075829</guid>
-                
-                <description><![CDATA[✅ 들어가며 앞선 네 편에서는 소원근(Teres Minor), 극하근(Infraspinatus), 극상근(Supraspinatus), 견갑하근(Subscapularis)을 하나씩 살펴봤다. 이제 각각의 근육을 따로 보는 것에서 벗어나 이들이 어떻게 하나의 시스템으로 작동하는지 알아보고자 한다. 어깨가 아프면 근육이 뭉쳤다고 생각하기 쉽다. 그러나 실제로는 근육 자체의 문제, 힘줄의 문제, 관절낭의 문제, 신경의 문제 등이 비슷한 증상을 만들 수 있다. 특히 회전근개 힘줄이 파열됐다는 말을 들으면 무조건 수술해야 하는지, 운동만으로 회복될 수 있는지 궁금해진다. 이번 글에서는 통증과 기능의 회복, 조직의 구조적 회복을 구분해 살펴본다. 필자는 의료 전문가가 아니....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfMjcx/MDAxNzk2MTc5ODE2NDgz.fxq3yEs17CQqQOSsrVUPggHXok5qHX1L8EVhdcJXMdQg.GAv8opiIEIpgh2uFiCoDTOLlDGhxpWNS5AjvSURVJ4wg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 02 Dec 2026 16:00:00 +0900</pubDate>
-                <tag><![CDATA[건강한부자되기,건강의과학,근육통의이해,회전근개,소원근,극하근,극상근,견갑하근,어깨통증,회전근개파열,오십견,재활운동,예방운동]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
