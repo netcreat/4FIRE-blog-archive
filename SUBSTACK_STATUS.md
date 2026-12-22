@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-22T01:41:19+00:00_
+_Automatically generated: 2026-12-22T02:41:09+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 881 | 142 | 737 | 0 | 2 |
-| Recent 90 days (2026-09-23 → 2026-12-22) | 178 | 97 | 79 | 0 | 2 |
+| All | 882 | 142 | 738 | 0 | 2 |
+| Recent 90 days (2026-09-23 → 2026-12-22) | 179 | 97 | 80 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
 | 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
@@ -198,10 +199,11 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Missing from Substack
 
-Total missing: **737**
+Total missing: **738**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
 | 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
@@ -947,10 +949,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 881 Naver posts</summary>
+<summary>Show all 882 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
 | 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |

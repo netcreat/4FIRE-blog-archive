@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 22 Dec 2026 10:40:49 +0900</pubDate>
+            <pubDate>Tue, 22 Dec 2026 11:40:39 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[AI 시대, 해자는 어디에 남는가? 1부]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224526276927?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224526276927</guid>
+                
+                <description><![CDATA[✅ GPT-Ada가 CUDA와 Synopsys에 던진 질문 어제 저녁 글을 마무리하면서 이런 생각을 적었다. “AI가 소프트웨어를 더 잘 만들수록, 그 소프트웨어를 가장 효율적으로 실행할 수 있는 하드웨어의 가치가 커질 수 있다.” 그런데 글을 올리고 하룻밤이 지나자 그 뒤에 질문 하나를 더 붙여야 할 것 같다. 그 하드웨어마저 AI가 설계한다면, 도대체 누구에게 해자가 남을까? 미국 현지시간 12월 21일, OpenAI가 공개한 GPT-Ada의 실험 결과를 읽다가 내 눈에 들어온 숫자는 5배와 2.09배였다. 하나는 아직 만들어지지 않은 CPU의 예상 처리량이고, 다른 하나는 실제 GPU에서 AI를 구동하는 비용을 감안한 성능이다. 같은 모델이 칩을 만들기 전과....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjJfMTYy/MDAxNzk3OTA2MDgzMDIy.yb93k87EpDELQpZ7ebjSjculhCqU6PhR-ALvt0uSgPYg.zkhrKY2z0SIISkYl_EQ8OXZL0_G3bo5cuPuSsuNAWHcg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 22 Dec 2026 11:38:52 +0900</pubDate>
+                <tag><![CDATA[GPTAda,OpenAI,NVIDIA,CUDA,AMD,Synopsys,EDA,TSMC,ASML,반도체설계,AI반도체,경제적해자]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 1. 미국 주요 지수 월간 수익률 월말 반등으로 손실을 일부 만회했지만 월간 하락을 되돌리지는 못했다. 가격지수 기준으로 배당은 포함하지 않는다. 출처: AP 월말 종가 · WSJ · Russell 2000 월간 자료 · 11월 마지막 주 주간 브리핑 ✅ 2. 산업별 변화와 자금 이동 S&P 500 구성 종목 중 약 54%는 월간 상승했다는 기존 브리핑의 분석처럼, 대형 기술주의 높은 비중이 지수 하락을 증폭시킬 수 있다. 주식·섹터 지수·원자재 선물은 서로 다른 자산이다. 전체 11개 섹터의 동일 기준 월간 수익률은 충분히 교차 확인하지 못했다. 출처: MarketWatch 월간 분석  미국 주식형 펀드 자금 유출 LSEG Lipper에 따르면 11월 25일까지 일주....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfMjk2/MDAxNzk2MTY4NDA1NTU1.rokRiJLvu1z1npd3LCxTpO_T7wKV39-uJod8uTxQIgEg.6JKssK1bjMvhJGu4eWCCIP0JHBLsj_MQOi7pT0S4Socg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Wed, 02 Dec 2026 08:45:47 +0900</pubDate>
                 <tag><![CDATA[미국증시,월간브리핑,AI,IONQ,양자컴퓨팅,반도체,PQC,QKD,사이버보안,데이터센터,SpaceX,투자분석]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[뉴스]]></category>
-                <title><![CDATA[Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224500695447?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224500695447</guid>
-                
-                <description><![CDATA[✅ 1. 우려했던 일이 현실화되기 시작했다 지난 11월 3일 작성한 양자보안 심화 (1) — RSA·ECC·PQC·AES: 전자서명, 키 설정, 데이터 암호화와 양자 내성의 제3절(그렇다면 왜 PQC가 필요하며, 미래에도 안전할까?)에서 이미 이 문제를 제기했다. PQC는 Quantum-Proof가 아니라 Quantum-Resistant다. 현재 알려진 공격에 견디도록 설계되었을 뿐, 미래의 새로운 알고리즘에 대한 절대적인 안전성이 증명된 것은 아니다. 당시에는 공격 비용이 점진적으로 줄어들면 파라미터를 높이고, 수학적 기반 자체가 취약해지면 다른 계열로 교체하는 두 가지 대응을 제시했다. HQC와 Crypto Agility의 필요성도 함께 설명했다. 이번 Anthropic 연구는 그 가....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDJfMTAy/MDAxNzk2MTYzMzY0MjQy.qy4MsmaufSKZEOMgs0vQ1qwwkw4_JFrQllgyv72OWtgg.vu7L9PcDiCzMAhArfxmCrGioXTVjVPA2a_StBZ84TP8g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 02 Dec 2026 07:19:23 +0900</pubDate>
-                <tag><![CDATA[Anthropic,Claude,PQC,양자내성암호,양자컴퓨팅,QDay,HQC,FrodoKEM,MLKEM,QKD,HEPUF,양자인증,CryptoAgility,IonQ,아이온큐]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

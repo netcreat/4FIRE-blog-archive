@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 881,
+  "totalArchivedPosts": 882,
   "posts": [
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T13:38:52+11:00",
+      "title": "AI 시대, 해자는 어디에 남는가? 1부",
+      "logNo": "224526276927",
+      "source": "https://blog.naver.com/4-fire/224526276927?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-22-224526276927.md",
+      "content_source": "naver_post",
+      "characters": 21144
+    },
     {
       "date": "2026-12-22",
       "published": "2026-12-22T12:36:37+11:00",
