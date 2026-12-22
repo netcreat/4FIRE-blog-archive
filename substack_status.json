@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:04:32+00:00",
+  "generated_at": "2026-12-22T01:41:19+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,25 +24,39 @@
     }
   },
   "summary": {
-    "total": 880,
+    "total": 881,
     "published": 142,
-    "missing": 736,
+    "missing": 737,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-22",
-    "end": "2026-12-21",
-    "total": 181,
-    "published": 98,
-    "missing": 81,
+    "start": "2026-09-23",
+    "end": "2026-12-22",
+    "total": 178,
+    "published": 97,
+    "missing": 79,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-22",
+        "title": "앱셀레라(ABCL) 심층 분석 2부",
+        "logNo": "224526181541",
+        "url": "https://blog.naver.com/4-fire/224526181541?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-22-224526181541.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-21",

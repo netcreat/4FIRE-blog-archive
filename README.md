@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-21T21:04:32+00:00_
+_Automatically generated: 2026-12-22T01:41:19+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 880 | 142 | 736 | 0 | 2 |
-| Recent 90 days (2026-09-22 → 2026-12-21) | 181 | 98 | 81 | 0 | 2 |
+| All | 881 | 142 | 737 | 0 | 2 |
+| Recent 90 days (2026-09-23 → 2026-12-22) | 178 | 97 | 79 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
 | 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
 | 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ✅ Published | [21초 만에 비트코인 개인키를 복원한다? — 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미](https://netcreat.substack.com/p/21) | `224510987828` |
 | 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 | 2026-12-09 | [비트코인의 양자내성 전환은 어디까지 왔는가?](posts/2026/2026-12-09-224509790110.md) | ✅ Published | [비트코인은 양자컴퓨터 시대에도 살아남을 수 있을까요?](https://netcreat.substack.com/p/1f2) | `224509790110` |
-| 2026-12-08 | [PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실](posts/2026/2026-12-08-224508753837.md) | ❌ Missing | — | `224508753837` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

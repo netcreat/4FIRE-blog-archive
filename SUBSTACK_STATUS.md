@@ -1,6 +1,6 @@
 # Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-21T21:04:32+00:00_
+_Automatically generated: 2026-12-22T01:41:19+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 
@@ -10,13 +10,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 880 | 142 | 736 | 0 | 2 |
-| Recent 90 days (2026-09-22 → 2026-12-21) | 181 | 98 | 81 | 0 | 2 |
+| All | 881 | 142 | 737 | 0 | 2 |
+| Recent 90 days (2026-09-23 → 2026-12-22) | 178 | 97 | 79 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
 | 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
 | 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
@@ -194,17 +195,14 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-23 | [열심히 배워서 남주자 — 커피 한잔 후원 오픈](posts/2026/2026-09-23-224421146774.md) | ✅ Published | [Learn Deeply. Share Freely. — A New Chapter for 4FIRE](https://netcreat.substack.com/p/learn-deeply-share-freely-a-new-chapter) | `224421146774` |
 | 2026-09-23 | [IonQ의 바이오 산업 진출: 단백질 접힘에서 신약개발·제조·IP 확보까지](posts/2026/2026-09-23-224421068841.md) | ❌ Missing | — | `224421068841` |
 | 2026-09-23 | [주식 투자는 절대평가가 아닌 상대평가다](posts/2026/2026-09-23-224420579441.md) | ❌ Missing | — | `224420579441` |
-| 2026-09-22 | [인텔 CEO 립부 탄의 양자컴퓨팅 투자 전략](posts/2026/2026-09-22-224420297839.md) | ❌ Missing | — | `224420297839` |
-| 2026-09-22 | [크리스 먼로의 광학 집게 연구, IonQ는 왜 EQC 이후의 기술까지 연구하는가?](posts/2026/2026-09-22-224420150495.md) | ❌ Missing | — | `224420150495` |
-| 2026-09-22 | [미국이 그린란드에서 얻는 것 — 북극 안보 재편과 투자자가 봐야 할 기업들](posts/2026/2026-09-22-224420079308.md) | ❌ Missing | — | `224420079308` |
-| 2026-09-22 | [IonQ와 SDT의 전략적 협력 — 한국의 양자컴퓨터 제조거점과 암센터 프로젝트가 연결되는 이유](posts/2026/2026-09-22-224419854098.md) | ✅ Published | [IonQ and SDT’s Strategic Partnership](https://netcreat.substack.com/p/ionq-and-sdts-strategic-partnership) | `224419854098` |
 
 ## Missing from Substack
 
-Total missing: **736**
+Total missing: **737**
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
 | 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
 | 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
@@ -949,10 +947,11 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 880 Naver posts</summary>
+<summary>Show all 881 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
 | 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
 | 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
