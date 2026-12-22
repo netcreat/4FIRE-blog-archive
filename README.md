@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack Publishing Status
 
-_Automatically generated: 2026-12-22T02:41:09+00:00_
+_Automatically generated: 2026-12-22T03:31:55+00:00_
 
 Track Naver posts and their English Substack editions. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,14 @@ Track Naver posts and their English Substack editions. **The table below is upda
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 882 | 142 | 738 | 0 | 2 |
-| Recent 90 days (2026-09-23 → 2026-12-22) | 179 | 97 | 80 | 0 | 2 |
+| All | 883 | 142 | 739 | 0 | 2 |
+| Recent 90 days (2026-09-23 → 2026-12-22) | 180 | 97 | 81 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack | logNo |
 |---|---|---|---|---|
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | — | `224526316841` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
 | 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
@@ -50,6 +51,5 @@ Track Naver posts and their English Substack editions. **The table below is upda
 | 2026-12-10 | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](posts/2026/2026-12-10-224511646280.md) | ✅ Published | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](https://netcreat.substack.com/p/vector-atomic) | `224511646280` |
 | 2026-12-10 | [Honeywell 협력 확대와 양자센싱 시장·수주·사업 전망 심층 분석](posts/2026/2026-12-10-224511359633.md) | ✅ Published | [Why the Pentagon Is Betting on Optical Atomic Clocks — The Strategic Logic Behind IonQ’s Vector Atomic Acquisition](https://netcreat.substack.com/p/why-the-pentagon-is-betting-on-optical) | `224511359633` |
 | 2026-12-10 | [21초 만에 비트코인 개인키를 복원한다?](posts/2026/2026-12-10-224510987828.md) | ✅ Published | [21초 만에 비트코인 개인키를 복원한다? — 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미](https://netcreat.substack.com/p/21) | `224510987828` |
-| 2026-12-09 | [로켓랩(Rocket Lab), NASA GDC 계약 수주](posts/2026/2026-12-09-224509965988.md) | ❌ Missing | — | `224509965988` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

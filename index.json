@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 882,
+  "totalArchivedPosts": 883,
   "posts": [
+    {
+      "date": "2026-12-22",
+      "published": "2026-12-22T14:07:45+11:00",
+      "title": "앱셀레라(ABCL) 심층 분석 3부",
+      "logNo": "224526316841",
+      "source": "https://blog.naver.com/4-fire/224526316841?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-22-224526316841.md",
+      "content_source": "naver_post",
+      "characters": 11636
+    },
     {
       "date": "2026-12-22",
       "published": "2026-12-22T13:38:52+11:00",
