@@ -1,9 +1,11 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-23T01:02:24+00:00_
+_Automatically generated: 2026-12-23T01:07:40+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
+
+> ⚠️ YouTube feed unavailable. Previously saved links retained.
 
 > ⚠️ Substack public sitemap could not be fetched during this run. Existing manifest mappings were kept, but live public-link validation was skipped.
 

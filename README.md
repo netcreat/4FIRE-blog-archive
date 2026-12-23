@@ -2,11 +2,13 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-23T01:02:24+00:00_
+_Automatically generated: 2026-12-23T01:07:40+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
+
+> ⚠️ YouTube feed unavailable. Previously saved links retained.
 
 > ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
 
