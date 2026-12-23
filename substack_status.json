@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-12-23T08:59:13+00:00",
+  "generated_at": "2026-12-23T09:12:03+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
     "substack_base_url": "https://netcreat.substack.com",
     "substack_sitemap": {
-      "ok": false,
+      "ok": true,
       "root_url": "https://netcreat.substack.com/sitemap",
       "year_pages": [],
-      "sources_used": [],
+      "sources_used": [
+        "rss2json: https://netcreat.substack.com/feed"
+      ],
       "errors": [
         "sitemap.xml: Could not fetch https://netcreat.substack.com/sitemap.xml: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap.xml",
         "posts API: Could not fetch JSON https://netcreat.substack.com/api/v1/posts?limit=100&offset=0: 403 Client Error: Forbidden for url: https://netcreat.substack.com/api/v1/posts?limit=100&offset=0",
@@ -20,7 +22,9 @@
         "https://netcreat.substack.com: Could not fetch https://netcreat.substack.com: 403 Client Error: Forbidden for url: https://netcreat.substack.com/",
         "feed: Could not fetch RSS https://netcreat.substack.com/feed: 403 Client Error: Forbidden for url: https://netcreat.substack.com/feed"
       ],
-      "error": "sitemap.xml: Could not fetch https://netcreat.substack.com/sitemap.xml: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap.xml; posts API: Could not fetch JSON https://netcreat.substack.com/api/v1/posts?limit=100&offset=0: 403 Client Error: Forbidden for url: https://netcreat.substack.com/api/v1/posts?limit=100&offset=0; root sitemap: Could not fetch https://netcreat.substack.com/sitemap: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap; https://netcreat.substack.com/sitemap/2026: Could not fetch https://netcreat.substack.com/sitemap/2026: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap/2026; https://netcreat.substack.com/sitemap/2025: Could not fetch https://netcreat.substack.com/sitemap/2025: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap/2025; https://netcreat.substack.com/sitemap/2024: Could not fetch https://netcreat.substack.com/sitemap/2024: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap/2024; https://netcreat.substack.com/archive?sort=new: Could not fetch https://netcreat.substack.com/archive?sort=new: 403 Client Error: Forbidden for url: https://netcreat.substack.com/archive?sort=new; https://netcreat.substack.com: Could not fetch https://netcreat.substack.com: 403 Client Error: Forbidden for url: https://netcreat.substack.com/; feed: Could not fetch RSS https://netcreat.substack.com/feed: 403 Client Error: Forbidden for url: https://netcreat.substack.com/feed"
+      "error": null,
+      "partial": true,
+      "latest_post": "2026-12-16"
     }
   },
   "summary": {
@@ -354,7 +358,7 @@
           "url": "https://netcreat.substack.com/p/ionq-10khz",
           "published_date": "2026-12-16",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-16 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
@@ -376,7 +380,7 @@
           "url": "https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat",
           "published_date": "2026-12-16",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-16 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
@@ -426,14 +430,14 @@
           "url": "https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the",
           "published_date": "2026-12-14",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         },
         {
           "title": "IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀",
           "url": "https://netcreat.substack.com/p/idq-97",
           "published_date": "2026-12-14",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": "Both publication URLs explicitly supplied by the author on 2026-12-14 Australia/Sydney. Two Level 2 language editions of the same Naver article, not a split article. Titles follow the prepared editions; exact live titles and publication dates could not be independently verified."
@@ -511,14 +515,14 @@
           "url": "https://netcreat.substack.com/p/can-100-quantum-computers-work-together",
           "published_date": "2026-12-12",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         },
         {
           "title": "양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?",
           "url": "https://netcreat.substack.com/p/100",
           "published_date": "2026-12-12",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": "Both publication URLs explicitly supplied by the author on 2026-12-12 Australia/Sydney. Two language editions of the same Naver article, not a split article. Titles follow the prepared editions; exact live titles and publication dates could not be independently verified."
@@ -568,7 +572,7 @@
           "url": "https://netcreat.substack.com/p/vector-atomic",
           "published_date": "2026-12-10",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-10 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
@@ -590,7 +594,7 @@
           "url": "https://netcreat.substack.com/p/why-the-pentagon-is-betting-on-optical",
           "published_date": "2026-12-11",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": null
@@ -612,7 +616,7 @@
           "url": "https://netcreat.substack.com/p/21",
           "published_date": "2026-12-10",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-10 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
@@ -706,7 +710,7 @@
           "url": "https://netcreat.substack.com/p/ionq-vector-atomic-honeywell",
           "published_date": "2026-12-10",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": null

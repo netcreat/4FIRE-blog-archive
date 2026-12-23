@@ -7,7 +7,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import quote, urljoin, urlsplit, urlunsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -130,6 +130,8 @@ def get_html(url: str) -> str:
 
         except Exception as exc:
             last_error = exc
+            if getattr(getattr(exc, "response", None), "status_code", None) in (401, 403, 404):
+                break
 
             if attempt < REQUEST_RETRIES - 1:
                 wait = 2 ** attempt
@@ -157,6 +159,8 @@ def get_json(url: str):
 
         except Exception as exc:
             last_error = exc
+            if getattr(getattr(exc, "response", None), "status_code", None) in (401, 403, 404):
+                break
 
             if attempt < REQUEST_RETRIES - 1:
                 wait = 2 ** attempt
@@ -196,6 +200,8 @@ def get_rss(url: str) -> str:
 
         except Exception as exc:
             last_error = exc
+            if getattr(getattr(exc, "response", None), "status_code", None) in (401, 403, 404):
+                break
 
             if attempt < REQUEST_RETRIES - 1:
                 wait = 2 ** attempt
@@ -208,6 +214,39 @@ def get_rss(url: str) -> str:
 # ==========================================================
 # SUBSTACK PUBLIC DISCOVERY
 # ==========================================================
+
+def recent_rss_posts(base_url):
+    # Only the public publication feed URL is sent to the RSS reader.
+    feed = DEFAULT_SUBSTACK_BASE + "/feed"
+    if base_url != DEFAULT_SUBSTACK_BASE:
+        raise ValueError("Unrecognized publication")
+    data = get_json("https://api.rss2json.com/v1/api.json?rss_url=" + quote(feed, safe=""))
+    if data.get("status") != "ok" or data.get("feed", {}).get("url") != feed:
+        raise ValueError("RSS publication mismatch")
+    posts = {}
+    for entry in data.get("items", []):
+        url = canonical_url(entry.get("link"))
+        if not re.fullmatch(re.escape(base_url) + r"/p/[A-Za-z0-9_-]+", url):
+            continue
+        day = parse_date((entry.get("pubDate") or "")[:10])
+        if not day or not entry.get("title"):
+            continue
+        body = entry.get("content") or entry.get("description") or ""
+        # A related-post link alone must never overwrite an existing mapping.
+        source = re.search(r"https?://(?:m\.)?blog\.naver\.com/4-fire/(\d{9,14})\b", body)
+        posts[url] = {
+            "url": url, "title": entry["title"], "sitemap_year": str(day.year),
+            "published_date": day.isoformat(),
+            "_rss_fingerprint": {
+                "urls": fingerprint_urls(body), "ids": fingerprint_ids(body),
+                "published_date": day.isoformat(),
+                "naver_log_no": source[1] if source and source.start() < 1500 else None,
+            },
+        }
+    if not posts:
+        raise ValueError("No valid RSS entries")
+    return posts
+
 
 def discover_substack_posts(base_url: str) -> tuple[dict, dict]:
     """
@@ -743,6 +782,15 @@ def discover_substack_posts(base_url: str) -> tuple[dict, dict]:
             f"feed: {exc}"
         )
 
+    if not public_posts:
+        try:
+            public_posts = recent_rss_posts(base_url)
+            fetch_info["sources_used"].append("rss2json: " + base_url + "/feed")
+            fetch_info["partial"] = True
+            fetch_info["latest_post"] = max(p["published_date"] for p in public_posts.values())
+        except Exception as exc:
+            fetch_info["errors"].append(f"RSS reader: {exc}")
+
     fetch_info["ok"] = bool(
         public_posts
     )
@@ -1126,7 +1174,7 @@ def auto_match_unmapped_substack(
         )
 
         try:
-            sub_fp = (
+            sub_fp = public_item.get("_rss_fingerprint") or (
                 fetch_substack_fingerprint(
                     substack_url
                 )
@@ -1395,6 +1443,7 @@ def build_status(
     manifest: dict,
     public_posts: dict,
     sitemap_ok: bool,
+    partial: bool = False,
 ) -> tuple[list[dict], list[dict]]:
 
     mappings = get_manifest_mapping(manifest)
@@ -1489,6 +1538,8 @@ def build_status(
                 if not sitemap_ok:
                     public_state = "unverified"
 
+                elif not public and partial:
+                    public_state = "unverified"
                 elif public:
                     public_state = "public"
 
@@ -1539,7 +1590,7 @@ def build_status(
                 sitemap_ok
                 and any(
                     item["public_state"]
-                    != "public"
+                    == "not_in_public_sitemap"
                     for item in substack_items
                 )
             ):
@@ -1715,6 +1766,20 @@ def video_link(video_id: str, label: str) -> str:
     return f"[{md_escape(label)}](https://www.youtube.com/watch?v={video_id})"
 
 
+def card_label(key):
+    card = YOUTUBE.get("cards", {}).get(key, {})
+    label = {"summary_large_image": "🟢 Large", "player": "🟠 Player",
+             "summary": "Summary"}.get(card.get("value"), "❔ Unknown")
+    if card.get("checked") and card["checked"] != card.get("attempted"):
+        label += " (cached)"
+    return label
+
+
+def card_cell(row):
+    videos = YOUTUBE["by_log_no"].get(str(row["naver"]["logNo"]), {})
+    return "<br>".join(card_label(key) for key in videos) or "—"
+
+
 def publication_cell(row: dict) -> str:
     log_no = str(row["naver"]["logNo"])
     videos = YOUTUBE["by_log_no"].get(log_no, {})
@@ -1789,8 +1854,8 @@ def naver_cell(row: dict) -> str:
 
 def table_for_rows(rows: list[dict]) -> str:
     lines = [
-        "| Naver date | Naver post | Status | Substack/YouTube | logNo |",
-        "|---|---|---|---|---|",
+        "| Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |",
+        "|---|---|---|---|---|---|",
     ]
 
     for row in rows:
@@ -1812,6 +1877,8 @@ def table_for_rows(rows: list[dict]) -> str:
             )
             + " | "
             + publication_cell(row)
+            + " | "
+            + card_cell(row)
             + " | `"
             + md_escape(
                 row["naver"].get(
@@ -1878,6 +1945,10 @@ def build_markdown(
 
     if YOUTUBE.get("feed_ok") is False:
         lines.extend(["", "> ⚠️ YouTube feed unavailable. Previously saved links retained."])
+
+    if sitemap_info.get("partial"):
+        lines.extend(["", "> ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: "
+                      + sitemap_info["latest_post"] + ". Older mappings retained."])
 
     if not sitemap_info.get("ok"):
 
@@ -1993,7 +2064,7 @@ def build_markdown(
     elif unmatched_substack:
 
         lines.append(
-            "These are public Substack posts that exist in the sitemap "
+            "These are public Substack posts found in this run "
             "but are not referenced by any Naver `logNo` in the manifest."
         )
 
@@ -2022,7 +2093,7 @@ def build_markdown(
     else:
 
         lines.append(
-            "✅ Every public Substack post is currently mapped."
+            "✅ All discovered Substack posts are mapped."
         )
 
     # ------------------------------------------------------
@@ -2030,7 +2101,7 @@ def build_markdown(
     if YOUTUBE["unmatched"]:
         lines.extend(["", "## YouTube videos without a confirmed Naver post", ""])
         for key, title in YOUTUBE["unmatched"].items():
-            lines.append(f"- {video_link(key, video_title(title))}")
+            lines.append(f"- {video_link(key, video_title(title))} · {card_label(key)}")
 
     # Full table in collapsible section
     # ------------------------------------------------------
@@ -2119,8 +2190,12 @@ def build_homepage(markdown: str) -> str:
         for key, info in latest:
             label = video_title(info["title"])
             suffix = " · 연결 대기" if key in YOUTUBE["unmatched"] else ""
-            lines.append(f"- {video_link(key, label)}{suffix}")
+            lines.append(f"- {video_link(key, label)} · {card_label(key)}{suffix}")
         lines.append("")
+
+    for line in markdown.splitlines():
+        if line.startswith("> ℹ️ Substack RSS"):
+            lines.extend([line, ""])
 
     if "Substack public sitemap could not be fetched" in markdown:
         lines.extend([
@@ -2232,6 +2307,9 @@ def main() -> int:
                 f"{len(auto_matches)}"
             )
 
+    for item in public_posts.values():
+        item.pop("_rss_fingerprint", None)
+
     rows, unmatched_substack = (
         build_status(
             naver_index,
@@ -2241,6 +2319,7 @@ def main() -> int:
                 "ok",
                 False,
             ),
+            partial=sitemap_info.get("partial", False),
         )
     )
 

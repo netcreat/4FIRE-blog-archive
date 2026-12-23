@@ -190,6 +190,9 @@
     },
     "224287988926": {
       "erBjoTIILTY": "YouTube"
+    },
+    "224526609232": {
+      "VuOOH_qjpOc": "YouTube"
     }
   },
   "unmatched": {
@@ -197,6 +200,513 @@
     "r7JKNexvccU": "Shake shack Burger in NY.",
     "xJeqviajoSA": "PQC(양자내성암호)의 완성 — 표준화, 수학적 증명, 그리고 시장의 미래"
   },
-  "videos": {},
-  "feed_ok": false
+  "videos": {
+    "VuOOH_qjpOc": {
+      "primary": "224526609232",
+      "title": "AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? | AI 시대의 해자 2부",
+      "published": "2026-12-23T06:45:01+00:00",
+      "naver": [
+        "224526276927",
+        "224526609232"
+      ],
+      "substack": []
+    },
+    "kewlCm8eGKc": {
+      "primary": "224526316841",
+      "title": "앱셀레라(ABCL) 3부 | 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?",
+      "published": "2026-12-22T22:00:05+00:00",
+      "naver": [
+        "224526316841"
+      ],
+      "substack": []
+    },
+    "5TGoL5KjMgU": {
+      "primary": "224526276927",
+      "title": "AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 | 1부",
+      "published": "2026-12-22T06:45:45+00:00",
+      "naver": [
+        "224526276927"
+      ],
+      "substack": []
+    },
+    "m2UVjQfmNso": {
+      "primary": "224526181541",
+      "title": "앱셀레라(ABCL) 2부 | 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?",
+      "published": "2026-12-22T04:06:20+00:00",
+      "naver": [
+        "224526181541"
+      ],
+      "substack": []
+    },
+    "Zl5u6ueVngU": {
+      "primary": null,
+      "title": "앱셀레라(ABCL) 1부 | 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?",
+      "published": "2026-12-21T11:10:34+00:00",
+      "naver": [
+        "224525363793"
+      ],
+      "substack": []
+    },
+    "iNfwxcQ4duc": {
+      "primary": null,
+      "title": "동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? | 피지컬 AI ③",
+      "published": "2026-12-20T11:14:12+00:00",
+      "naver": [
+        "224523942743"
+      ],
+      "substack": []
+    },
+    "YlvG5o23SOM": {
+      "primary": null,
+      "title": "그림을 그리던 AI는 어떻게 로봇의 손을 움직일까? | 피지컬 AI ②",
+      "published": "2026-12-18T06:30:32+00:00",
+      "naver": [
+        "224519958953",
+        "224521576254"
+      ],
+      "substack": []
+    },
+    "5UW9eJQDp0w": {
+      "primary": null,
+      "title": "로봇이 전선을 놓쳤다. 그다음은? | 성공률 90%인 두 로봇, 생산량이 다른 이유 | 피지컬 AI ①",
+      "published": "2026-12-17T03:00:25+00:00",
+      "naver": [
+        "224512266349",
+        "224519958953"
+      ],
+      "substack": []
+    },
+    "W6RltVnKYAU": {
+      "primary": null,
+      "title": "아이온큐의 10kHz, 왜 2,856개가 223개로 줄었을까? | 양자 메모리와 분산 양자컴퓨팅",
+      "published": "2026-12-16T05:23:33+00:00",
+      "naver": [
+        "224517648610",
+        "224518759365"
+      ],
+      "substack": [
+        "ionq-10khz"
+      ]
+    },
+    "i95v2oJIbac": {
+      "primary": null,
+      "title": "아이온큐 워킹 캣, 19개 모듈을 연결하면 어디서 막힐까? | 분산 양자컴퓨팅의 네트워크 병목",
+      "published": "2026-12-15T22:39:20+00:00",
+      "naver": [
+        "224409778136",
+        "224510987828",
+        "224517648610"
+      ],
+      "substack": [
+        "21"
+      ]
+    },
+    "Ed9Jz-fWiqs": {
+      "primary": null,
+      "title": "아이온큐 자회사 IDQ, 양자 키를 어떻게 97% 아낄까? | 암호화 키 중계(EKR)",
+      "published": "2026-12-15T05:12:32+00:00",
+      "naver": [
+        "224515955541"
+      ],
+      "substack": [
+        "idq-97"
+      ]
+    },
+    "UOj0U4eFZgM": {
+      "primary": null,
+      "title": "Quantum City",
+      "published": "2026-12-11T03:57:17+00:00",
+      "naver": [],
+      "substack": []
+    },
+    "9Fm2biTITC4": {
+      "primary": null,
+      "title": "AI가 암호를 깨면 양자컴퓨터는 끝일까?",
+      "published": "2026-12-05T04:04:58+00:00",
+      "naver": [
+        "224494470959",
+        "224500695447",
+        "224504887555"
+      ],
+      "substack": []
+    },
+    "VYwvj_ntG_4": {
+      "primary": null,
+      "title": "IonQ가 커질수록 누가 더 이익을 얻는가?",
+      "published": "2026-11-22T02:17:00+00:00",
+      "naver": [
+        "224486437455"
+      ],
+      "substack": []
+    },
+    "tRKQAnpHCdk": {
+      "primary": null,
+      "title": "Elisity 기술 심층 분석",
+      "published": "2026-10-13T05:53:35+00:00",
+      "naver": [
+        "224439947359",
+        "224439993177",
+        "224440028682",
+        "224440063909",
+        "224440118264"
+      ],
+      "substack": []
+    }
+  },
+  "feed_ok": true,
+  "cards": {
+    "VuOOH_qjpOc": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "kewlCm8eGKc": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "5TGoL5KjMgU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "m2UVjQfmNso": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "Zl5u6ueVngU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "iNfwxcQ4duc": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "YlvG5o23SOM": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "5UW9eJQDp0w": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "W6RltVnKYAU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "i95v2oJIbac": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "Ed9Jz-fWiqs": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "UOj0U4eFZgM": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "9Fm2biTITC4": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "VYwvj_ntG_4": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "tRKQAnpHCdk": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "r7JKNexvccU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "xJeqviajoSA": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "oz3Dn6aWmJw": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "82f2wzD3EG8": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "BYSMUpyoDjI": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "AQEJZLjvzgk": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "_--HHluq3WA": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "uj8YLI1s4Uc": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "_SEb1Av6Ej8": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "JdjTbRxcXdg": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "RDAvV2p8RQ8": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "oTzDt2krfuQ": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "KdnFbY-pOo0": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "ttVV_d2oxZU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "69IWh9RhEA4": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "I0KwwMFbKs8": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "X6RhGcqy4tE": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "1l60MeowKUg": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "JvR-1f-hEvA": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "eszN_pV_gaU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "ntwfsKWvQfg": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "P35mrYYBQ9s": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "5BJmDzNXE1s": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "cFDtT-8jqxY": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "hU50H8WOTsU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "CrgRRi_bhf0": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "4qBc_I2iAzE": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "i7bDJrXJYMw": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "L_tsKK0sj0Q": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "6nRBluKgpn0": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "UFHhHTBVWmo": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "Q7btG-AdIPA": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "mJXPwVnOUts": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "FcCBqHe4QUo": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "3oEbx63r0vQ": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "iRvKsonMr5Y": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "Tu9w6kH0ZOg": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "_t7yvb0K_N4": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "mD3U6eP0KoM": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "4wPvl63vW9s": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "3j2mB1tn1XA": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "41Sjem8a60w": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "WdpptKYzMLU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "YwWHnFiQttA": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "NFK_fXL8IP4": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "v-rfbYJntcY": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "HgIw1F2-0M0": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "GeD2-1C1XKU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "L8nCDuYx4dI": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "EQb0enMJutY": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "VMV7Bog9lQc": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "jxVS-i_dxAY": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "U3J36NWnzZU": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "GTMIhWLk7y4": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "player",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "9F0O6yMsA-Y": {
+      "attempted": "2026-12-23T09:09:43+00:00",
+      "value": "summary_large_image",
+      "checked": "2026-12-23T09:09:43+00:00"
+    },
+    "erBjoTIILTY": {
+      "attempted": "2026-12-23T09:09:43+00:00"
+    }
+  }
 }

@@ -1,0 +1,48 @@
+"""Offline regression tests for the publishing workflow."""
+import unittest
+from unittest.mock import patch
+
+import generate_substack_status as status
+import sync_youtube as yt
+
+
+class PublishingTests(unittest.TestCase):
+    def test_channel_and_opening_link(self):
+        xml = f"""<feed xmlns:yt="urn:yt"><yt:channelId>{yt.CHANNEL[2:]}</yt:channelId>
+        <entry><yt:channelId>{yt.CHANNEL}</yt:channelId><yt:videoId>VuOOH_qjpOc</yt:videoId>
+        <title>Episode 2</title><description>https://blog.naver.com/4-fire/224526609232
+        Related: https://blog.naver.com/4-fire/224526276927</description></entry></feed>"""
+        state = {"by_log_no": {}, "unmatched": {}}
+        rows = [{"naver": {"logNo": n}} for n in ("224526609232", "224526276927")]
+        yt.merge(state, yt.parse(xml.encode()), rows)
+        self.assertIn("VuOOH_qjpOc", state["by_log_no"]["224526609232"])
+        for wrong in (xml.replace(yt.CHANNEL, "wrong"), xml.replace(yt.CHANNEL[2:], "wrong", 1)):
+            with self.assertRaises(ValueError):
+                yt.parse(wrong.encode())
+
+    def test_recent_only(self):
+        base = status.DEFAULT_SUBSTACK_BASE
+        feed = {"status": "ok", "feed": {"url": base + "/feed"}, "items": [
+            {"link": base + "/p/new", "title": "New", "pubDate": "2026-12-23 01:00:00",
+             "content": "https://blog.naver.com/4-fire/123456789"},
+            {"link": "https://example.com/p/fake", "title": "Fake", "pubDate": "2026-12-23"}]}
+        with patch.object(status, "get_json", return_value=feed):
+            posts = status.recent_rss_posts(base)
+        self.assertEqual(list(posts), [base + "/p/new"])
+        manifest = {"version": 2, "mappings": {"123456788": {"status": "published",
+                    "substack": [{"url": base + "/p/old"}]}}}
+        index = {"posts": [{"logNo": str(i), "title": "post", "date": "2026-12-23"}
+                           for i in (123456788, 123456789)]}
+        changes = status.auto_match_unmapped_substack(index, manifest, posts)
+        self.assertEqual(changes[0]["logNo"], "123456789")
+        rows, _ = status.build_status(index, manifest, posts, True, partial=True)
+        self.assertEqual([r["status"] for r in rows], ["published", "published"])
+
+    def test_cards(self):
+        state = {"by_log_no": {"1": {"VuOOH_qjpOc": "YouTube", "kewlCm8eGKc": "YouTube"}},
+                 "unmatched": {}, "videos": {}}
+        with patch.object(yt, "read_card", side_effect=["summary_large_image", "player"]):
+            yt.refresh_cards(state)
+        with patch.object(status, "YOUTUBE", state):
+            self.assertEqual(status.card_cell({"naver": {"logNo": "1"}}), "🟢 Large<br>🟠 Player")
+            self.assertEqual(status.card_cell({"naver": {"logNo": "2"}}), "—")
