@@ -1,6 +1,6 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-23T09:12:11+00:00_
+_Automatically generated: 2026-12-23T09:13:00+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
@@ -458,7 +458,7 @@ Total missing: **745**
 | 2026-05-17 | [Oxford Ionics QPU 아키텍처: 구성요소별 정밀 기술 요약 (ENG SUB)](posts/2026/2026-05-17-224288145776.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=U3J36NWnzZU) | 🟠 Player | `224288145776` |
 | 2026-05-17 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가 (ENG SUB)](posts/2026/2026-05-17-224288002901.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=GTMIhWLk7y4) | 🟠 Player | `224288002901` |
 | 2026-05-17 | [IonQ, 이온과 얽힌 광자를 C-Band로 변환하는 저노이즈 얽힘 보존 특허 출원 (ENG SUB)](posts/2026/2026-05-17-224287989683.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=9F0O6yMsA-Y) | 🟢 Large | `224287989683` |
-| 2026-05-17 | [단백질 접힘, AI, 그리고 양자컴퓨팅이 바꾸는 의약의 미래 (ENG SUB)](posts/2026/2026-05-17-224287988926.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=erBjoTIILTY) | ❔ Unknown | `224287988926` |
+| 2026-05-17 | [단백질 접힘, AI, 그리고 양자컴퓨팅이 바꾸는 의약의 미래 (ENG SUB)](posts/2026/2026-05-17-224287988926.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=erBjoTIILTY) | 🟠 Player | `224287988926` |
 | 2026-05-17 | [4Fire - 유튜브 채널 오픈](posts/2026/2026-05-17-224287981914.md) | ❌ Missing | — | — | `224287981914` |
 | 2026-05-16 | [나의 투자 전략 1](posts/2026/2026-05-16-224287222478.md) | ❌ Missing | — | — | `224287222478` |
 | 2026-05-16 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가](posts/2026/2026-05-16-224287195923.md) | ❌ Missing | — | — | `224287195923` |
@@ -1354,7 +1354,7 @@ Total missing: **745**
 | 2026-05-17 | [Oxford Ionics QPU 아키텍처: 구성요소별 정밀 기술 요약 (ENG SUB)](posts/2026/2026-05-17-224288145776.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=U3J36NWnzZU) | 🟠 Player | `224288145776` |
 | 2026-05-17 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가 (ENG SUB)](posts/2026/2026-05-17-224288002901.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=GTMIhWLk7y4) | 🟠 Player | `224288002901` |
 | 2026-05-17 | [IonQ, 이온과 얽힌 광자를 C-Band로 변환하는 저노이즈 얽힘 보존 특허 출원 (ENG SUB)](posts/2026/2026-05-17-224287989683.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=9F0O6yMsA-Y) | 🟢 Large | `224287989683` |
-| 2026-05-17 | [단백질 접힘, AI, 그리고 양자컴퓨팅이 바꾸는 의약의 미래 (ENG SUB)](posts/2026/2026-05-17-224287988926.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=erBjoTIILTY) | ❔ Unknown | `224287988926` |
+| 2026-05-17 | [단백질 접힘, AI, 그리고 양자컴퓨팅이 바꾸는 의약의 미래 (ENG SUB)](posts/2026/2026-05-17-224287988926.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=erBjoTIILTY) | 🟠 Player | `224287988926` |
 | 2026-05-17 | [4Fire - 유튜브 채널 오픈](posts/2026/2026-05-17-224287981914.md) | ❌ Missing | — | — | `224287981914` |
 | 2026-05-16 | [나의 투자 전략 1](posts/2026/2026-05-16-224287222478.md) | ❌ Missing | — | — | `224287222478` |
 | 2026-05-16 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가](posts/2026/2026-05-16-224287195923.md) | ❌ Missing | — | — | `224287195923` |
