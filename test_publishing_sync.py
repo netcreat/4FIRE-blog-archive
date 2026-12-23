@@ -71,3 +71,14 @@ class PublishingTests(unittest.TestCase):
                 '"playabilityStatus":{"playableInEmbed":false}};')
         self.assertEqual(yt.parse_watch(key, html), {"views": 0, "embed": False, "card": "player"})
         self.assertEqual(yt.parse_watch("other", html), {})
+
+    def test_separate_sources(self):
+        key = "kewlCm8eGKc"
+        state = {"cards": {}, "videos": {}, "unmatched": {key: "ABCL"}, "by_log_no": {}}
+        yt.record(state, key, "t1", {"views": 93, "source": "feed"})
+        yt.record(state, key, "t2", {"views": 89, "source": "watch"})
+        with patch.object(yt, "read_card", return_value={"views": 90, "card": "player"}):
+            yt.refresh_cards(state, {key: {"views": 94}})
+        with patch.object(status, "YOUTUBE", state):
+            self.assertEqual(status.video_metrics(key), ("94", "+1"))
+        self.assertEqual(state["cards"][key]["history"][-1]["watch_views"], 90)

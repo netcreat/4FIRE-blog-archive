@@ -1777,7 +1777,9 @@ def card_label(key):
 
 def video_metrics(key):
     item = YOUTUBE["cards"][key]
-    counts = [e["views"] for e in item.get("history", []) if "views" in e]
+    history = item.get("history", [])
+    source = next((e.get("source") for e in reversed(history) if "views" in e), None)
+    counts = [e["views"] for e in history if "views" in e and e.get("source") == source]
     total = f"{counts[-1]:,}" if counts else "—"
     delta = f"{counts[-1] - counts[-2]:+,}" if len(counts) >= 2 else "—"
     return total, delta
@@ -1787,9 +1789,9 @@ def video_history():
     labels = {"player": "Player", "summary_large_image": "Large", "summary": "Summary"}
     lines = ["## YouTube history", "",
              "Times are UTC. Views are public YouTube totals across all sources. "
-             "Δ compares the latest two available counts. Changes are detected between checks.",
+             "Δ compares the last two counts from the same source. Changes are detected between checks.",
              "", "[Raw history by video ID](youtube_manifest.json) · "
-             "snapshot = 2026-12-23 export time · feed = YouTube RSS · watch = video page",
+             "snapshot = 2026-12-23 export time · feed = YouTube RSS · watch / watch_views = video page",
              "", "### X Card changes", ""]
     cards = YOUTUBE.get("cards", {})
     events = sorted(((event["at"], key, event) for key, info in cards.items()

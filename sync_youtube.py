@@ -123,12 +123,12 @@ def parse_watch(key, html):
     return result
 
 
-def read_card(key):
+def read_card(key, agent="Twitterbot/1.0"):
     if not re.fullmatch(r"[A-Za-z0-9_-]{11}", key):
         return {}
     try:
         with requests.get("https://www.youtube.com/watch?v=" + key,
-                          headers={"User-Agent": "Twitterbot/1.0"},
+                          headers={"User-Agent": agent},
                           stream=True, timeout=12) as response:
             response.raise_for_status()
             data = bytearray()
@@ -188,9 +188,21 @@ def refresh_cards(state, fresh=None, limit=15):
             break
         if page:
             sample = samples.setdefault(key, {})
-            sample.update(page)
             if "views" in page:
-                sample["source"] = "watch"
+                if "views" in sample:
+                    sample["watch_views"] = page.pop("views")
+                else:
+                    sample["source"] = "watch"
+            sample.update(page)
+            # Some crawler responses omit playableInEmbed. Do not infer it from iframe tags.
+            if key in latest and "embed" not in page:
+                try:
+                    browser = read_card(key, agent="Mozilla/5.0")
+                except requests.HTTPError:
+                    print("::warning::YouTube rate limit, deferring remaining checks")
+                    break
+                if "embed" in browser:
+                    sample["embed"] = browser["embed"]
         if not page.get("card"):
             print(f"::warning::No verified X Card for {key}, retaining prior value")
     for key, sample in samples.items():
