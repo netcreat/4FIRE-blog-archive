@@ -2,19 +2,19 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-23T10:01:16+00:00_
+_Automatically generated: 2026-12-23T10:17:58+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
-[View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
+[YouTube history](SUBSTACK_STATUS.md#youtube-history) · [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
 ## Latest YouTube videos
 
-- [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) · 🟢 Large
-- [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) · 🟠 Player
-- [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) · 🟢 Large
-- [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) · 🟠 Player
-- [앱셀레라(ABCL) 1부 \| 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?](https://www.youtube.com/watch?v=Zl5u6ueVngU) · 🟠 Player
+- [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) · 🟢 Large · 30 views (Δ +6)
+- [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) · 🟠 Player · 89 views (Δ -4)
+- [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) · 🟢 Large · 184 views (Δ +47)
+- [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) · 🟠 Player · 148 views (Δ +4)
+- [앱셀레라(ABCL) 1부 \| 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?](https://www.youtube.com/watch?v=Zl5u6ueVngU) · 🟠 Player · 298 views (Δ +5)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-16. Older mappings retained.
 
