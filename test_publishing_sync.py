@@ -41,8 +41,33 @@ class PublishingTests(unittest.TestCase):
     def test_cards(self):
         state = {"by_log_no": {"1": {"VuOOH_qjpOc": "YouTube", "kewlCm8eGKc": "YouTube"}},
                  "unmatched": {}, "videos": {}}
-        with patch.object(yt, "read_card", side_effect=["summary_large_image", "player"]):
+        with patch.object(yt, "read_card", side_effect=[{"card": "summary_large_image"}, {"card": "player"}]):
             yt.refresh_cards(state)
         with patch.object(status, "YOUTUBE", state):
             self.assertEqual(status.card_cell({"naver": {"logNo": "1"}}), "🟢 Large<br>🟠 Player")
             self.assertEqual(status.card_cell({"naver": {"logNo": "2"}}), "—")
+
+    def test_history(self):
+        key = "kewlCm8eGKc"
+        state = {"cards": {}, "videos": {}, "unmatched": {}, "by_log_no": {}}
+        yt.record(state, key, "t1", {"card": "player", "views": 93, "embed": True})
+        yt.record(state, key, "t2", {"views": 95})
+        yt.record(state, key, "t3", {})
+        yt.record(state, key, "t4", {"card": "summary_large_image", "embed": False})
+        yt.record(state, key, "t5", {"card": "summary_large_image"})
+        self.assertEqual(len(state["cards"][key]["history"]), 4)
+        with patch.object(status, "YOUTUBE", state):
+            self.assertEqual(status.video_metrics(key), ("95", "+2"))
+            report = "\n".join(status.video_history())
+            self.assertEqual(report.count("Player → Large"), 1)
+            self.assertIn("t4 | t1", report)
+
+    def test_watch(self):
+        key = "kewlCm8eGKc"
+        html = ('<meta property="og:url" content="https://www.youtube.com/watch?v=' + key +
+                '"><meta name="twitter:card" content="player"></head>'
+                'var ytInitialPlayerResponse = {"videoDetails":{"videoId":"' + key +
+                '","channelId":"' + yt.CHANNEL + '","viewCount":"0"},'
+                '"playabilityStatus":{"playableInEmbed":false}};')
+        self.assertEqual(yt.parse_watch(key, html), {"views": 0, "embed": False, "card": "player"})
+        self.assertEqual(yt.parse_watch("other", html), {})

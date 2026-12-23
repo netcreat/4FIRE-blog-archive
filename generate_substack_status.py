@@ -1775,6 +1775,54 @@ def card_label(key):
     return label
 
 
+def video_metrics(key):
+    item = YOUTUBE["cards"][key]
+    counts = [e["views"] for e in item.get("history", []) if "views" in e]
+    total = f"{counts[-1]:,}" if counts else "—"
+    delta = f"{counts[-1] - counts[-2]:+,}" if len(counts) >= 2 else "—"
+    return total, delta
+
+
+def video_history():
+    labels = {"player": "Player", "summary_large_image": "Large", "summary": "Summary"}
+    lines = ["## YouTube history", "",
+             "Times are UTC. Views are public YouTube totals across all sources. "
+             "Δ compares the latest two available counts. Changes are detected between checks.",
+             "", "[Raw history by video ID](youtube_manifest.json) · "
+             "snapshot = 2026-12-23 export time · feed = YouTube RSS · watch = video page",
+             "", "### X Card changes", ""]
+    cards = YOUTUBE.get("cards", {})
+    events = sorted(((event["at"], key, event) for key, info in cards.items()
+                     for event in info.get("history", []) if "previous_card" in event),
+                    reverse=True)
+    if events:
+        lines += ["| Detected | Last prior check | Video | X Card | Views at check |",
+                  "|---|---|---|---|---:|"]
+        for at, key, event in events:
+            change = labels[event["previous_card"]] + " → " + labels[event["card"]]
+            lines.append(f"| {at} | {event.get('previous_check') or '—'} | "
+                         f"{video_link(key, key)} | {change} | {event.get('views', '—')} |")
+    else:
+        lines.append("No changes detected yet.")
+    lines += ["", "### Latest observations", "",
+              "| Video | X Card | Card checked | Embed | Views | Δ | Views checked |",
+              "|---|---|---|---|---:|---:|---|"]
+    by_id = {key: row for row, group in YOUTUBE["by_log_no"].items() for key in group}
+    for key in sorted(cards, key=lambda k: YOUTUBE["videos"].get(k, {}).get("published", ""),
+                      reverse=True):
+        info = cards[key]
+        title = YOUTUBE["videos"].get(key, {}).get("title") or YOUTUBE["unmatched"].get(key)
+        link = video_link(key, video_title(title) if title else key)
+        if not title and key in by_id:
+            link += " · " + by_id[key]
+        total, delta = video_metrics(key)
+        last = next((e for e in reversed(info.get("history", [])) if "card" in e), {})
+        embed = {True: "Yes", False: "No"}.get(last.get("embed"), "—")
+        lines.append(f"| {link} | {card_label(key)} | {info.get('checked', '—')} | "
+                     f"{embed} | {total} | {delta} | {info.get('views_checked', '—')} |")
+    return lines + [""]
+
+
 def card_cell(row):
     videos = YOUTUBE["by_log_no"].get(str(row["naver"]["logNo"]), {})
     return "<br>".join(card_label(key) for key in videos) or "—"
@@ -2103,6 +2151,8 @@ def build_markdown(
         for key, title in YOUTUBE["unmatched"].items():
             lines.append(f"- {video_link(key, video_title(title))} · {card_label(key)}")
 
+    lines.extend(["", *video_history()])
+
     # Full table in collapsible section
     # ------------------------------------------------------
 
@@ -2174,6 +2224,7 @@ def build_homepage(markdown: str) -> str:
         "**The table below is updated automatically** "
         "by the repository's existing sync workflow.",
         "",
+        "[YouTube history](SUBSTACK_STATUS.md#youtube-history) · "
         "[View the full status report](SUBSTACK_STATUS.md) · "
         "[Substack publication](https://netcreat.substack.com/) · "
         "[Naver blog](https://blog.naver.com/4-fire)",
@@ -2190,7 +2241,8 @@ def build_homepage(markdown: str) -> str:
         for key, info in latest:
             label = video_title(info["title"])
             suffix = " · 연결 대기" if key in YOUTUBE["unmatched"] else ""
-            lines.append(f"- {video_link(key, label)} · {card_label(key)}{suffix}")
+            total, delta = video_metrics(key)
+            lines.append(f"- {video_link(key, label)} · {card_label(key)} · {total} views (Δ {delta}){suffix}")
         lines.append("")
 
     for line in markdown.splitlines():

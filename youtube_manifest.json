@@ -356,359 +356,1424 @@
   "feed_ok": true,
   "cards": {
     "VuOOH_qjpOc": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 24,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 24,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "kewlCm8eGKc": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 93,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 93,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "5TGoL5KjMgU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 137,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 137,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "m2UVjQfmNso": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 144,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 144,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "Zl5u6ueVngU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 293,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 293,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "iNfwxcQ4duc": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 150,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 150,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "YlvG5o23SOM": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 104,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 104,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "5UW9eJQDp0w": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 142,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 142,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "W6RltVnKYAU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 222,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 222,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "i95v2oJIbac": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 227,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 227,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "Ed9Jz-fWiqs": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 218,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 218,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "UOj0U4eFZgM": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 198,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 198,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "9Fm2biTITC4": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 549,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 549,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "VYwvj_ntG_4": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 1612,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 1612,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "tRKQAnpHCdk": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 475,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 475,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "r7JKNexvccU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 285,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 285,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "xJeqviajoSA": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 478,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 478,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "oz3Dn6aWmJw": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 2738,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 2738,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "82f2wzD3EG8": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 455,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 455,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "BYSMUpyoDjI": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 508,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 508,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "AQEJZLjvzgk": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 589,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 589,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "_--HHluq3WA": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 439,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 439,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "uj8YLI1s4Uc": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 979,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 979,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "_SEb1Av6Ej8": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 944,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 944,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "JdjTbRxcXdg": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 366,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 366,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "RDAvV2p8RQ8": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 130,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 130,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "oTzDt2krfuQ": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 52,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 52,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "KdnFbY-pOo0": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 163,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 163,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "ttVV_d2oxZU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 85,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 85,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "69IWh9RhEA4": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 209,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 209,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "I0KwwMFbKs8": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 152,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 152,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "X6RhGcqy4tE": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 176,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 176,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "1l60MeowKUg": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 113,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 113,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "JvR-1f-hEvA": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 183,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 183,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "eszN_pV_gaU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 442,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 442,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "ntwfsKWvQfg": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 722,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 722,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "P35mrYYBQ9s": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 329,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 329,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "5BJmDzNXE1s": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 121,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 121,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "cFDtT-8jqxY": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 440,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 440,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "hU50H8WOTsU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 169,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 169,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "CrgRRi_bhf0": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 157,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 157,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "4qBc_I2iAzE": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 380,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 380,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "i7bDJrXJYMw": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 208,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 208,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "L_tsKK0sj0Q": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 159,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 159,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "6nRBluKgpn0": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 143,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 143,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "UFHhHTBVWmo": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 432,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 432,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "Q7btG-AdIPA": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 177,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 177,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "mJXPwVnOUts": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 79,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 79,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "FcCBqHe4QUo": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 130,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 130,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "3oEbx63r0vQ": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 291,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 291,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "iRvKsonMr5Y": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 219,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 219,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "Tu9w6kH0ZOg": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 219,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 219,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "_t7yvb0K_N4": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 116,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 116,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "mD3U6eP0KoM": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 183,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 183,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "4wPvl63vW9s": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 96,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 96,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "3j2mB1tn1XA": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 139,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 139,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "41Sjem8a60w": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 321,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 321,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "WdpptKYzMLU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 255,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 255,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "YwWHnFiQttA": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 193,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 193,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "NFK_fXL8IP4": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 132,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 132,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "v-rfbYJntcY": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 210,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 210,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "HgIw1F2-0M0": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 471,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 471,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "GeD2-1C1XKU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 167,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 167,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "L8nCDuYx4dI": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 213,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 213,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "EQb0enMJutY": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 323,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 323,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "VMV7Bog9lQc": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 466,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 466,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "jxVS-i_dxAY": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 400,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 400,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "U3J36NWnzZU": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 274,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 274,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "GTMIhWLk7y4": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 1126,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 1126,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "9F0O6yMsA-Y": {
-      "attempted": "2026-12-23T09:09:43+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:09:43+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:09:43+00:00",
+          "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "summary_large_image",
+          "views": 365,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 365,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "erBjoTIILTY": {
-      "attempted": "2026-12-23T09:12:59+00:00",
+      "attempted": "2026-12-23T09:25:15+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:12:59+00:00"
+      "checked": "2026-12-23T09:25:15+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T09:12:59+00:00",
+          "card": "player"
+        },
+        {
+          "at": "2026-12-23T09:25:15+00:00",
+          "card": "player",
+          "views": 246,
+          "embed": true,
+          "source": "snapshot"
+        }
+      ],
+      "views": 246,
+      "views_checked": "2026-12-23T09:25:15+00:00"
     }
   }
 }
