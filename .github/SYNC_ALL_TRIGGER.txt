@@ -1,3 +1,3 @@
-Manual trigger file for the combined Naver + Substack status workflow.
-Last triggered: 2026-10-07T23:34:00+11:00
-Reason: Final regeneration after Substack mapping update for Naver logNo 224434437418
+Manual trigger file for the combined Naver + Substack + YouTube status workflow.
+Last triggered: 2026-12-23 (Sydney)
+Reason: Verify channel feed and refresh publishing dashboard after adding YouTube sync.
