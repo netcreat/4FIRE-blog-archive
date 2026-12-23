@@ -1,8 +1,9 @@
-# Naver ↔ Substack Publishing Status
+# Naver ↔ Substack/YouTube Publishing Status
 
 _Automatically generated: 2026-12-22T19:20:42+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
+Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
 
 > ⚠️ Substack public sitemap could not be fetched during this run. Existing manifest mappings were kept, but live public-link validation was skipped.
 
@@ -15,30 +16,30 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 ## Recent 90 days
 
-| Naver date | Naver post | Status | Substack | logNo |
+| Naver date | Naver post | Status | Substack/YouTube | logNo |
 |---|---|---|---|---|
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
-| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | — | `224526316841` |
-| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
-| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
-| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=kewlCm8eGKc) | `224526316841` |
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5TGoL5KjMgU) | `224526276927` |
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=m2UVjQfmNso) | `224526181541` |
+| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Zl5u6ueVngU) | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
 | 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
-| 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | — | `224523942743` |
+| 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=iNfwxcQ4duc) | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | `224523769340` |
 | 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | `224523636256` |
 | 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | `224522479551` |
-| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
-| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
+| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=YlvG5o23SOM) | `224521576254` |
+| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5UW9eJQDp0w) | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
-| 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz) | `224518759365` |
-| 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ✅ Published | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat) | `224517648610` |
+| 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz)<br>[YouTube](https://www.youtube.com/watch?v=W6RltVnKYAU) | `224518759365` |
+| 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ✅ Published | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat)<br>[YouTube](https://www.youtube.com/watch?v=i95v2oJIbac) | `224517648610` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |
 | 2026-12-14 | [아제르바이잔은 왜 아이온큐와 손을 잡았나?](posts/2026/2026-12-14-224516196989.md) | ❌ Missing | — | `224516196989` |
-| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97) | `224515955541` |
+| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97)<br>[YouTube](https://www.youtube.com/watch?v=Ed9Jz-fWiqs) | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
@@ -84,12 +85,12 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-11-28 | [AI와 양자컴퓨팅이 발전할수록 강해지는 기업 – Synopsys(SNPS) 재분석](posts/2026/2026-11-28-224495834704.md) | ✅ Published | [AI와 양자컴퓨팅이 발전할수록 강해지는 기업, 시놉시스(SNPS)](https://netcreat.substack.com/p/ai-snps) | `224495834704` |
 | 2026-11-27 | [지금 SpaceX(SPCX)에 투자한다면?](posts/2026/2026-11-27-224494994126.md) | ❌ Missing | — | `224494994126` |
 | 2026-11-27 | [IonQ는 왜 IDEMIA와 손잡았나?](posts/2026/2026-11-27-224494897401.md) | ✅ Published | [IonQ는 왜 IDEMIA와 손잡았나?](https://netcreat.substack.com/p/ionq-idemia) | `224494897401` |
-| 2026-11-27 | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](posts/2026/2026-11-27-224494470959.md) | ✅ Published | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](https://netcreat.substack.com/p/ai) | `224494470959` |
+| 2026-11-27 | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](posts/2026/2026-11-27-224494470959.md) | ✅ Published | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](https://netcreat.substack.com/p/ai)<br>[YouTube](https://www.youtube.com/watch?v=9Fm2biTITC4) | `224494470959` |
 | 2026-11-25 | [IonQ의 양자 중력계의 원리와 DARPA의 전략](posts/2026/2026-11-25-224491867477.md) | ✅ Published | [IonQ의 GRAVMAP — GPS가 사라져도 길을 찾는 양자 기술](https://netcreat.substack.com/p/ionq-gravmap-gps) | `224491867477` |
 | 2026-11-25 | [IonQ 워런트의 진짜 위험과 주주의 몫 (2)](posts/2026/2026-11-25-224491244916.md) | ❌ Missing | — | `224491244916` |
 | 2026-11-24 | [IonQ가 노리는 또 다른 시장](posts/2026/2026-11-24-224490293977.md) | ❌ Missing | — | `224490293977` |
 | 2026-11-23 | [IonQ 워런트의 진짜 위험과 주주의 몫 (1)](posts/2026/2026-11-23-224488652843.md) | ✅ Published | [IonQ 워런트의 진짜 위험과 주주의 몫](https://netcreat.substack.com/p/ionq-fec) | `224488652843` |
-| 2026-11-22 | [IonQ가 커질수록 누가 더 이익을 얻는가?](posts/2026/2026-11-22-224486437455.md) | ✅ Published | [As IonQ Grows, Who Benefits the Most?](https://netcreat.substack.com/p/as-ionq-grows-who-benefits-the-most) | `224486437455` |
+| 2026-11-22 | [IonQ가 커질수록 누가 더 이익을 얻는가?](posts/2026/2026-11-22-224486437455.md) | ✅ Published | [As IonQ Grows, Who Benefits the Most?](https://netcreat.substack.com/p/as-ionq-grows-who-benefits-the-most)<br>[YouTube](https://www.youtube.com/watch?v=VYwvj_ntG_4) | `224486437455` |
 | 2026-11-21 | [AMPERA 심층 분석](posts/2026/2026-11-21-224486354850.md) | ✅ Published | [AMPERA 심층 분석](https://netcreat.substack.com/p/ampera-ionq-2500) | `224486354850` |
 | 2026-11-20 | [IONQ 주가는 왜 10월부터 계속 하락하는가?](posts/2026/2026-11-20-224484932877.md) | ❌ Missing | — | `224484932877` |
 | 2026-11-20 | [(설령)IONQ를 믿어도 IONX는 다르게 접근해야 한다](posts/2026/2026-11-20-224484434423.md) | ❌ Missing | — | `224484434423` |
@@ -157,7 +158,7 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-10-13 | [Elisity 기술 심층 분석 (4) — Zero Trust · Dynamic Policy · EDR Integration · Lateral Movement](posts/2026/2026-10-13-224440063909.md) | ✅ Published | [Elisity Technical Deep Dive (4) — Zero Trust, Dynamic Policy, EDR Integration, and Lateral Movement](https://netcreat.substack.com/p/elisity-technical-deep-dive-4-zero) | `224440063909` |
 | 2026-10-13 | [Elisity 기술 심층 분석 (3) — 네트워크 데이터 수집 · 장치 식별 · AI 기반 분석](posts/2026/2026-10-13-224440028682.md) | ✅ Published | [Elisity Technical Deep Dive (3) — Network Data Collection, Device Identification, and AI-Driven Analysis](https://netcreat.substack.com/p/elisity-technical-deep-dive-3-network-c2b) | `224440028682` |
 | 2026-10-13 | [Elisity 기술 심층 분석 (2) — CCC · Virtual Edge · Virtual Edge Node](posts/2026/2026-10-13-224439993177.md) | ✅ Published | [Elisity Technical Deep Dive (2) — CCC, Virtual Edge, and Virtual Edge Node](https://netcreat.substack.com/p/elisity-technical-deep-dive-2-ccc) | `224439993177` |
-| 2026-10-13 | [Elisity 기술 심층 분석 (1) — Zero Trust와 Microsegmentation의 이해](posts/2026/2026-10-13-224439947359.md) | ✅ Published | [Elisity Technical Deep Dive (1) — Understanding Zero Trust and Microsegmentation](https://netcreat.substack.com/p/elisity-technical-deep-dive-1-understanding) | `224439947359` |
+| 2026-10-13 | [Elisity 기술 심층 분석 (1) — Zero Trust와 Microsegmentation의 이해](posts/2026/2026-10-13-224439947359.md) | ✅ Published | [Elisity Technical Deep Dive (1) — Understanding Zero Trust and Microsegmentation](https://netcreat.substack.com/p/elisity-technical-deep-dive-1-understanding)<br>[YouTube · 시리즈](https://www.youtube.com/watch?v=tRKQAnpHCdk) | `224439947359` |
 | 2026-10-13 | [IonQ는 왜 Elisity에 13억 달러를 베팅했을까?](posts/2026/2026-10-13-224439505882.md) | ✅ Published | [Why Did IonQ Bet $1.3 Billion on Elisity?](https://netcreat.substack.com/p/why-did-ionq-bet-13-billion-on-elisity) | `224439505882` |
 | 2026-10-12 | [AMD의 82억 달러 베팅 — 페이페이 리, World Labs, 그리고 AI가 언어를 넘어 현실 세계로 향하는 이유](posts/2026/2026-10-12-224439327263.md) | ✅ Published | [AMD's $8.2 Billion Bet — Fei-Fei Li, World Labs, and Why AI Is Moving Beyond Language Into the Real World](https://netcreat.substack.com/p/amds-82-billion-bet-fei-fei-li-world) | `224439327263` |
 | 2026-10-11 | [NVIDIA는 어디에 돈을 쓰고 있는가 — 인수·투자로 읽는 Jensen Huang의 다음 전략](posts/2026/2026-10-11-224438278537.md) | ✅ Published | [Where Is NVIDIA Spending Its Money? — Reading Jensen Huang’s Next Strategy Through Acquisitions and Investments](https://netcreat.substack.com/p/where-is-nvidia-spending-its-money) | `224438278537` |
@@ -178,7 +179,7 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-10-06 | [GlobalFoundries는 왜 다시 봐야 하는가 — 미세공정 경쟁에서 내려온 뒤 더 큰 판을 만들고 있는 파운드리](posts/2026/2026-10-06-224433126940.md) | ✅ Published | [Why GlobalFoundries Deserves a Second Look - The Foundry That Left the Leading-Edge Race to Build a Bigger Platform](https://netcreat.substack.com/p/why-globalfoundries-deserves-a-second) | `224433126940` |
 | 2026-10-06 | [IonQ가 안실라 큐비트를 늘리는 이유](posts/2026/2026-10-06-224432740161.md) | ✅ Published | [Why IonQ Uses So Many Ancilla Qubits for Quantum Error Correction](https://netcreat.substack.com/p/why-ionq-uses-so-many-ancilla-qubits) | `224432740161` |
 | 2026-10-04 | [NSA의 국가안보시스템 전환과 새로운 투자 기회](posts/2026/2026-10-04-224431017441.md) | ✅ Published | [NSA’s National Security Systems Transition and the New Investment Opportunities It Could Create](https://netcreat.substack.com/p/nsas-national-security-systems-transition) | `224431017441` |
-| 2026-10-03 | [IonQ는 왜 BB5·BB7·GB8을 함께 사용하는가?](posts/2026/2026-10-03-224430550598.md) | ✅ Published | [Why Does IonQ Use BB5, BB7, and GB8 Together?](https://netcreat.substack.com/p/why-does-ionq-use-bb5-bb7-and-gb8) | `224430550598` |
+| 2026-10-03 | [IonQ는 왜 BB5·BB7·GB8을 함께 사용하는가?](posts/2026/2026-10-03-224430550598.md) | ✅ Published | [Why Does IonQ Use BB5, BB7, and GB8 Together?](https://netcreat.substack.com/p/why-does-ionq-use-bb5-bb7-and-gb8)<br>[YouTube](https://www.youtube.com/watch?v=oz3Dn6aWmJw) | `224430550598` |
 | 2026-10-03 | [Understanding Quantum Technologies 2026 Part 5](posts/2026/2026-10-03-224430148490.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 5](https://netcreat.substack.com/p/understanding-quantum-technologies-5fb) | `224430148490` |
 | 2026-10-02 | [Understanding Quantum Technologies 2026 Part 4](posts/2026/2026-10-02-224429425295.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 4](https://netcreat.substack.com/p/understanding-quantum-technologies-e71) | `224429425295` |
 | 2026-10-02 | [Understanding Quantum Technologies 2026 Part 3](posts/2026/2026-10-02-224429090037.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 3](https://netcreat.substack.com/p/understanding-quantum-technologies-445) | `224429090037` |
@@ -190,11 +191,11 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 | 2026-09-30 | [LITE·COHR·GLW·LPTH·MRVL·AVGO·AAOI](posts/2026/2026-09-30-224426825573.md) | ✅ Published | [LITE, COHR, GLW, LPTH, MRVL, AVGO, and AAOI](https://netcreat.substack.com/p/lite-cohr-glw-lpth-mrvl-avgo-and) | `224426825573` |
 | 2026-09-29 | [중국의 양자 추격, 이제 QPU가 아니라 생태계를 봐야 한다](posts/2026/2026-09-29-224426013000.md) | ✅ Published | [China’s Quantum Catch-Up: It’s Time to Look Beyond the QPU and Focus on the Ecosystem](https://netcreat.substack.com/p/chinas-quantum-catch-up-its-time) | `224426013000` |
 | 2026-09-28 | [Nexus Photonics의 100GHz가 의미하는 것 — Broadcom과 1.6T에서 보이는 새로운 퍼즐](posts/2026/2026-09-28-224425266846.md) | ✅ Published | [What Does Nexus Photonics’ 100 GHz Really Mean?](https://netcreat.substack.com/p/what-does-nexus-photonics-100-ghz) | `224425266846` |
-| 2026-09-27 | [QEC의 논리큐비트와 거리(distance)](posts/2026/2026-09-27-224423875670.md) | ✅ Published | [Logical Qubits and Distance in QEC](https://netcreat.substack.com/p/logical-qubits-and-distance-in-qec) | `224423875670` |
+| 2026-09-27 | [QEC의 논리큐비트와 거리(distance)](posts/2026/2026-09-27-224423875670.md) | ✅ Published | [Logical Qubits and Distance in QEC](https://netcreat.substack.com/p/logical-qubits-and-distance-in-qec)<br>[YouTube](https://www.youtube.com/watch?v=82f2wzD3EG8) | `224423875670` |
 | 2026-09-26 | [30개의 논리 큐비트는 정말 30개의 논리 큐비트일까? — Infleqtion과 Scalable Logical Qubit](posts/2026/2026-09-26-224423086406.md) | ✅ Published | [Are 30 Logical Qubits Really 30 Logical Qubits?](https://netcreat.substack.com/p/are-30-logical-qubits-really-30-logical) | `224423086406` |
 | 2026-09-25 | [IonQ의 또 다른 큰 그림 — Nexus Photonics는 양자산업의 새로운 Pick & Shovel이 될 수 있을까?](posts/2026/2026-09-25-224422396636.md) | ✅ Published | [IonQ’s Bigger Picture](https://netcreat.substack.com/p/ionqs-bigger-picture) | `224422396636` |
-| 2026-09-24 | [IonQ Superion 256, FIU에 판매. 양자 네트워킹에서 컴퓨팅까지 이어지는 새로운 사업 구조](posts/2026/2026-09-24-224422062043.md) | ❌ Missing | — | `224422062043` |
-| 2026-09-24 | [IonQ 소프트 디코딩 논문 완전 해설: 580배 오류 억제부터 논리 큐비트 수명 13.66초까지](posts/2026/2026-09-24-224422011850.md) | ❌ Missing | — | `224422011850` |
+| 2026-09-24 | [IonQ Superion 256, FIU에 판매. 양자 네트워킹에서 컴퓨팅까지 이어지는 새로운 사업 구조](posts/2026/2026-09-24-224422062043.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=BYSMUpyoDjI) | `224422062043` |
+| 2026-09-24 | [IonQ 소프트 디코딩 논문 완전 해설: 580배 오류 억제부터 논리 큐비트 수명 13.66초까지](posts/2026/2026-09-24-224422011850.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=AQEJZLjvzgk) | `224422011850` |
 | 2026-09-24 | [IonQ·NVIDIA·ORNL·EPB — 양자 슈퍼컴퓨팅의 퍼즐이 맞춰지기 시작했다](posts/2026/2026-09-23-224421379356.md) | ✅ Published | [IonQ, NVIDIA, ORNL, and EPB](https://netcreat.substack.com/p/ionq-nvidia-ornl-and-epb) | `224421379356` |
 | 2026-09-23 | [열심히 배워서 남주자 — 커피 한잔 후원 오픈](posts/2026/2026-09-23-224421146774.md) | ✅ Published | [Learn Deeply. Share Freely. — A New Chapter for 4FIRE](https://netcreat.substack.com/p/learn-deeply-share-freely-a-new-chapter) | `224421146774` |
 | 2026-09-23 | [IonQ의 바이오 산업 진출: 단백질 접힘에서 신약개발·제조·IP 확보까지](posts/2026/2026-09-23-224421068841.md) | ❌ Missing | — | `224421068841` |
@@ -204,23 +205,23 @@ Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed m
 
 Total missing: **741**
 
-| Naver date | Naver post | Status | Substack | logNo |
+| Naver date | Naver post | Status | Substack/YouTube | logNo |
 |---|---|---|---|---|
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
-| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | — | `224526316841` |
-| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
-| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
-| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=kewlCm8eGKc) | `224526316841` |
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5TGoL5KjMgU) | `224526276927` |
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=m2UVjQfmNso) | `224526181541` |
+| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Zl5u6ueVngU) | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
 | 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
-| 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | — | `224523942743` |
+| 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=iNfwxcQ4duc) | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | `224523769340` |
 | 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | `224523636256` |
 | 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | `224522479551` |
-| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
-| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
+| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=YlvG5o23SOM) | `224521576254` |
+| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5UW9eJQDp0w) | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |
@@ -285,8 +286,8 @@ Total missing: **741**
 | 2026-10-14 | [코닝을 유리회사로만 보면 놓치는 것 — 반도체 원재료부터 Glass Core·GlassBridge까지](posts/2026/2026-10-14-224441507057.md) | ❌ Missing | — | `224441507057` |
 | 2026-10-13 | [IonQ, Elisity 인수에 관한 8-K 공지](posts/2026/2026-10-13-224440626371.md) | ❌ Missing | — | `224440626371` |
 | 2026-10-08 | [GlobalFoundries Investor Day 2026 — 광학·전력·양자·IP를 선택한 파운드리](posts/2026/2026-10-08-224435624365.md) | ❌ Missing | — | `224435624365` |
-| 2026-09-24 | [IonQ Superion 256, FIU에 판매. 양자 네트워킹에서 컴퓨팅까지 이어지는 새로운 사업 구조](posts/2026/2026-09-24-224422062043.md) | ❌ Missing | — | `224422062043` |
-| 2026-09-24 | [IonQ 소프트 디코딩 논문 완전 해설: 580배 오류 억제부터 논리 큐비트 수명 13.66초까지](posts/2026/2026-09-24-224422011850.md) | ❌ Missing | — | `224422011850` |
+| 2026-09-24 | [IonQ Superion 256, FIU에 판매. 양자 네트워킹에서 컴퓨팅까지 이어지는 새로운 사업 구조](posts/2026/2026-09-24-224422062043.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=BYSMUpyoDjI) | `224422062043` |
+| 2026-09-24 | [IonQ 소프트 디코딩 논문 완전 해설: 580배 오류 억제부터 논리 큐비트 수명 13.66초까지](posts/2026/2026-09-24-224422011850.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=AQEJZLjvzgk) | `224422011850` |
 | 2026-09-23 | [IonQ의 바이오 산업 진출: 단백질 접힘에서 신약개발·제조·IP 확보까지](posts/2026/2026-09-23-224421068841.md) | ❌ Missing | — | `224421068841` |
 | 2026-09-23 | [주식 투자는 절대평가가 아닌 상대평가다](posts/2026/2026-09-23-224420579441.md) | ❌ Missing | — | `224420579441` |
 | 2026-09-22 | [인텔 CEO 립부 탄의 양자컴퓨팅 투자 전략](posts/2026/2026-09-22-224420297839.md) | ❌ Missing | — | `224420297839` |
@@ -314,7 +315,7 @@ Total missing: **741**
 | 2026-08-29 | [Arizona에서 Maryland로 이동한 미국 Quantum Internet의 중심축, 그리고 IonQ](posts/2026/2026-08-29-224394095339.md) | ❌ Missing | — | `224394095339` |
 | 2026-08-28 | [파도에 흔들리지 않는 투자법](posts/2026/2026-08-28-224392869865.md) | ❌ Missing | — | `224392869865` |
 | 2026-08-27 | [RRP는 바닥났고 TGA는 가득 찼다 — 미국 유동성은 어디로 가는가](posts/2026/2026-08-27-224392514969.md) | ❌ Missing | — | `224392514969` |
-| 2026-08-27 | [Real-time decoder for a MegaQuOp quantum computer using a single CPU 분석](posts/2026/2026-08-27-224392429894.md) | ❌ Missing | — | `224392429894` |
+| 2026-08-27 | [Real-time decoder for a MegaQuOp quantum computer using a single CPU 분석](posts/2026/2026-08-27-224392429894.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=_SEb1Av6Ej8) | `224392429894` |
 | 2026-08-26 | [ARTES 4.0과 IonQ의 기회](posts/2026/2026-08-26-224391330748.md) | ❌ Missing | — | `224391330748` |
 | 2026-08-26 | [다체 얽힘과 DARPA의 MeasQuIT, 그리고 IonQ](posts/2026/2026-08-26-224391224410.md) | ❌ Missing | — | `224391224410` |
 | 2026-08-25 | [IonQ, 이사회에 2명의 새로운 인물을 추가하다](posts/2026/2026-08-25-224390174091.md) | ❌ Missing | — | `224390174091` |
@@ -384,23 +385,23 @@ Total missing: **741**
 | 2026-07-05 | [무한매수보다 더 중요한 것: 수익률이 아니라 버틸 수 있는 구조다](posts/2026/2026-07-05-224336831044.md) | ❌ Missing | — | `224336831044` |
 | 2026-07-01 | [Niccolò de Masi, CEO and Chairman, IonQ \| Leaders Talk](posts/2026/2026-07-01-224333339572.md) | ❌ Missing | — | `224333339572` |
 | 2026-06-30 | [From Trapped Ions to the Quantum Platform : Mihir Bhaskar of IonQ at Quantum.Tech World](posts/2026/2026-06-30-224332191995.md) | ❌ Missing | — | `224332191995` |
-| 2026-06-30 | [GPS, Iridium STL, 그리고 양자센서 기반 PNT의 진화](posts/2026/2026-06-30-224331891240.md) | ❌ Missing | — | `224331891240` |
+| 2026-06-30 | [GPS, Iridium STL, 그리고 양자센서 기반 PNT의 진화](posts/2026/2026-06-30-224331891240.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=KdnFbY-pOo0) | `224331891240` |
 | 2026-06-28 | [“Quantum computing and the journey from novelty to infrastructure”Chris Ballance, Brent Smolinski](posts/2026/2026-06-28-224329877956.md) | ❌ Missing | — | `224329877956` |
 | 2026-06-28 | [IonQ–SkyWater 합병, FTC Second Request로 넘어간 HSR 심사의 의미](posts/2026/2026-06-28-224329687142.md) | ❌ Missing | — | `224329687142` |
-| 2026-06-28 | [Ions in Tweezer Arrays - 이온트랩의 다음 변형인가, 아니면 새로운 난제의 시작인가](posts/2026/2026-06-28-224329521695.md) | ❌ Missing | — | `224329521695` |
+| 2026-06-28 | [Ions in Tweezer Arrays - 이온트랩의 다음 변형인가, 아니면 새로운 난제의 시작인가](posts/2026/2026-06-28-224329521695.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=69IWh9RhEA4) | `224329521695` |
 | 2026-06-27 | [IonQ 주가 약세, Quantinuum 강세, SkyWater 인수 구조의 관계 분석](posts/2026/2026-06-27-224329052176.md) | ❌ Missing | — | `224329052176` |
 | 2026-06-26 | [AI 디플레이션과 소비 붕괴의 충돌](posts/2026/2026-06-26-224328002461.md) | ❌ Missing | — | `224328002461` |
 | 2026-06-25 | [미 연방정부의 행정명령에 이은 에너지부 Quantum Genesis Initiative 발표](posts/2026/2026-06-25-224327383419.md) | ❌ Missing | — | `224327383419` |
-| 2026-06-25 | [AI 인프라 병목, 메모리 3사 다음에 준비해야 할 기술과 기업](posts/2026/2026-06-25-224327133028.md) | ❌ Missing | — | `224327133028` |
+| 2026-06-25 | [AI 인프라 병목, 메모리 3사 다음에 준비해야 할 기술과 기업](posts/2026/2026-06-25-224327133028.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=I0KwwMFbKs8)<br>[YouTube KO](https://www.youtube.com/watch?v=X6RhGcqy4tE) | `224327133028` |
 | 2026-06-24 | [IonQ의 SkyWater 인수 효과](posts/2026/2026-06-24-224325121420.md) | ❌ Missing | — | `224325121420` |
 | 2026-06-23 | [트럼프의 양자 행정명령 전격 분석: 미국은 왜 지금 양자컴퓨팅과 PQC를 밀어붙이는가](posts/2026/2026-06-23-224324949868.md) | ❌ Missing | — | `224324949868` |
 | 2026-06-22 | [IonQ 2026 주주총회가 말해주는 것](posts/2026/2026-06-22-224323915644.md) | ❌ Missing | — | `224323915644` |
 | 2026-06-21 | [IonQ, Photonic Interconnect 3단계 달성(4월 14일 뉴스)](posts/2026/2026-06-21-224322430563.md) | ❌ Missing | — | `224322430563` |
-| 2026-06-21 | [이번 GHZ 논문의 진짜 의미 - Bell Pair를 넘어, Multi-node Quantum Network를 향한 첫걸음](posts/2026/2026-06-21-224322143459.md) | ❌ Missing | — | `224322143459` |
+| 2026-06-21 | [이번 GHZ 논문의 진짜 의미 - Bell Pair를 넘어, Multi-node Quantum Network를 향한 첫걸음](posts/2026/2026-06-21-224322143459.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=1l60MeowKUg)<br>[YouTube KO](https://www.youtube.com/watch?v=JvR-1f-hEvA) | `224322143459` |
 | 2026-06-19 | [로데오 투자법](posts/2026/2026-06-19-224320946434.md) | ❌ Missing | — | `224320946434` |
 | 2026-06-19 | [Kipu Quantum CEO의 IonQ 방문, 그리고 우리가 놓치고 있던 질문](posts/2026/2026-06-19-224320907083.md) | ❌ Missing | — | `224320907083` |
 | 2026-06-19 | [세계화의 시대는 끝났는가 — 싸게 만드는 시대에서 살아남는 시대로](posts/2026/2026-06-19-224320570220.md) | ❌ Missing | — | `224320570220` |
-| 2026-06-18 | [Quantinuum vs IonQ, 무엇을 보고 있는가?](posts/2026/2026-06-18-224320021259.md) | ❌ Missing | — | `224320021259` |
+| 2026-06-18 | [Quantinuum vs IonQ, 무엇을 보고 있는가?](posts/2026/2026-06-18-224320021259.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=eszN_pV_gaU)<br>[YouTube KO](https://www.youtube.com/watch?v=ntwfsKWvQfg) | `224320021259` |
 | 2026-06-18 | [Clavis XG Multiplex: 양자보안의 진짜 승부처는 ‘새 광섬유’가 아니라 ‘기존 광섬유’다](posts/2026/2026-06-18-224319941841.md) | ❌ Missing | — | `224319941841` |
 | 2026-06-16 | [제2의 애플을 찾는 사람들, 그리고 아무도 이야기하지 않는 것 - 엉덩이 투자법](posts/2026/2026-06-16-224317988096.md) | ❌ Missing | — | `224317988096` |
 | 2026-06-15 | [수포자도 이해하는 미분과 적분 투자법](posts/2026/2026-06-15-224316951830.md) | ❌ Missing | — | `224316951830` |
@@ -408,20 +409,20 @@ Total missing: **741**
 | 2026-06-11 | [IQM SPAC 상장 초읽기](posts/2026/2026-06-11-224313321681.md) | ❌ Missing | — | `224313321681` |
 | 2026-06-11 | [IonQ, Horizon Quantum 통해 아일랜드에 첫 상업용 판매](posts/2026/2026-06-11-224313246682.md) | ❌ Missing | — | `224313246682` |
 | 2026-06-11 | [매매일지를 관리하는 장기투자](posts/2026/2026-06-11-224313193474.md) | ❌ Missing | — | `224313193474` |
-| 2026-06-09 | [IonQ와 QC Ware의 QNN 논문 분석](posts/2026/2026-06-09-224310832603.md) | ❌ Missing | — | `224310832603` |
-| 2026-06-08 | [삼겹살, 소주, 그리고 AI 제국의 설계도](posts/2026/2026-06-08-224309860819.md) | ❌ Missing | — | `224309860819` |
+| 2026-06-09 | [IonQ와 QC Ware의 QNN 논문 분석](posts/2026/2026-06-09-224310832603.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=P35mrYYBQ9s) | `224310832603` |
+| 2026-06-08 | [삼겹살, 소주, 그리고 AI 제국의 설계도](posts/2026/2026-06-08-224309860819.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5BJmDzNXE1s) | `224309860819` |
 | 2026-06-06 | [헤비메탈](posts/2026/2026-06-06-224307633884.md) | ❌ Missing | — | `224307633884` |
-| 2026-06-06 | [IonQ의 Breakeven qLDPC 논문 분석 — Walking Cat 설계도가 현실이 되기 시작했다](posts/2026/2026-06-06-224307592421.md) | ❌ Missing | — | `224307592421` |
-| 2026-06-04 | [ARPANET에서 Quantum Internet까지 — 우리는 지금 또 하나의 1969년을 보고 있는 것일까?](posts/2026/2026-06-04-224306129720.md) | ❌ Missing | — | `224306129720` |
-| 2026-06-04 | [Majorana 2는 기술 돌파구인가, 플랫폼 전략의 명분인가](posts/2026/2026-06-04-224305825086.md) | ❌ Missing | — | `224305825086` |
-| 2026-06-01 | [Quantinuum IPO — 정말 FTQC의 승자인가, 아니면 가장 비싼 콜옵션인가?](posts/2026/2026-06-01-224302649449.md) | ❌ Missing | — | `224302649449` |
-| 2026-05-29 | [IBM은 왜 100억 달러를 베팅했는가 — 양자컴퓨터 산업화의 시작](posts/2026/2026-05-29-224300213615.md) | ❌ Missing | — | `224300213615` |
-| 2026-05-29 | [유럽 시장을 절대 간과해서는 안 되는 이유 (5) — 유럽은 왜 Quantum-safe Infrastructure에 집착하는가](posts/2026/2026-05-29-224299677673.md) | ❌ Missing | — | `224299677673` |
-| 2026-05-29 | [유럽 시장을 절대 간과해서는 안 되는 이유 (4) — 유럽은 왜 Optical Networking에 집착하는가](posts/2026/2026-05-29-224299669349.md) | ❌ Missing | — | `224299669349` |
-| 2026-05-28 | [SkyWater의 Advanced Packaging 전략 분석](posts/2026/2026-05-28-224298965156.md) | ❌ Missing | — | `224298965156` |
-| 2026-05-28 | [유럽 시장을 절대 간과해서는 안 되는 이유 (3) — 미국과 유럽의 차이](posts/2026/2026-05-28-224298264332.md) | ❌ Missing | — | `224298264332` |
-| 2026-05-27 | [유럽 시장을 절대 간과해서는 안 되는 이유 (2) — 국가별 전략](posts/2026/2026-05-27-224298220473.md) | ❌ Missing | — | `224298220473` |
-| 2026-05-27 | [유럽 시장을 절대 간과해서는 안 되는 이유 (1) — 유럽의 우주·양자·AI 주권 전략](posts/2026/2026-05-27-224297955197.md) | ❌ Missing | — | `224297955197` |
+| 2026-06-06 | [IonQ의 Breakeven qLDPC 논문 분석 — Walking Cat 설계도가 현실이 되기 시작했다](posts/2026/2026-06-06-224307592421.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=cFDtT-8jqxY) | `224307592421` |
+| 2026-06-04 | [ARPANET에서 Quantum Internet까지 — 우리는 지금 또 하나의 1969년을 보고 있는 것일까?](posts/2026/2026-06-04-224306129720.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=hU50H8WOTsU) | `224306129720` |
+| 2026-06-04 | [Majorana 2는 기술 돌파구인가, 플랫폼 전략의 명분인가](posts/2026/2026-06-04-224305825086.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=CrgRRi_bhf0) | `224305825086` |
+| 2026-06-01 | [Quantinuum IPO — 정말 FTQC의 승자인가, 아니면 가장 비싼 콜옵션인가?](posts/2026/2026-06-01-224302649449.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=4qBc_I2iAzE) | `224302649449` |
+| 2026-05-29 | [IBM은 왜 100억 달러를 베팅했는가 — 양자컴퓨터 산업화의 시작](posts/2026/2026-05-29-224300213615.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=UFHhHTBVWmo) | `224300213615` |
+| 2026-05-29 | [유럽 시장을 절대 간과해서는 안 되는 이유 (5) — 유럽은 왜 Quantum-safe Infrastructure에 집착하는가](posts/2026/2026-05-29-224299677673.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=i7bDJrXJYMw) | `224299677673` |
+| 2026-05-29 | [유럽 시장을 절대 간과해서는 안 되는 이유 (4) — 유럽은 왜 Optical Networking에 집착하는가](posts/2026/2026-05-29-224299669349.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=L_tsKK0sj0Q) | `224299669349` |
+| 2026-05-28 | [SkyWater의 Advanced Packaging 전략 분석](posts/2026/2026-05-28-224298965156.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Q7btG-AdIPA) | `224298965156` |
+| 2026-05-28 | [유럽 시장을 절대 간과해서는 안 되는 이유 (3) — 미국과 유럽의 차이](posts/2026/2026-05-28-224298264332.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=6nRBluKgpn0) | `224298264332` |
+| 2026-05-27 | [유럽 시장을 절대 간과해서는 안 되는 이유 (2) — 국가별 전략](posts/2026/2026-05-27-224298220473.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mJXPwVnOUts) | `224298220473` |
+| 2026-05-27 | [유럽 시장을 절대 간과해서는 안 되는 이유 (1) — 유럽의 우주·양자·AI 주권 전략](posts/2026/2026-05-27-224297955197.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=FcCBqHe4QUo) | `224297955197` |
 | 2026-05-26 | [Satellogic(SATL) — 단순 위성 이미지 회사가 아니라, 국가의 ‘눈’을 만들어주는 회사](posts/2026/2026-05-26-224297055830.md) | ❌ Missing | — | `224297055830` |
 | 2026-05-24 | [투자 심리 분석 (3) - 난 -90%도 버텼다](posts/2026/2026-05-24-224295060675.md) | ❌ Missing | — | `224295060675` |
 | 2026-05-23 | [투자 심리 분석 (2) - 사람들은 왜 평단을 자랑하는가](posts/2026/2026-05-23-224294568562.md) | ❌ Missing | — | `224294568562` |
@@ -433,26 +434,26 @@ Total missing: **741**
 | 2026-05-22 | [나의 투자 전략 2](posts/2026/2026-05-22-224293446945.md) | ❌ Missing | — | `224293446945` |
 | 2026-05-22 | [오픈카톡방 공유합니다.](posts/2026/2026-05-22-224293239804.md) | ❌ Missing | — | `224293239804` |
 | 2026-05-21 | [미국 상무부, 양자 업체에 $20억 지원 발표](posts/2026/2026-05-21-224292911344.md) | ❌ Missing | — | `224292911344` |
-| 2026-05-21 | [When I find myself in times of trouble.](posts/2026/2026-05-21-224292357515.md) | ❌ Missing | — | `224292357515` |
+| 2026-05-21 | [When I find myself in times of trouble.](posts/2026/2026-05-21-224292357515.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=41Sjem8a60w) | `224292357515` |
 | 2026-05-21 | [IonQ 26Q1 13F 업데이트](posts/2026/2026-05-21-224292091899.md) | ❌ Missing | — | `224292091899` |
-| 2026-05-21 | [Cerebras Systems 투자 분석GPU 중심 AI 인프라 구조를 뒤집으려는 wafer-scale 아키텍처 회사 (ENG SUB)](posts/2026/2026-05-21-224292088324.md) | ❌ Missing | — | `224292088324` |
-| 2026-05-20 | [13F로 들여다 본 IonQ에 대한 기관 투자자의 입장 26Q1 (ENG SUB)](posts/2026/2026-05-20-224291829759.md) | ❌ Missing | — | `224291829759` |
+| 2026-05-21 | [Cerebras Systems 투자 분석GPU 중심 AI 인프라 구조를 뒤집으려는 wafer-scale 아키텍처 회사 (ENG SUB)](posts/2026/2026-05-21-224292088324.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=WdpptKYzMLU) | `224292088324` |
+| 2026-05-20 | [13F로 들여다 본 IonQ에 대한 기관 투자자의 입장 26Q1 (ENG SUB)](posts/2026/2026-05-20-224291829759.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=YwWHnFiQttA) | `224291829759` |
 | 2026-05-20 | [13F로 들여다 본 IonQ에 대한 기관 투자자의 입장 26Q1](posts/2026/2026-05-20-224291699329.md) | ❌ Missing | — | `224291699329` |
-| 2026-05-20 | [Nokia Bell Labs가 바라보는 AI-native Autonomous Network의 미래 (ENG SUB)](posts/2026/2026-05-20-224291366321.md) | ❌ Missing | — | `224291366321` |
-| 2026-05-20 | [AI 이후, 양자컴퓨터는 무엇을 바꾸고 있는가— IonQ & Kipu 단백질 접힘 논문이 말해주는 진짜 변화 (ENG SUB)](posts/2026/2026-05-20-224291212182.md) | ❌ Missing | — | `224291212182` |
+| 2026-05-20 | [Nokia Bell Labs가 바라보는 AI-native Autonomous Network의 미래 (ENG SUB)](posts/2026/2026-05-20-224291366321.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=NFK_fXL8IP4) | `224291366321` |
+| 2026-05-20 | [AI 이후, 양자컴퓨터는 무엇을 바꾸고 있는가— IonQ & Kipu 단백질 접힘 논문이 말해주는 진짜 변화 (ENG SUB)](posts/2026/2026-05-20-224291212182.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=v-rfbYJntcY) | `224291212182` |
 | 2026-05-20 | [Cerebras Systems 투자 분석GPU 중심 AI 인프라 구조를 뒤집으려는 wafer-scale 아키텍처 회사](posts/2026/2026-05-20-224291128780.md) | ❌ Missing | — | `224291128780` |
-| 2026-05-20 | [Harvard Cleanroom에서 시작된 변화 — IonQ는 왜 Photonics와 Foundry 방향으로 움직이는가 (ENG SUB)](posts/2026/2026-05-20-224291015454.md) | ❌ Missing | — | `224291015454` |
-| 2026-05-19 | [왜 양자 네트워크는 ‘편광’과 싸워야 하는가, PMF-SNSPD가 등장한 진짜 이유 (ENG SUB)](posts/2026/2026-05-19-224290687812.md) | ❌ Missing | — | `224290687812` |
+| 2026-05-20 | [Harvard Cleanroom에서 시작된 변화 — IonQ는 왜 Photonics와 Foundry 방향으로 움직이는가 (ENG SUB)](posts/2026/2026-05-20-224291015454.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=HgIw1F2-0M0) | `224291015454` |
+| 2026-05-19 | [왜 양자 네트워크는 ‘편광’과 싸워야 하는가, PMF-SNSPD가 등장한 진짜 이유 (ENG SUB)](posts/2026/2026-05-19-224290687812.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=GeD2-1C1XKU) | `224290687812` |
 | 2026-05-19 | [왜 양자 네트워크는 ‘편광’과 싸워야 하는가, PMF-SNSPD가 등장한 진짜 이유](posts/2026/2026-05-19-224290658332.md) | ❌ Missing | — | `224290658332` |
-| 2026-05-19 | [왜 광은 2nm까지 못줄일까? - IonQ가 Skywaters가 필요한 이유 (ENG SUB)](posts/2026/2026-05-19-224290421134.md) | ❌ Missing | — | `224290421134` |
+| 2026-05-19 | [왜 광은 2nm까지 못줄일까? - IonQ가 Skywaters가 필요한 이유 (ENG SUB)](posts/2026/2026-05-19-224290421134.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=L8nCDuYx4dI) | `224290421134` |
 | 2026-05-19 | [왜 광은 2nm까지 못줄일까? - IonQ가 Skywaters가 필요한 이유](posts/2026/2026-05-19-224290392918.md) | ❌ Missing | — | `224290392918` |
-| 2026-05-18 | [IonQ + Kipu의 세 갈래 전략: Protein Folding, Portfolio Optimization, 그리고 Feature Selection (ENG SUB)](posts/2026/2026-05-18-224288821590.md) | ❌ Missing | — | `224288821590` |
-| 2026-05-17 | [IonQ, 양자컴퓨터로 단백질 구조 예측의 한계 돌파 (ENG SUB)](posts/2026/2026-05-17-224288393273.md) | ❌ Missing | — | `224288393273` |
-| 2026-05-17 | [위성과 양자통신이 만나다: SAR 위성에서 QKD까지 (ENG SUB)](posts/2026/2026-05-17-224288391936.md) | ❌ Missing | — | `224288391936` |
-| 2026-05-17 | [Oxford Ionics QPU 아키텍처: 구성요소별 정밀 기술 요약 (ENG SUB)](posts/2026/2026-05-17-224288145776.md) | ❌ Missing | — | `224288145776` |
-| 2026-05-17 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가 (ENG SUB)](posts/2026/2026-05-17-224288002901.md) | ❌ Missing | — | `224288002901` |
-| 2026-05-17 | [IonQ, 이온과 얽힌 광자를 C-Band로 변환하는 저노이즈 얽힘 보존 특허 출원 (ENG SUB)](posts/2026/2026-05-17-224287989683.md) | ❌ Missing | — | `224287989683` |
-| 2026-05-17 | [단백질 접힘, AI, 그리고 양자컴퓨팅이 바꾸는 의약의 미래 (ENG SUB)](posts/2026/2026-05-17-224287988926.md) | ❌ Missing | — | `224287988926` |
+| 2026-05-18 | [IonQ + Kipu의 세 갈래 전략: Protein Folding, Portfolio Optimization, 그리고 Feature Selection (ENG SUB)](posts/2026/2026-05-18-224288821590.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=EQb0enMJutY) | `224288821590` |
+| 2026-05-17 | [IonQ, 양자컴퓨터로 단백질 구조 예측의 한계 돌파 (ENG SUB)](posts/2026/2026-05-17-224288393273.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=VMV7Bog9lQc) | `224288393273` |
+| 2026-05-17 | [위성과 양자통신이 만나다: SAR 위성에서 QKD까지 (ENG SUB)](posts/2026/2026-05-17-224288391936.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jxVS-i_dxAY) | `224288391936` |
+| 2026-05-17 | [Oxford Ionics QPU 아키텍처: 구성요소별 정밀 기술 요약 (ENG SUB)](posts/2026/2026-05-17-224288145776.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=U3J36NWnzZU) | `224288145776` |
+| 2026-05-17 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가 (ENG SUB)](posts/2026/2026-05-17-224288002901.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=GTMIhWLk7y4) | `224288002901` |
+| 2026-05-17 | [IonQ, 이온과 얽힌 광자를 C-Band로 변환하는 저노이즈 얽힘 보존 특허 출원 (ENG SUB)](posts/2026/2026-05-17-224287989683.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=9F0O6yMsA-Y) | `224287989683` |
+| 2026-05-17 | [단백질 접힘, AI, 그리고 양자컴퓨팅이 바꾸는 의약의 미래 (ENG SUB)](posts/2026/2026-05-17-224287988926.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=erBjoTIILTY) | `224287988926` |
 | 2026-05-17 | [4Fire - 유튜브 채널 오픈](posts/2026/2026-05-17-224287981914.md) | ❌ Missing | — | `224287981914` |
 | 2026-05-16 | [나의 투자 전략 1](posts/2026/2026-05-16-224287222478.md) | ❌ Missing | — | `224287222478` |
 | 2026-05-16 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가](posts/2026/2026-05-16-224287195923.md) | ❌ Missing | — | `224287195923` |
@@ -628,12 +629,12 @@ Total missing: **741**
 | 2025-12-16 | [NVIDIA의 치밀한 전략 (1) - NVLink Fusion이 왜 필요해졌나?](posts/2025/2025-12-16-224112164519.md) | ❌ Missing | — | `224112164519` |
 | 2025-12-15 | [Sandia 연구소, 가시광·GHz 대역 공진형 음향-광(acousto-optic) 위상 변조기 개발](posts/2025/2025-12-15-224110927792.md) | ❌ Missing | — | `224110927792` |
 | 2025-12-14 | [광통신, 과연 DSP는 필요 없나?](posts/2025/2025-12-14-224109307704.md) | ❌ Missing | — | `224109307704` |
-| 2025-12-13 | [속도 빠른 초전도체 vs 충실도 높은 이온트랩 논쟁 종결](posts/2025/2025-12-13-224108710434.md) | ❌ Missing | — | `224108710434` |
+| 2025-12-13 | [속도 빠른 초전도체 vs 충실도 높은 이온트랩 논쟁 종결](posts/2025/2025-12-13-224108710434.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=uj8YLI1s4Uc) | `224108710434` |
 | 2025-12-12 | [분산형 QPU 아키텍처 - IonQ 코인 채굴 기법 응용?](posts/2025/2025-12-12-224107783700.md) | ❌ Missing | — | `224107783700` |
 | 2025-12-12 | [우주 기반 ISR의 시장 분석 및 기회](posts/2025/2025-12-12-224107319989.md) | ❌ Missing | — | `224107319989` |
 | 2025-12-11 | [Q-CTRL, Fire Opal로 D-Wave 시대의 종지부를 찍다.](posts/2025/2025-12-11-224106199547.md) | ❌ Missing | — | `224106199547` |
 | 2025-12-11 | [Q-CTRL 솔루션 소개](posts/2025/2025-12-11-224106016521.md) | ❌ Missing | — | `224106016521` |
-| 2025-12-09 | [Beam search decoder for quantum LDPC codes](posts/2025/2025-12-09-224104049196.md) | ❌ Missing | — | `224104049196` |
+| 2025-12-09 | [Beam search decoder for quantum LDPC codes](posts/2025/2025-12-09-224104049196.md) | ❌ Missing | [YouTube · 관련 영상](https://www.youtube.com/watch?v=_--HHluq3WA) | `224104049196` |
 | 2025-12-09 | [Code와 Decoder의 관계](posts/2025/2025-12-09-224104034733.md) | ❌ Missing | — | `224104034733` |
 | 2025-12-08 | [IonQ, 슬로바키아 최초의 국가 양자 통신 네트워크 구축으로 EU 내 입지 확대](posts/2025/2025-12-08-224102755171.md) | ❌ Missing | — | `224102755171` |
 | 2025-12-07 | [POET (2) - 광학 인터포저](posts/2025/2025-12-07-224101220091.md) | ❌ Missing | — | `224101220091` |
@@ -652,13 +653,13 @@ Total missing: **741**
 | 2025-12-02 | [IonQ, Recursive Clifford noise reduction 발표](posts/2025/2025-12-02-224095587691.md) | ❌ Missing | — | `224095587691` |
 | 2025-12-01 | [IonQ, CCRM과 전략적 파트너십 발표](posts/2025/2025-12-01-224094757259.md) | ❌ Missing | — | `224094757259` |
 | 2025-12-01 | [AI, 과연 거품인가? (1) - NVIDIA가 다시 왕좌를 노리는 방법](posts/2025/2025-12-01-224094700882.md) | ❌ Missing | — | `224094700882` |
-| 2025-11-30 | [비트코인의 취약점과 Q-Day에 대한 대비](posts/2025/2025-11-30-224093293020.md) | ❌ Missing | — | `224093293020` |
+| 2025-11-30 | [비트코인의 취약점과 Q-Day에 대한 대비](posts/2025/2025-11-30-224093293020.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=iRvKsonMr5Y) | `224093293020` |
 | 2025-11-30 | [일본, 약 4천억 엔(약 26억 달러) 규모의 양자·AI·핵융합 예산 투입](posts/2025/2025-11-30-224092974187.md) | ❌ Missing | — | `224092974187` |
 | 2025-11-30 | [Sydney Team Blocks Noise in Chip-Scale Lasers](posts/2025/2025-11-30-224092922542.md) | ❌ Missing | — | `224092922542` |
 | 2025-11-30 | [Diamond Defects, Now in Pairs, Reveal Hidden Fluctuations in the Quantum World](posts/2025/2025-11-30-224092887505.md) | ❌ Missing | — | `224092887505` |
 | 2025-11-29 | [Artificial Analysis State of AI - Q3 2025](posts/2025/2025-11-29-224092255252.md) | ❌ Missing | — | `224092255252` |
 | 2025-11-28 | [IBM, AI·양자 벤처에 전략적 투자 강화](posts/2025/2025-11-28-224091664455.md) | ❌ Missing | — | `224091664455` |
-| 2025-11-28 | [비트코인에서 사용하는 암호화 기술의 원리](posts/2025/2025-11-28-224091381043.md) | ❌ Missing | — | `224091381043` |
+| 2025-11-28 | [비트코인에서 사용하는 암호화 기술의 원리](posts/2025/2025-11-28-224091381043.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Tu9w6kH0ZOg) | `224091381043` |
 | 2025-11-25 | [Genesis Mission 행정명령(2025.11.24)](posts/2025/2025-11-25-224087986368.md) | ❌ Missing | — | `224087986368` |
 | 2025-11-25 | [IonQ, Heven AeroTech와 전략적 파트너십](posts/2025/2025-11-25-224087763143.md) | ❌ Missing | — | `224087763143` |
 | 2025-11-24 | [Havard-QuEra팀의 임계오류율 아래로 오류율을 낮추는 데 성공](posts/2025/2025-11-24-224086694169.md) | ❌ Missing | — | `224086694169` |
@@ -928,8 +929,8 @@ Total missing: **741**
 | 2025-07-07 | [메타안정상태, 누구냐 넌?](posts/2025/2025-07-07-223924908015.md) | ❌ Missing | — | `223924908015` |
 | 2025-07-06 | [2025년 7월 6일](posts/2025/2025-07-06-223923616661.md) | ❌ Missing | — | `223923616661` |
 | 2025-07-06 | [노동의 시대는 끝났다, 당신은 준비됐는가?](posts/2025/2025-07-06-223923543728.md) | ❌ Missing | — | `223923543728` |
-| 2025-07-05 | [이온트랩과 큐비트 (2) - 포토닉 인터커넥트의 개발 현황과 과제](posts/2025/2025-07-05-223922874802.md) | ❌ Missing | — | `223922874802` |
-| 2025-07-05 | [이온트랩과 큐비트 (1) - 원자의 구성](posts/2025/2025-07-05-223922572470.md) | ❌ Missing | — | `223922572470` |
+| 2025-07-05 | [이온트랩과 큐비트 (2) - 포토닉 인터커넥트의 개발 현황과 과제](posts/2025/2025-07-05-223922874802.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=_t7yvb0K_N4)<br>[YouTube KO](https://www.youtube.com/watch?v=mD3U6eP0KoM) | `223922874802` |
+| 2025-07-05 | [이온트랩과 큐비트 (1) - 원자의 구성](posts/2025/2025-07-05-223922572470.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=4wPvl63vW9s)<br>[YouTube KO](https://www.youtube.com/watch?v=3j2mB1tn1XA) | `223922572470` |
 | 2025-07-02 | [AI 혁명의 연료, 데이터의 모든 것](posts/2025/2025-07-02-223918571918.md) | ❌ Missing | — | `223918571918` |
 | 2025-07-01 | [아이온큐의 기업 인수는 어느 정도의 가치일까?](posts/2025/2025-07-01-223917282051.md) | ❌ Missing | — | `223917282051` |
 | 2025-06-29 | [선도적 양자 시뮬레이션을 통한 중성미자 없는 이중 베타 붕괴(0⁢ν⁢β⁢β) 연구](posts/2025/2025-06-29-223915783441.md) | ❌ Missing | — | `223915783441` |
@@ -952,35 +953,41 @@ Total missing: **741**
 
 _Not calculated because the public sitemap fetch failed._
 
+## YouTube videos without a confirmed Naver post
+
+- [Quantum City](https://www.youtube.com/watch?v=UOj0U4eFZgM)
+- [Shake shack Burger in NY.](https://www.youtube.com/watch?v=r7JKNexvccU)
+- [PQC(양자내성암호)의 완성 — 표준화, 수학적 증명, 그리고 시장의 미래](https://www.youtube.com/watch?v=xJeqviajoSA)
+
 ## Full Naver archive
 
 <details>
 <summary>Show all 885 Naver posts</summary>
 
-| Naver date | Naver post | Status | Substack | logNo |
+| Naver date | Naver post | Status | Substack/YouTube | logNo |
 |---|---|---|---|---|
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
-| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | — | `224526316841` |
-| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | — | `224526276927` |
-| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | — | `224526181541` |
-| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | — | `224525363793` |
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=kewlCm8eGKc) | `224526316841` |
+| 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5TGoL5KjMgU) | `224526276927` |
+| 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=m2UVjQfmNso) | `224526181541` |
+| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Zl5u6ueVngU) | `224525363793` |
 | 2026-12-21 | [AI가 NVIDIA의 CUDA 해자를 무너뜨릴 수 있을까? — OpenAI와 Etched가 보여준 가능성](posts/2026/2026-12-21-224525314537.md) | ❌ Missing | — | `224525314537` |
 | 2026-12-21 | [Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?](posts/2026/2026-12-21-224524860589.md) | ❌ Missing | — | `224524860589` |
-| 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | — | `224523942743` |
+| 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=iNfwxcQ4duc) | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | `224523769340` |
 | 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | `224523636256` |
 | 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | `224522479551` |
-| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | — | `224521576254` |
-| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | — | `224519958953` |
+| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=YlvG5o23SOM) | `224521576254` |
+| 2026-12-17 | [피지컬 AI (1) — 로봇이 전선을 놓쳤다. 그다음은?](posts/2026/2026-12-17-224519958953.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5UW9eJQDp0w) | `224519958953` |
 | 2026-12-16 | [하이츠가 아이온큐 주가의 등락폭을 줄일 수 있을까?](posts/2026/2026-12-16-224519334882.md) | ❌ Missing | — | `224519334882` |
 | 2026-12-16 | [아이온큐는 왜 인도 C-DAC에 이어 IISc와 손잡았을까?](posts/2026/2026-12-16-224519299272.md) | ❌ Missing | — | `224519299272` |
-| 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz) | `224518759365` |
-| 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ✅ Published | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat) | `224517648610` |
+| 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz)<br>[YouTube](https://www.youtube.com/watch?v=W6RltVnKYAU) | `224518759365` |
+| 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ✅ Published | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat)<br>[YouTube](https://www.youtube.com/watch?v=i95v2oJIbac) | `224517648610` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | `224516546193` |
 | 2026-12-14 | [아제르바이잔은 왜 아이온큐와 손을 잡았나?](posts/2026/2026-12-14-224516196989.md) | ❌ Missing | — | `224516196989` |
-| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97) | `224515955541` |
+| 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97)<br>[YouTube](https://www.youtube.com/watch?v=Ed9Jz-fWiqs) | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | `224514638547` |
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
@@ -1026,12 +1033,12 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-11-28 | [AI와 양자컴퓨팅이 발전할수록 강해지는 기업 – Synopsys(SNPS) 재분석](posts/2026/2026-11-28-224495834704.md) | ✅ Published | [AI와 양자컴퓨팅이 발전할수록 강해지는 기업, 시놉시스(SNPS)](https://netcreat.substack.com/p/ai-snps) | `224495834704` |
 | 2026-11-27 | [지금 SpaceX(SPCX)에 투자한다면?](posts/2026/2026-11-27-224494994126.md) | ❌ Missing | — | `224494994126` |
 | 2026-11-27 | [IonQ는 왜 IDEMIA와 손잡았나?](posts/2026/2026-11-27-224494897401.md) | ✅ Published | [IonQ는 왜 IDEMIA와 손잡았나?](https://netcreat.substack.com/p/ionq-idemia) | `224494897401` |
-| 2026-11-27 | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](posts/2026/2026-11-27-224494470959.md) | ✅ Published | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](https://netcreat.substack.com/p/ai) | `224494470959` |
+| 2026-11-27 | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](posts/2026/2026-11-27-224494470959.md) | ✅ Published | [AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까?](https://netcreat.substack.com/p/ai)<br>[YouTube](https://www.youtube.com/watch?v=9Fm2biTITC4) | `224494470959` |
 | 2026-11-25 | [IonQ의 양자 중력계의 원리와 DARPA의 전략](posts/2026/2026-11-25-224491867477.md) | ✅ Published | [IonQ의 GRAVMAP — GPS가 사라져도 길을 찾는 양자 기술](https://netcreat.substack.com/p/ionq-gravmap-gps) | `224491867477` |
 | 2026-11-25 | [IonQ 워런트의 진짜 위험과 주주의 몫 (2)](posts/2026/2026-11-25-224491244916.md) | ❌ Missing | — | `224491244916` |
 | 2026-11-24 | [IonQ가 노리는 또 다른 시장](posts/2026/2026-11-24-224490293977.md) | ❌ Missing | — | `224490293977` |
 | 2026-11-23 | [IonQ 워런트의 진짜 위험과 주주의 몫 (1)](posts/2026/2026-11-23-224488652843.md) | ✅ Published | [IonQ 워런트의 진짜 위험과 주주의 몫](https://netcreat.substack.com/p/ionq-fec) | `224488652843` |
-| 2026-11-22 | [IonQ가 커질수록 누가 더 이익을 얻는가?](posts/2026/2026-11-22-224486437455.md) | ✅ Published | [As IonQ Grows, Who Benefits the Most?](https://netcreat.substack.com/p/as-ionq-grows-who-benefits-the-most) | `224486437455` |
+| 2026-11-22 | [IonQ가 커질수록 누가 더 이익을 얻는가?](posts/2026/2026-11-22-224486437455.md) | ✅ Published | [As IonQ Grows, Who Benefits the Most?](https://netcreat.substack.com/p/as-ionq-grows-who-benefits-the-most)<br>[YouTube](https://www.youtube.com/watch?v=VYwvj_ntG_4) | `224486437455` |
 | 2026-11-21 | [AMPERA 심층 분석](posts/2026/2026-11-21-224486354850.md) | ✅ Published | [AMPERA 심층 분석](https://netcreat.substack.com/p/ampera-ionq-2500) | `224486354850` |
 | 2026-11-20 | [IONQ 주가는 왜 10월부터 계속 하락하는가?](posts/2026/2026-11-20-224484932877.md) | ❌ Missing | — | `224484932877` |
 | 2026-11-20 | [(설령)IONQ를 믿어도 IONX는 다르게 접근해야 한다](posts/2026/2026-11-20-224484434423.md) | ❌ Missing | — | `224484434423` |
@@ -1099,7 +1106,7 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-10-13 | [Elisity 기술 심층 분석 (4) — Zero Trust · Dynamic Policy · EDR Integration · Lateral Movement](posts/2026/2026-10-13-224440063909.md) | ✅ Published | [Elisity Technical Deep Dive (4) — Zero Trust, Dynamic Policy, EDR Integration, and Lateral Movement](https://netcreat.substack.com/p/elisity-technical-deep-dive-4-zero) | `224440063909` |
 | 2026-10-13 | [Elisity 기술 심층 분석 (3) — 네트워크 데이터 수집 · 장치 식별 · AI 기반 분석](posts/2026/2026-10-13-224440028682.md) | ✅ Published | [Elisity Technical Deep Dive (3) — Network Data Collection, Device Identification, and AI-Driven Analysis](https://netcreat.substack.com/p/elisity-technical-deep-dive-3-network-c2b) | `224440028682` |
 | 2026-10-13 | [Elisity 기술 심층 분석 (2) — CCC · Virtual Edge · Virtual Edge Node](posts/2026/2026-10-13-224439993177.md) | ✅ Published | [Elisity Technical Deep Dive (2) — CCC, Virtual Edge, and Virtual Edge Node](https://netcreat.substack.com/p/elisity-technical-deep-dive-2-ccc) | `224439993177` |
-| 2026-10-13 | [Elisity 기술 심층 분석 (1) — Zero Trust와 Microsegmentation의 이해](posts/2026/2026-10-13-224439947359.md) | ✅ Published | [Elisity Technical Deep Dive (1) — Understanding Zero Trust and Microsegmentation](https://netcreat.substack.com/p/elisity-technical-deep-dive-1-understanding) | `224439947359` |
+| 2026-10-13 | [Elisity 기술 심층 분석 (1) — Zero Trust와 Microsegmentation의 이해](posts/2026/2026-10-13-224439947359.md) | ✅ Published | [Elisity Technical Deep Dive (1) — Understanding Zero Trust and Microsegmentation](https://netcreat.substack.com/p/elisity-technical-deep-dive-1-understanding)<br>[YouTube · 시리즈](https://www.youtube.com/watch?v=tRKQAnpHCdk) | `224439947359` |
 | 2026-10-13 | [IonQ는 왜 Elisity에 13억 달러를 베팅했을까?](posts/2026/2026-10-13-224439505882.md) | ✅ Published | [Why Did IonQ Bet $1.3 Billion on Elisity?](https://netcreat.substack.com/p/why-did-ionq-bet-13-billion-on-elisity) | `224439505882` |
 | 2026-10-12 | [AMD의 82억 달러 베팅 — 페이페이 리, World Labs, 그리고 AI가 언어를 넘어 현실 세계로 향하는 이유](posts/2026/2026-10-12-224439327263.md) | ✅ Published | [AMD's $8.2 Billion Bet — Fei-Fei Li, World Labs, and Why AI Is Moving Beyond Language Into the Real World](https://netcreat.substack.com/p/amds-82-billion-bet-fei-fei-li-world) | `224439327263` |
 | 2026-10-11 | [NVIDIA는 어디에 돈을 쓰고 있는가 — 인수·투자로 읽는 Jensen Huang의 다음 전략](posts/2026/2026-10-11-224438278537.md) | ✅ Published | [Where Is NVIDIA Spending Its Money? — Reading Jensen Huang’s Next Strategy Through Acquisitions and Investments](https://netcreat.substack.com/p/where-is-nvidia-spending-its-money) | `224438278537` |
@@ -1120,7 +1127,7 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-10-06 | [GlobalFoundries는 왜 다시 봐야 하는가 — 미세공정 경쟁에서 내려온 뒤 더 큰 판을 만들고 있는 파운드리](posts/2026/2026-10-06-224433126940.md) | ✅ Published | [Why GlobalFoundries Deserves a Second Look - The Foundry That Left the Leading-Edge Race to Build a Bigger Platform](https://netcreat.substack.com/p/why-globalfoundries-deserves-a-second) | `224433126940` |
 | 2026-10-06 | [IonQ가 안실라 큐비트를 늘리는 이유](posts/2026/2026-10-06-224432740161.md) | ✅ Published | [Why IonQ Uses So Many Ancilla Qubits for Quantum Error Correction](https://netcreat.substack.com/p/why-ionq-uses-so-many-ancilla-qubits) | `224432740161` |
 | 2026-10-04 | [NSA의 국가안보시스템 전환과 새로운 투자 기회](posts/2026/2026-10-04-224431017441.md) | ✅ Published | [NSA’s National Security Systems Transition and the New Investment Opportunities It Could Create](https://netcreat.substack.com/p/nsas-national-security-systems-transition) | `224431017441` |
-| 2026-10-03 | [IonQ는 왜 BB5·BB7·GB8을 함께 사용하는가?](posts/2026/2026-10-03-224430550598.md) | ✅ Published | [Why Does IonQ Use BB5, BB7, and GB8 Together?](https://netcreat.substack.com/p/why-does-ionq-use-bb5-bb7-and-gb8) | `224430550598` |
+| 2026-10-03 | [IonQ는 왜 BB5·BB7·GB8을 함께 사용하는가?](posts/2026/2026-10-03-224430550598.md) | ✅ Published | [Why Does IonQ Use BB5, BB7, and GB8 Together?](https://netcreat.substack.com/p/why-does-ionq-use-bb5-bb7-and-gb8)<br>[YouTube](https://www.youtube.com/watch?v=oz3Dn6aWmJw) | `224430550598` |
 | 2026-10-03 | [Understanding Quantum Technologies 2026 Part 5](posts/2026/2026-10-03-224430148490.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 5](https://netcreat.substack.com/p/understanding-quantum-technologies-5fb) | `224430148490` |
 | 2026-10-02 | [Understanding Quantum Technologies 2026 Part 4](posts/2026/2026-10-02-224429425295.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 4](https://netcreat.substack.com/p/understanding-quantum-technologies-e71) | `224429425295` |
 | 2026-10-02 | [Understanding Quantum Technologies 2026 Part 3](posts/2026/2026-10-02-224429090037.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 3](https://netcreat.substack.com/p/understanding-quantum-technologies-445) | `224429090037` |
@@ -1132,11 +1139,11 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-09-30 | [LITE·COHR·GLW·LPTH·MRVL·AVGO·AAOI](posts/2026/2026-09-30-224426825573.md) | ✅ Published | [LITE, COHR, GLW, LPTH, MRVL, AVGO, and AAOI](https://netcreat.substack.com/p/lite-cohr-glw-lpth-mrvl-avgo-and) | `224426825573` |
 | 2026-09-29 | [중국의 양자 추격, 이제 QPU가 아니라 생태계를 봐야 한다](posts/2026/2026-09-29-224426013000.md) | ✅ Published | [China’s Quantum Catch-Up: It’s Time to Look Beyond the QPU and Focus on the Ecosystem](https://netcreat.substack.com/p/chinas-quantum-catch-up-its-time) | `224426013000` |
 | 2026-09-28 | [Nexus Photonics의 100GHz가 의미하는 것 — Broadcom과 1.6T에서 보이는 새로운 퍼즐](posts/2026/2026-09-28-224425266846.md) | ✅ Published | [What Does Nexus Photonics’ 100 GHz Really Mean?](https://netcreat.substack.com/p/what-does-nexus-photonics-100-ghz) | `224425266846` |
-| 2026-09-27 | [QEC의 논리큐비트와 거리(distance)](posts/2026/2026-09-27-224423875670.md) | ✅ Published | [Logical Qubits and Distance in QEC](https://netcreat.substack.com/p/logical-qubits-and-distance-in-qec) | `224423875670` |
+| 2026-09-27 | [QEC의 논리큐비트와 거리(distance)](posts/2026/2026-09-27-224423875670.md) | ✅ Published | [Logical Qubits and Distance in QEC](https://netcreat.substack.com/p/logical-qubits-and-distance-in-qec)<br>[YouTube](https://www.youtube.com/watch?v=82f2wzD3EG8) | `224423875670` |
 | 2026-09-26 | [30개의 논리 큐비트는 정말 30개의 논리 큐비트일까? — Infleqtion과 Scalable Logical Qubit](posts/2026/2026-09-26-224423086406.md) | ✅ Published | [Are 30 Logical Qubits Really 30 Logical Qubits?](https://netcreat.substack.com/p/are-30-logical-qubits-really-30-logical) | `224423086406` |
 | 2026-09-25 | [IonQ의 또 다른 큰 그림 — Nexus Photonics는 양자산업의 새로운 Pick & Shovel이 될 수 있을까?](posts/2026/2026-09-25-224422396636.md) | ✅ Published | [IonQ’s Bigger Picture](https://netcreat.substack.com/p/ionqs-bigger-picture) | `224422396636` |
-| 2026-09-24 | [IonQ Superion 256, FIU에 판매. 양자 네트워킹에서 컴퓨팅까지 이어지는 새로운 사업 구조](posts/2026/2026-09-24-224422062043.md) | ❌ Missing | — | `224422062043` |
-| 2026-09-24 | [IonQ 소프트 디코딩 논문 완전 해설: 580배 오류 억제부터 논리 큐비트 수명 13.66초까지](posts/2026/2026-09-24-224422011850.md) | ❌ Missing | — | `224422011850` |
+| 2026-09-24 | [IonQ Superion 256, FIU에 판매. 양자 네트워킹에서 컴퓨팅까지 이어지는 새로운 사업 구조](posts/2026/2026-09-24-224422062043.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=BYSMUpyoDjI) | `224422062043` |
+| 2026-09-24 | [IonQ 소프트 디코딩 논문 완전 해설: 580배 오류 억제부터 논리 큐비트 수명 13.66초까지](posts/2026/2026-09-24-224422011850.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=AQEJZLjvzgk) | `224422011850` |
 | 2026-09-24 | [IonQ·NVIDIA·ORNL·EPB — 양자 슈퍼컴퓨팅의 퍼즐이 맞춰지기 시작했다](posts/2026/2026-09-23-224421379356.md) | ✅ Published | [IonQ, NVIDIA, ORNL, and EPB](https://netcreat.substack.com/p/ionq-nvidia-ornl-and-epb) | `224421379356` |
 | 2026-09-23 | [열심히 배워서 남주자 — 커피 한잔 후원 오픈](posts/2026/2026-09-23-224421146774.md) | ✅ Published | [Learn Deeply. Share Freely. — A New Chapter for 4FIRE](https://netcreat.substack.com/p/learn-deeply-share-freely-a-new-chapter) | `224421146774` |
 | 2026-09-23 | [IonQ의 바이오 산업 진출: 단백질 접힘에서 신약개발·제조·IP 확보까지](posts/2026/2026-09-23-224421068841.md) | ❌ Missing | — | `224421068841` |
@@ -1182,7 +1189,7 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-08-29 | [Arizona에서 Maryland로 이동한 미국 Quantum Internet의 중심축, 그리고 IonQ](posts/2026/2026-08-29-224394095339.md) | ❌ Missing | — | `224394095339` |
 | 2026-08-28 | [파도에 흔들리지 않는 투자법](posts/2026/2026-08-28-224392869865.md) | ❌ Missing | — | `224392869865` |
 | 2026-08-27 | [RRP는 바닥났고 TGA는 가득 찼다 — 미국 유동성은 어디로 가는가](posts/2026/2026-08-27-224392514969.md) | ❌ Missing | — | `224392514969` |
-| 2026-08-27 | [Real-time decoder for a MegaQuOp quantum computer using a single CPU 분석](posts/2026/2026-08-27-224392429894.md) | ❌ Missing | — | `224392429894` |
+| 2026-08-27 | [Real-time decoder for a MegaQuOp quantum computer using a single CPU 분석](posts/2026/2026-08-27-224392429894.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=_SEb1Av6Ej8) | `224392429894` |
 | 2026-08-26 | [ARTES 4.0과 IonQ의 기회](posts/2026/2026-08-26-224391330748.md) | ❌ Missing | — | `224391330748` |
 | 2026-08-26 | [다체 얽힘과 DARPA의 MeasQuIT, 그리고 IonQ](posts/2026/2026-08-26-224391224410.md) | ❌ Missing | — | `224391224410` |
 | 2026-08-25 | [IonQ, 이사회에 2명의 새로운 인물을 추가하다](posts/2026/2026-08-25-224390174091.md) | ❌ Missing | — | `224390174091` |
@@ -1251,7 +1258,7 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-07-20 | [Perrseus 프로그램 개요 요약](posts/2026/2026-07-20-224351619458.md) | ❌ Missing | — | `224351619458` |
 | 2026-07-19 | [SSC와 NSSL Phase 3: 미국이 국가안보 우주발사 체계를 어떻게 재편하고 있는가](posts/2026/2026-07-19-224351092273.md) | ❌ Missing | — | `224351092273` |
 | 2026-07-16 | [NIWC 공고가 보여주는 미국의 양자시대 방어 전략](posts/2026/2026-07-16-224348735829.md) | ❌ Missing | — | `224348735829` |
-| 2026-07-16 | [DC-QNet: 미국이 구축 중인 도시 규모 양자 네트워크 테스트베드](posts/2026/2026-07-16-224347939720.md) | ✅ Published | [DC-QNet: The City-Scale Quantum Network Testbed the U.S. Is Building](https://netcreat.substack.com/p/dc-qnet-the-city-scale-quantum-network) | `224347939720` |
+| 2026-07-16 | [DC-QNet: 미국이 구축 중인 도시 규모 양자 네트워크 테스트베드](posts/2026/2026-07-16-224347939720.md) | ✅ Published | [DC-QNet: The City-Scale Quantum Network Testbed the U.S. Is Building](https://netcreat.substack.com/p/dc-qnet-the-city-scale-quantum-network)<br>[YouTube](https://www.youtube.com/watch?v=JdjTbRxcXdg) | `224347939720` |
 | 2026-07-12 | [Lightsynq에서 Skyloom·Capella Space까지, IonQ가 모으는 양자네트워크의 퍼즐](posts/2026/2026-07-12-224344213340.md) | ✅ Published | [From Lightsynq to Skyloom–Capella Space: IonQ Is Assembling the Quantum Network Puzzle](https://netcreat.substack.com/p/from-lightsynq-to-skyloomcapella) | `224344213340` |
 | 2026-07-11 | [NSF X-Labs의 초기 2가지 공모 오픈](posts/2026/2026-07-11-224343617948.md) | ✅ Published | [The First Two NSF X-Labs Solicitations Are Open](https://netcreat.substack.com/p/the-first-two-nsf-x-labs-solicitations) | `224343617948` |
 | 2026-07-11 | [NSF Project Triad의 진정한 의미](posts/2026/2026-07-11-224343478781.md) | ✅ Published | [The Real Meaning of NSF Project Triad](https://netcreat.substack.com/p/the-real-meaning-of-nsf-project-triad) | `224343478781` |
@@ -1261,31 +1268,31 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-07-05 | [무한매수보다 더 중요한 것: 수익률이 아니라 버틸 수 있는 구조다](posts/2026/2026-07-05-224336831044.md) | ❌ Missing | — | `224336831044` |
 | 2026-07-03 | [Officina Stellare와 Skyloom 협력의 구조, 그리고 IonQ 투자자에게 주는 의미](posts/2026/2026-07-03-224335092888.md) | ✅ Published | [The Structure of the Officina Stellare and Skyloom Partnership, and What It Means for IonQ Investors](https://netcreat.substack.com/p/the-structure-of-the-officina-stellare) | `224335092888` |
 | 2026-07-02 | [OCT가 바꾸는 우주 인터넷: 진짜 병목은 속도가 아니라 “서로를 찾는 시간”이다](posts/2026/2026-07-02-224334316305.md) | ✅ Published | [How OCT Is Changing the Space Internet](https://netcreat.substack.com/p/how-oct-is-changing-the-space-internet) | `224334316305` |
-| 2026-07-02 | [Aalyria 투자심층리서치 보고서- 우주 네트워크의 컨트롤 플레인을 노리는 기업](posts/2026/2026-07-02-224333838201.md) | ✅ Published | [Aalyria In-Depth Investment Research Report](https://netcreat.substack.com/p/aalyria-in-depth-investment-research) | `224333838201` |
+| 2026-07-02 | [Aalyria 투자심층리서치 보고서- 우주 네트워크의 컨트롤 플레인을 노리는 기업](posts/2026/2026-07-02-224333838201.md) | ✅ Published | [Aalyria In-Depth Investment Research Report](https://netcreat.substack.com/p/aalyria-in-depth-investment-research)<br>[YouTube](https://www.youtube.com/watch?v=RDAvV2p8RQ8) | `224333838201` |
 | 2026-07-01 | [Niccolò de Masi, CEO and Chairman, IonQ \| Leaders Talk](posts/2026/2026-07-01-224333339572.md) | ❌ Missing | — | `224333339572` |
-| 2026-07-01 | [Starlink Mini Laser 이후의 진짜 질문](posts/2026/2026-07-01-224333303480.md) | ✅ Published | [The Real Question After the Starlink Mini Laser](https://netcreat.substack.com/p/the-real-question-after-the-starlink) | `224333303480` |
+| 2026-07-01 | [Starlink Mini Laser 이후의 진짜 질문](posts/2026/2026-07-01-224333303480.md) | ✅ Published | [The Real Question After the Starlink Mini Laser](https://netcreat.substack.com/p/the-real-question-after-the-starlink)<br>[YouTube](https://www.youtube.com/watch?v=oTzDt2krfuQ) | `224333303480` |
 | 2026-07-01 | [Archer Materials와 IonQ의 전략적 계약](posts/2026/2026-07-01-224332800385.md) | ✅ Published | [Archer Materials and IonQ](https://netcreat.substack.com/p/archer-materials-and-ionq) | `224332800385` |
 | 2026-06-30 | [From Trapped Ions to the Quantum Platform : Mihir Bhaskar of IonQ at Quantum.Tech World](posts/2026/2026-06-30-224332191995.md) | ❌ Missing | — | `224332191995` |
-| 2026-06-30 | [GPS, Iridium STL, 그리고 양자센서 기반 PNT의 진화](posts/2026/2026-06-30-224331891240.md) | ❌ Missing | — | `224331891240` |
-| 2026-06-30 | [로켓랩의 이리듐 인수와 스타링크형 우주 백본 경쟁](posts/2026/2026-06-30-224331503477.md) | ✅ Published | [Rocket Lab’s Iridium Acquisition and the Race to Build a Starlink-Style Space Backbone](https://netcreat.substack.com/p/rocket-labs-iridium-acquisition-and) | `224331503477` |
+| 2026-06-30 | [GPS, Iridium STL, 그리고 양자센서 기반 PNT의 진화](posts/2026/2026-06-30-224331891240.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=KdnFbY-pOo0) | `224331891240` |
+| 2026-06-30 | [로켓랩의 이리듐 인수와 스타링크형 우주 백본 경쟁](posts/2026/2026-06-30-224331503477.md) | ✅ Published | [Rocket Lab’s Iridium Acquisition and the Race to Build a Starlink-Style Space Backbone](https://netcreat.substack.com/p/rocket-labs-iridium-acquisition-and)<br>[YouTube](https://www.youtube.com/watch?v=ttVV_d2oxZU) | `224331503477` |
 | 2026-06-29 | [서드파티 위성이 Starlink Mini Laser를 통해 우주 백본에 연결되는 의미](posts/2026/2026-06-29-224331049999.md) | ✅ Published | [What It Means When Third-Party Satellites Connect to the Space Backbone Through Starlink Mini Laser](https://netcreat.substack.com/p/what-it-means-when-third-party-satellites) | `224331049999` |
 | 2026-06-29 | [DoW 2027년 예산 편성내역과 골든돔](posts/2026/2026-06-29-224330776557.md) | ✅ Published | [The FY2027 Department of War Budget, Golden Dome, and the Companies Positioned to Benefit](https://netcreat.substack.com/p/the-fy2027-department-of-war-budget) | `224330776557` |
 | 2026-06-28 | [“Quantum computing and the journey from novelty to infrastructure”Chris Ballance, Brent Smolinski](posts/2026/2026-06-28-224329877956.md) | ❌ Missing | — | `224329877956` |
 | 2026-06-28 | [IonQ–SkyWater 합병, FTC Second Request로 넘어간 HSR 심사의 의미](posts/2026/2026-06-28-224329687142.md) | ❌ Missing | — | `224329687142` |
-| 2026-06-28 | [Ions in Tweezer Arrays - 이온트랩의 다음 변형인가, 아니면 새로운 난제의 시작인가](posts/2026/2026-06-28-224329521695.md) | ❌ Missing | — | `224329521695` |
+| 2026-06-28 | [Ions in Tweezer Arrays - 이온트랩의 다음 변형인가, 아니면 새로운 난제의 시작인가](posts/2026/2026-06-28-224329521695.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=69IWh9RhEA4) | `224329521695` |
 | 2026-06-27 | [IonQ 주가 약세, Quantinuum 강세, SkyWater 인수 구조의 관계 분석](posts/2026/2026-06-27-224329052176.md) | ❌ Missing | — | `224329052176` |
 | 2026-06-26 | [AI 디플레이션과 소비 붕괴의 충돌](posts/2026/2026-06-26-224328002461.md) | ❌ Missing | — | `224328002461` |
 | 2026-06-25 | [미 연방정부의 행정명령에 이은 에너지부 Quantum Genesis Initiative 발표](posts/2026/2026-06-25-224327383419.md) | ❌ Missing | — | `224327383419` |
-| 2026-06-25 | [AI 인프라 병목, 메모리 3사 다음에 준비해야 할 기술과 기업](posts/2026/2026-06-25-224327133028.md) | ❌ Missing | — | `224327133028` |
+| 2026-06-25 | [AI 인프라 병목, 메모리 3사 다음에 준비해야 할 기술과 기업](posts/2026/2026-06-25-224327133028.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=I0KwwMFbKs8)<br>[YouTube KO](https://www.youtube.com/watch?v=X6RhGcqy4tE) | `224327133028` |
 | 2026-06-24 | [IonQ의 SkyWater 인수 효과](posts/2026/2026-06-24-224325121420.md) | ❌ Missing | — | `224325121420` |
 | 2026-06-23 | [트럼프의 양자 행정명령 전격 분석: 미국은 왜 지금 양자컴퓨팅과 PQC를 밀어붙이는가](posts/2026/2026-06-23-224324949868.md) | ❌ Missing | — | `224324949868` |
 | 2026-06-22 | [IonQ 2026 주주총회가 말해주는 것](posts/2026/2026-06-22-224323915644.md) | ❌ Missing | — | `224323915644` |
 | 2026-06-21 | [IonQ, Photonic Interconnect 3단계 달성(4월 14일 뉴스)](posts/2026/2026-06-21-224322430563.md) | ❌ Missing | — | `224322430563` |
-| 2026-06-21 | [이번 GHZ 논문의 진짜 의미 - Bell Pair를 넘어, Multi-node Quantum Network를 향한 첫걸음](posts/2026/2026-06-21-224322143459.md) | ❌ Missing | — | `224322143459` |
+| 2026-06-21 | [이번 GHZ 논문의 진짜 의미 - Bell Pair를 넘어, Multi-node Quantum Network를 향한 첫걸음](posts/2026/2026-06-21-224322143459.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=1l60MeowKUg)<br>[YouTube KO](https://www.youtube.com/watch?v=JvR-1f-hEvA) | `224322143459` |
 | 2026-06-19 | [로데오 투자법](posts/2026/2026-06-19-224320946434.md) | ❌ Missing | — | `224320946434` |
 | 2026-06-19 | [Kipu Quantum CEO의 IonQ 방문, 그리고 우리가 놓치고 있던 질문](posts/2026/2026-06-19-224320907083.md) | ❌ Missing | — | `224320907083` |
 | 2026-06-19 | [세계화의 시대는 끝났는가 — 싸게 만드는 시대에서 살아남는 시대로](posts/2026/2026-06-19-224320570220.md) | ❌ Missing | — | `224320570220` |
-| 2026-06-18 | [Quantinuum vs IonQ, 무엇을 보고 있는가?](posts/2026/2026-06-18-224320021259.md) | ❌ Missing | — | `224320021259` |
+| 2026-06-18 | [Quantinuum vs IonQ, 무엇을 보고 있는가?](posts/2026/2026-06-18-224320021259.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=eszN_pV_gaU)<br>[YouTube KO](https://www.youtube.com/watch?v=ntwfsKWvQfg) | `224320021259` |
 | 2026-06-18 | [Clavis XG Multiplex: 양자보안의 진짜 승부처는 ‘새 광섬유’가 아니라 ‘기존 광섬유’다](posts/2026/2026-06-18-224319941841.md) | ❌ Missing | — | `224319941841` |
 | 2026-06-16 | [제2의 애플을 찾는 사람들, 그리고 아무도 이야기하지 않는 것 - 엉덩이 투자법](posts/2026/2026-06-16-224317988096.md) | ❌ Missing | — | `224317988096` |
 | 2026-06-15 | [수포자도 이해하는 미분과 적분 투자법](posts/2026/2026-06-15-224316951830.md) | ❌ Missing | — | `224316951830` |
@@ -1293,22 +1300,22 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-06-11 | [IQM SPAC 상장 초읽기](posts/2026/2026-06-11-224313321681.md) | ❌ Missing | — | `224313321681` |
 | 2026-06-11 | [IonQ, Horizon Quantum 통해 아일랜드에 첫 상업용 판매](posts/2026/2026-06-11-224313246682.md) | ❌ Missing | — | `224313246682` |
 | 2026-06-11 | [매매일지를 관리하는 장기투자](posts/2026/2026-06-11-224313193474.md) | ❌ Missing | — | `224313193474` |
-| 2026-06-09 | [IonQ와 QC Ware의 QNN 논문 분석](posts/2026/2026-06-09-224310832603.md) | ❌ Missing | — | `224310832603` |
-| 2026-06-08 | [삼겹살, 소주, 그리고 AI 제국의 설계도](posts/2026/2026-06-08-224309860819.md) | ❌ Missing | — | `224309860819` |
+| 2026-06-09 | [IonQ와 QC Ware의 QNN 논문 분석](posts/2026/2026-06-09-224310832603.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=P35mrYYBQ9s) | `224310832603` |
+| 2026-06-08 | [삼겹살, 소주, 그리고 AI 제국의 설계도](posts/2026/2026-06-08-224309860819.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5BJmDzNXE1s) | `224309860819` |
 | 2026-06-06 | [헤비메탈](posts/2026/2026-06-06-224307633884.md) | ❌ Missing | — | `224307633884` |
-| 2026-06-06 | [IonQ의 Breakeven qLDPC 논문 분석 — Walking Cat 설계도가 현실이 되기 시작했다](posts/2026/2026-06-06-224307592421.md) | ❌ Missing | — | `224307592421` |
-| 2026-06-04 | [ARPANET에서 Quantum Internet까지 — 우리는 지금 또 하나의 1969년을 보고 있는 것일까?](posts/2026/2026-06-04-224306129720.md) | ❌ Missing | — | `224306129720` |
-| 2026-06-04 | [Majorana 2는 기술 돌파구인가, 플랫폼 전략의 명분인가](posts/2026/2026-06-04-224305825086.md) | ❌ Missing | — | `224305825086` |
-| 2026-06-01 | [Quantinuum IPO — 정말 FTQC의 승자인가, 아니면 가장 비싼 콜옵션인가?](posts/2026/2026-06-01-224302649449.md) | ❌ Missing | — | `224302649449` |
-| 2026-05-29 | [IBM은 왜 100억 달러를 베팅했는가 — 양자컴퓨터 산업화의 시작](posts/2026/2026-05-29-224300213615.md) | ❌ Missing | — | `224300213615` |
-| 2026-05-29 | [유럽 시장을 절대 간과해서는 안 되는 이유 (5) — 유럽은 왜 Quantum-safe Infrastructure에 집착하는가](posts/2026/2026-05-29-224299677673.md) | ❌ Missing | — | `224299677673` |
-| 2026-05-29 | [유럽 시장을 절대 간과해서는 안 되는 이유 (4) — 유럽은 왜 Optical Networking에 집착하는가](posts/2026/2026-05-29-224299669349.md) | ❌ Missing | — | `224299669349` |
-| 2026-05-28 | [SkyWater의 Advanced Packaging 전략 분석](posts/2026/2026-05-28-224298965156.md) | ❌ Missing | — | `224298965156` |
-| 2026-05-28 | [유럽 시장을 절대 간과해서는 안 되는 이유 (3) — 미국과 유럽의 차이](posts/2026/2026-05-28-224298264332.md) | ❌ Missing | — | `224298264332` |
-| 2026-05-27 | [유럽 시장을 절대 간과해서는 안 되는 이유 (2) — 국가별 전략](posts/2026/2026-05-27-224298220473.md) | ❌ Missing | — | `224298220473` |
-| 2026-05-27 | [유럽 시장을 절대 간과해서는 안 되는 이유 (1) — 유럽의 우주·양자·AI 주권 전략](posts/2026/2026-05-27-224297955197.md) | ❌ Missing | — | `224297955197` |
+| 2026-06-06 | [IonQ의 Breakeven qLDPC 논문 분석 — Walking Cat 설계도가 현실이 되기 시작했다](posts/2026/2026-06-06-224307592421.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=cFDtT-8jqxY) | `224307592421` |
+| 2026-06-04 | [ARPANET에서 Quantum Internet까지 — 우리는 지금 또 하나의 1969년을 보고 있는 것일까?](posts/2026/2026-06-04-224306129720.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=hU50H8WOTsU) | `224306129720` |
+| 2026-06-04 | [Majorana 2는 기술 돌파구인가, 플랫폼 전략의 명분인가](posts/2026/2026-06-04-224305825086.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=CrgRRi_bhf0) | `224305825086` |
+| 2026-06-01 | [Quantinuum IPO — 정말 FTQC의 승자인가, 아니면 가장 비싼 콜옵션인가?](posts/2026/2026-06-01-224302649449.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=4qBc_I2iAzE) | `224302649449` |
+| 2026-05-29 | [IBM은 왜 100억 달러를 베팅했는가 — 양자컴퓨터 산업화의 시작](posts/2026/2026-05-29-224300213615.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=UFHhHTBVWmo) | `224300213615` |
+| 2026-05-29 | [유럽 시장을 절대 간과해서는 안 되는 이유 (5) — 유럽은 왜 Quantum-safe Infrastructure에 집착하는가](posts/2026/2026-05-29-224299677673.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=i7bDJrXJYMw) | `224299677673` |
+| 2026-05-29 | [유럽 시장을 절대 간과해서는 안 되는 이유 (4) — 유럽은 왜 Optical Networking에 집착하는가](posts/2026/2026-05-29-224299669349.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=L_tsKK0sj0Q) | `224299669349` |
+| 2026-05-28 | [SkyWater의 Advanced Packaging 전략 분석](posts/2026/2026-05-28-224298965156.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Q7btG-AdIPA) | `224298965156` |
+| 2026-05-28 | [유럽 시장을 절대 간과해서는 안 되는 이유 (3) — 미국과 유럽의 차이](posts/2026/2026-05-28-224298264332.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=6nRBluKgpn0) | `224298264332` |
+| 2026-05-27 | [유럽 시장을 절대 간과해서는 안 되는 이유 (2) — 국가별 전략](posts/2026/2026-05-27-224298220473.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mJXPwVnOUts) | `224298220473` |
+| 2026-05-27 | [유럽 시장을 절대 간과해서는 안 되는 이유 (1) — 유럽의 우주·양자·AI 주권 전략](posts/2026/2026-05-27-224297955197.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=FcCBqHe4QUo) | `224297955197` |
 | 2026-05-26 | [Satellogic(SATL) — 단순 위성 이미지 회사가 아니라, 국가의 ‘눈’을 만들어주는 회사](posts/2026/2026-05-26-224297055830.md) | ❌ Missing | — | `224297055830` |
-| 2026-05-25 | [IonQ는 왜 갑자기 PQC를 이야기하기 시작했을까?](posts/2026/2026-05-25-224296206770.md) | ✅ Published | [Why Did IonQ Suddenly Start Talking About PQC?](https://netcreat.substack.com/p/why-did-ionq-suddenly-start-talking) | `224296206770` |
+| 2026-05-25 | [IonQ는 왜 갑자기 PQC를 이야기하기 시작했을까?](posts/2026/2026-05-25-224296206770.md) | ✅ Published | [Why Did IonQ Suddenly Start Talking About PQC?](https://netcreat.substack.com/p/why-did-ionq-suddenly-start-talking)<br>[YouTube](https://www.youtube.com/watch?v=3oEbx63r0vQ) | `224296206770` |
 | 2026-05-24 | [투자 심리 분석 (3) - 난 -90%도 버텼다](posts/2026/2026-05-24-224295060675.md) | ❌ Missing | — | `224295060675` |
 | 2026-05-23 | [투자 심리 분석 (2) - 사람들은 왜 평단을 자랑하는가](posts/2026/2026-05-23-224294568562.md) | ❌ Missing | — | `224294568562` |
 | 2026-05-23 | [SpaceX S-1 분석 — 우주기업을 넘어 AI·통신 인프라 제국으로 (4)](posts/2026/2026-05-23-224294400533.md) | ❌ Missing | — | `224294400533` |
@@ -1319,26 +1326,26 @@ _Not calculated because the public sitemap fetch failed._
 | 2026-05-22 | [나의 투자 전략 2](posts/2026/2026-05-22-224293446945.md) | ❌ Missing | — | `224293446945` |
 | 2026-05-22 | [오픈카톡방 공유합니다.](posts/2026/2026-05-22-224293239804.md) | ❌ Missing | — | `224293239804` |
 | 2026-05-21 | [미국 상무부, 양자 업체에 $20억 지원 발표](posts/2026/2026-05-21-224292911344.md) | ❌ Missing | — | `224292911344` |
-| 2026-05-21 | [When I find myself in times of trouble.](posts/2026/2026-05-21-224292357515.md) | ❌ Missing | — | `224292357515` |
+| 2026-05-21 | [When I find myself in times of trouble.](posts/2026/2026-05-21-224292357515.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=41Sjem8a60w) | `224292357515` |
 | 2026-05-21 | [IonQ 26Q1 13F 업데이트](posts/2026/2026-05-21-224292091899.md) | ❌ Missing | — | `224292091899` |
-| 2026-05-21 | [Cerebras Systems 투자 분석GPU 중심 AI 인프라 구조를 뒤집으려는 wafer-scale 아키텍처 회사 (ENG SUB)](posts/2026/2026-05-21-224292088324.md) | ❌ Missing | — | `224292088324` |
-| 2026-05-20 | [13F로 들여다 본 IonQ에 대한 기관 투자자의 입장 26Q1 (ENG SUB)](posts/2026/2026-05-20-224291829759.md) | ❌ Missing | — | `224291829759` |
+| 2026-05-21 | [Cerebras Systems 투자 분석GPU 중심 AI 인프라 구조를 뒤집으려는 wafer-scale 아키텍처 회사 (ENG SUB)](posts/2026/2026-05-21-224292088324.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=WdpptKYzMLU) | `224292088324` |
+| 2026-05-20 | [13F로 들여다 본 IonQ에 대한 기관 투자자의 입장 26Q1 (ENG SUB)](posts/2026/2026-05-20-224291829759.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=YwWHnFiQttA) | `224291829759` |
 | 2026-05-20 | [13F로 들여다 본 IonQ에 대한 기관 투자자의 입장 26Q1](posts/2026/2026-05-20-224291699329.md) | ❌ Missing | — | `224291699329` |
-| 2026-05-20 | [Nokia Bell Labs가 바라보는 AI-native Autonomous Network의 미래 (ENG SUB)](posts/2026/2026-05-20-224291366321.md) | ❌ Missing | — | `224291366321` |
-| 2026-05-20 | [AI 이후, 양자컴퓨터는 무엇을 바꾸고 있는가— IonQ & Kipu 단백질 접힘 논문이 말해주는 진짜 변화 (ENG SUB)](posts/2026/2026-05-20-224291212182.md) | ❌ Missing | — | `224291212182` |
+| 2026-05-20 | [Nokia Bell Labs가 바라보는 AI-native Autonomous Network의 미래 (ENG SUB)](posts/2026/2026-05-20-224291366321.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=NFK_fXL8IP4) | `224291366321` |
+| 2026-05-20 | [AI 이후, 양자컴퓨터는 무엇을 바꾸고 있는가— IonQ & Kipu 단백질 접힘 논문이 말해주는 진짜 변화 (ENG SUB)](posts/2026/2026-05-20-224291212182.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=v-rfbYJntcY) | `224291212182` |
 | 2026-05-20 | [Cerebras Systems 투자 분석GPU 중심 AI 인프라 구조를 뒤집으려는 wafer-scale 아키텍처 회사](posts/2026/2026-05-20-224291128780.md) | ❌ Missing | — | `224291128780` |
-| 2026-05-20 | [Harvard Cleanroom에서 시작된 변화 — IonQ는 왜 Photonics와 Foundry 방향으로 움직이는가 (ENG SUB)](posts/2026/2026-05-20-224291015454.md) | ❌ Missing | — | `224291015454` |
-| 2026-05-19 | [왜 양자 네트워크는 ‘편광’과 싸워야 하는가, PMF-SNSPD가 등장한 진짜 이유 (ENG SUB)](posts/2026/2026-05-19-224290687812.md) | ❌ Missing | — | `224290687812` |
+| 2026-05-20 | [Harvard Cleanroom에서 시작된 변화 — IonQ는 왜 Photonics와 Foundry 방향으로 움직이는가 (ENG SUB)](posts/2026/2026-05-20-224291015454.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=HgIw1F2-0M0) | `224291015454` |
+| 2026-05-19 | [왜 양자 네트워크는 ‘편광’과 싸워야 하는가, PMF-SNSPD가 등장한 진짜 이유 (ENG SUB)](posts/2026/2026-05-19-224290687812.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=GeD2-1C1XKU) | `224290687812` |
 | 2026-05-19 | [왜 양자 네트워크는 ‘편광’과 싸워야 하는가, PMF-SNSPD가 등장한 진짜 이유](posts/2026/2026-05-19-224290658332.md) | ❌ Missing | — | `224290658332` |
-| 2026-05-19 | [왜 광은 2nm까지 못줄일까? - IonQ가 Skywaters가 필요한 이유 (ENG SUB)](posts/2026/2026-05-19-224290421134.md) | ❌ Missing | — | `224290421134` |
+| 2026-05-19 | [왜 광은 2nm까지 못줄일까? - IonQ가 Skywaters가 필요한 이유 (ENG SUB)](posts/2026/2026-05-19-224290421134.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=L8nCDuYx4dI) | `224290421134` |
 | 2026-05-19 | [왜 광은 2nm까지 못줄일까? - IonQ가 Skywaters가 필요한 이유](posts/2026/2026-05-19-224290392918.md) | ❌ Missing | — | `224290392918` |
-| 2026-05-18 | [IonQ + Kipu의 세 갈래 전략: Protein Folding, Portfolio Optimization, 그리고 Feature Selection (ENG SUB)](posts/2026/2026-05-18-224288821590.md) | ❌ Missing | — | `224288821590` |
-| 2026-05-17 | [IonQ, 양자컴퓨터로 단백질 구조 예측의 한계 돌파 (ENG SUB)](posts/2026/2026-05-17-224288393273.md) | ❌ Missing | — | `224288393273` |
-| 2026-05-17 | [위성과 양자통신이 만나다: SAR 위성에서 QKD까지 (ENG SUB)](posts/2026/2026-05-17-224288391936.md) | ❌ Missing | — | `224288391936` |
-| 2026-05-17 | [Oxford Ionics QPU 아키텍처: 구성요소별 정밀 기술 요약 (ENG SUB)](posts/2026/2026-05-17-224288145776.md) | ❌ Missing | — | `224288145776` |
-| 2026-05-17 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가 (ENG SUB)](posts/2026/2026-05-17-224288002901.md) | ❌ Missing | — | `224288002901` |
-| 2026-05-17 | [IonQ, 이온과 얽힌 광자를 C-Band로 변환하는 저노이즈 얽힘 보존 특허 출원 (ENG SUB)](posts/2026/2026-05-17-224287989683.md) | ❌ Missing | — | `224287989683` |
-| 2026-05-17 | [단백질 접힘, AI, 그리고 양자컴퓨팅이 바꾸는 의약의 미래 (ENG SUB)](posts/2026/2026-05-17-224287988926.md) | ❌ Missing | — | `224287988926` |
+| 2026-05-18 | [IonQ + Kipu의 세 갈래 전략: Protein Folding, Portfolio Optimization, 그리고 Feature Selection (ENG SUB)](posts/2026/2026-05-18-224288821590.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=EQb0enMJutY) | `224288821590` |
+| 2026-05-17 | [IonQ, 양자컴퓨터로 단백질 구조 예측의 한계 돌파 (ENG SUB)](posts/2026/2026-05-17-224288393273.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=VMV7Bog9lQc) | `224288393273` |
+| 2026-05-17 | [위성과 양자통신이 만나다: SAR 위성에서 QKD까지 (ENG SUB)](posts/2026/2026-05-17-224288391936.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jxVS-i_dxAY) | `224288391936` |
+| 2026-05-17 | [Oxford Ionics QPU 아키텍처: 구성요소별 정밀 기술 요약 (ENG SUB)](posts/2026/2026-05-17-224288145776.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=U3J36NWnzZU) | `224288145776` |
+| 2026-05-17 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가 (ENG SUB)](posts/2026/2026-05-17-224288002901.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=GTMIhWLk7y4) | `224288002901` |
+| 2026-05-17 | [IonQ, 이온과 얽힌 광자를 C-Band로 변환하는 저노이즈 얽힘 보존 특허 출원 (ENG SUB)](posts/2026/2026-05-17-224287989683.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=9F0O6yMsA-Y) | `224287989683` |
+| 2026-05-17 | [단백질 접힘, AI, 그리고 양자컴퓨팅이 바꾸는 의약의 미래 (ENG SUB)](posts/2026/2026-05-17-224287988926.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=erBjoTIILTY) | `224287988926` |
 | 2026-05-17 | [4Fire - 유튜브 채널 오픈](posts/2026/2026-05-17-224287981914.md) | ❌ Missing | — | `224287981914` |
 | 2026-05-16 | [나의 투자 전략 1](posts/2026/2026-05-16-224287222478.md) | ❌ Missing | — | `224287222478` |
 | 2026-05-16 | [왜 업계는 QKD보다 PQC 중심으로 움직이는가](posts/2026/2026-05-16-224287195923.md) | ❌ Missing | — | `224287195923` |
@@ -1519,12 +1526,12 @@ _Not calculated because the public sitemap fetch failed._
 | 2025-12-16 | [NVIDIA의 치밀한 전략 (1) - NVLink Fusion이 왜 필요해졌나?](posts/2025/2025-12-16-224112164519.md) | ❌ Missing | — | `224112164519` |
 | 2025-12-15 | [Sandia 연구소, 가시광·GHz 대역 공진형 음향-광(acousto-optic) 위상 변조기 개발](posts/2025/2025-12-15-224110927792.md) | ❌ Missing | — | `224110927792` |
 | 2025-12-14 | [광통신, 과연 DSP는 필요 없나?](posts/2025/2025-12-14-224109307704.md) | ❌ Missing | — | `224109307704` |
-| 2025-12-13 | [속도 빠른 초전도체 vs 충실도 높은 이온트랩 논쟁 종결](posts/2025/2025-12-13-224108710434.md) | ❌ Missing | — | `224108710434` |
+| 2025-12-13 | [속도 빠른 초전도체 vs 충실도 높은 이온트랩 논쟁 종결](posts/2025/2025-12-13-224108710434.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=uj8YLI1s4Uc) | `224108710434` |
 | 2025-12-12 | [분산형 QPU 아키텍처 - IonQ 코인 채굴 기법 응용?](posts/2025/2025-12-12-224107783700.md) | ❌ Missing | — | `224107783700` |
 | 2025-12-12 | [우주 기반 ISR의 시장 분석 및 기회](posts/2025/2025-12-12-224107319989.md) | ❌ Missing | — | `224107319989` |
 | 2025-12-11 | [Q-CTRL, Fire Opal로 D-Wave 시대의 종지부를 찍다.](posts/2025/2025-12-11-224106199547.md) | ❌ Missing | — | `224106199547` |
 | 2025-12-11 | [Q-CTRL 솔루션 소개](posts/2025/2025-12-11-224106016521.md) | ❌ Missing | — | `224106016521` |
-| 2025-12-09 | [Beam search decoder for quantum LDPC codes](posts/2025/2025-12-09-224104049196.md) | ❌ Missing | — | `224104049196` |
+| 2025-12-09 | [Beam search decoder for quantum LDPC codes](posts/2025/2025-12-09-224104049196.md) | ❌ Missing | [YouTube · 관련 영상](https://www.youtube.com/watch?v=_--HHluq3WA) | `224104049196` |
 | 2025-12-09 | [Code와 Decoder의 관계](posts/2025/2025-12-09-224104034733.md) | ❌ Missing | — | `224104034733` |
 | 2025-12-08 | [IonQ, 슬로바키아 최초의 국가 양자 통신 네트워크 구축으로 EU 내 입지 확대](posts/2025/2025-12-08-224102755171.md) | ❌ Missing | — | `224102755171` |
 | 2025-12-07 | [POET (2) - 광학 인터포저](posts/2025/2025-12-07-224101220091.md) | ❌ Missing | — | `224101220091` |
@@ -1543,13 +1550,13 @@ _Not calculated because the public sitemap fetch failed._
 | 2025-12-02 | [IonQ, Recursive Clifford noise reduction 발표](posts/2025/2025-12-02-224095587691.md) | ❌ Missing | — | `224095587691` |
 | 2025-12-01 | [IonQ, CCRM과 전략적 파트너십 발표](posts/2025/2025-12-01-224094757259.md) | ❌ Missing | — | `224094757259` |
 | 2025-12-01 | [AI, 과연 거품인가? (1) - NVIDIA가 다시 왕좌를 노리는 방법](posts/2025/2025-12-01-224094700882.md) | ❌ Missing | — | `224094700882` |
-| 2025-11-30 | [비트코인의 취약점과 Q-Day에 대한 대비](posts/2025/2025-11-30-224093293020.md) | ❌ Missing | — | `224093293020` |
+| 2025-11-30 | [비트코인의 취약점과 Q-Day에 대한 대비](posts/2025/2025-11-30-224093293020.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=iRvKsonMr5Y) | `224093293020` |
 | 2025-11-30 | [일본, 약 4천억 엔(약 26억 달러) 규모의 양자·AI·핵융합 예산 투입](posts/2025/2025-11-30-224092974187.md) | ❌ Missing | — | `224092974187` |
 | 2025-11-30 | [Sydney Team Blocks Noise in Chip-Scale Lasers](posts/2025/2025-11-30-224092922542.md) | ❌ Missing | — | `224092922542` |
 | 2025-11-30 | [Diamond Defects, Now in Pairs, Reveal Hidden Fluctuations in the Quantum World](posts/2025/2025-11-30-224092887505.md) | ❌ Missing | — | `224092887505` |
 | 2025-11-29 | [Artificial Analysis State of AI - Q3 2025](posts/2025/2025-11-29-224092255252.md) | ❌ Missing | — | `224092255252` |
 | 2025-11-28 | [IBM, AI·양자 벤처에 전략적 투자 강화](posts/2025/2025-11-28-224091664455.md) | ❌ Missing | — | `224091664455` |
-| 2025-11-28 | [비트코인에서 사용하는 암호화 기술의 원리](posts/2025/2025-11-28-224091381043.md) | ❌ Missing | — | `224091381043` |
+| 2025-11-28 | [비트코인에서 사용하는 암호화 기술의 원리](posts/2025/2025-11-28-224091381043.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Tu9w6kH0ZOg) | `224091381043` |
 | 2025-11-25 | [Genesis Mission 행정명령(2025.11.24)](posts/2025/2025-11-25-224087986368.md) | ❌ Missing | — | `224087986368` |
 | 2025-11-25 | [IonQ, Heven AeroTech와 전략적 파트너십](posts/2025/2025-11-25-224087763143.md) | ❌ Missing | — | `224087763143` |
 | 2025-11-24 | [Havard-QuEra팀의 임계오류율 아래로 오류율을 낮추는 데 성공](posts/2025/2025-11-24-224086694169.md) | ❌ Missing | — | `224086694169` |
@@ -1824,8 +1831,8 @@ _Not calculated because the public sitemap fetch failed._
 | 2025-07-07 | [메타안정상태, 누구냐 넌?](posts/2025/2025-07-07-223924908015.md) | ❌ Missing | — | `223924908015` |
 | 2025-07-06 | [2025년 7월 6일](posts/2025/2025-07-06-223923616661.md) | ❌ Missing | — | `223923616661` |
 | 2025-07-06 | [노동의 시대는 끝났다, 당신은 준비됐는가?](posts/2025/2025-07-06-223923543728.md) | ❌ Missing | — | `223923543728` |
-| 2025-07-05 | [이온트랩과 큐비트 (2) - 포토닉 인터커넥트의 개발 현황과 과제](posts/2025/2025-07-05-223922874802.md) | ❌ Missing | — | `223922874802` |
-| 2025-07-05 | [이온트랩과 큐비트 (1) - 원자의 구성](posts/2025/2025-07-05-223922572470.md) | ❌ Missing | — | `223922572470` |
+| 2025-07-05 | [이온트랩과 큐비트 (2) - 포토닉 인터커넥트의 개발 현황과 과제](posts/2025/2025-07-05-223922874802.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=_t7yvb0K_N4)<br>[YouTube KO](https://www.youtube.com/watch?v=mD3U6eP0KoM) | `223922874802` |
+| 2025-07-05 | [이온트랩과 큐비트 (1) - 원자의 구성](posts/2025/2025-07-05-223922572470.md) | ❌ Missing | [YouTube EN](https://www.youtube.com/watch?v=4wPvl63vW9s)<br>[YouTube KO](https://www.youtube.com/watch?v=3j2mB1tn1XA) | `223922572470` |
 | 2025-07-02 | [AI 혁명의 연료, 데이터의 모든 것](posts/2025/2025-07-02-223918571918.md) | ❌ Missing | — | `223918571918` |
 | 2025-07-01 | [아이온큐의 기업 인수는 어느 정도의 가치일까?](posts/2025/2025-07-01-223917282051.md) | ❌ Missing | — | `223917282051` |
 | 2025-06-29 | [선도적 양자 시뮬레이션을 통한 중성미자 없는 이중 베타 붕괴(0⁢ν⁢β⁢β) 연구](posts/2025/2025-06-29-223915783441.md) | ❌ Missing | — | `223915783441` |

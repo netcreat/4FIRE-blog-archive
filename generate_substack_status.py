@@ -1702,6 +1702,23 @@ def get_recent_rows(
 # MARKDOWN TABLE
 # ==========================================================
 
+YOUTUBE = json.loads(Path("youtube_manifest.json").read_text(encoding="utf-8"))
+
+
+def video_link(video_id: str, label: str) -> str:
+    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
+        raise ValueError(f"Invalid YouTube ID: {video_id}")
+    return f"[{md_escape(label)}](https://www.youtube.com/watch?v={video_id})"
+
+
+def publication_cell(row: dict) -> str:
+    log_no = str(row["naver"]["logNo"])
+    videos = YOUTUBE["by_log_no"].get(log_no, {})
+    links = [substack_cell(row)] if row.get("substack") else []
+    links.extend(video_link(key, label) for key, label in videos.items())
+    return "<br>".join(links) or "—"
+
+
 def substack_cell(row: dict) -> str:
     items = row.get("substack") or []
 
@@ -1768,7 +1785,7 @@ def naver_cell(row: dict) -> str:
 
 def table_for_rows(rows: list[dict]) -> str:
     lines = [
-        "| Naver date | Naver post | Status | Substack | logNo |",
+        "| Naver date | Naver post | Status | Substack/YouTube | logNo |",
         "|---|---|---|---|---|",
     ]
 
@@ -1790,7 +1807,7 @@ def table_for_rows(rows: list[dict]) -> str:
                 )
             )
             + " | "
-            + substack_cell(row)
+            + publication_cell(row)
             + " | `"
             + md_escape(
                 row["naver"].get(
@@ -1838,7 +1855,7 @@ def build_markdown(
     lines = []
 
     lines.append(
-        "# Naver ↔ Substack Publishing Status"
+        "# Naver ↔ Substack/YouTube Publishing Status"
     )
 
     lines.append("")
@@ -1852,6 +1869,8 @@ def build_markdown(
         "If a Naver `logNo` has no confirmed mapping in "
         "`substack_manifest.json`, it is shown as **❌ Missing**."
     )
+
+    lines.append("Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.")
 
     if not sitemap_info.get("ok"):
 
@@ -2000,6 +2019,12 @@ def build_markdown(
         )
 
     # ------------------------------------------------------
+    # Keep videos without a confirmed Naver post separate from status counts.
+    if YOUTUBE["unmatched"]:
+        lines.extend(["", "## YouTube videos without a confirmed Naver post", ""])
+        for key, title in YOUTUBE["unmatched"].items():
+            lines.append(f"- {video_link(key, title)}")
+
     # Full table in collapsible section
     # ------------------------------------------------------
 
@@ -2063,11 +2088,11 @@ def build_homepage(markdown: str) -> str:
     lines = [
         "# 4FIRE Blog Archive",
         "",
-        "## Naver ↔ Substack Publishing Status",
+        "## Naver ↔ Substack/YouTube Publishing Status",
         "",
         updated,
         "",
-        "Track Naver posts and their English Substack editions. "
+        "Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. "
         "**The table below is updated automatically** "
         "by the repository's existing sync workflow.",
         "",
