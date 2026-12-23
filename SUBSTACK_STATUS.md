@@ -1,6 +1,6 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-22T19:20:42+00:00_
+_Automatically generated: 2026-12-23T01:02:24+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
@@ -11,13 +11,16 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 885 | 142 | 741 | 0 | 2 |
-| Recent 90 days (2026-09-23 → 2026-12-22) | 182 | 97 | 83 | 0 | 2 |
+| All | 888 | 142 | 744 | 0 | 2 |
+| Recent 90 days (2026-09-24 → 2026-12-23) | 182 | 96 | 84 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack/YouTube | logNo |
 |---|---|---|---|---|
+| 2026-12-23 | [피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?](posts/2026/2026-12-23-224527548718.md) | ❌ Missing | — | `224527548718` |
+| 2026-12-23 | [행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가](posts/2026/2026-12-23-224527492340.md) | ❌ Missing | — | `224527492340` |
+| 2026-12-23 | [IonQ가 레이건 국방포럼에서 들은 이야기](posts/2026/2026-12-23-224527437052.md) | ❌ Missing | — | `224527437052` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=kewlCm8eGKc) | `224526316841` |
@@ -197,16 +200,16 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 | 2026-09-24 | [IonQ Superion 256, FIU에 판매. 양자 네트워킹에서 컴퓨팅까지 이어지는 새로운 사업 구조](posts/2026/2026-09-24-224422062043.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=BYSMUpyoDjI) | `224422062043` |
 | 2026-09-24 | [IonQ 소프트 디코딩 논문 완전 해설: 580배 오류 억제부터 논리 큐비트 수명 13.66초까지](posts/2026/2026-09-24-224422011850.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=AQEJZLjvzgk) | `224422011850` |
 | 2026-09-24 | [IonQ·NVIDIA·ORNL·EPB — 양자 슈퍼컴퓨팅의 퍼즐이 맞춰지기 시작했다](posts/2026/2026-09-23-224421379356.md) | ✅ Published | [IonQ, NVIDIA, ORNL, and EPB](https://netcreat.substack.com/p/ionq-nvidia-ornl-and-epb) | `224421379356` |
-| 2026-09-23 | [열심히 배워서 남주자 — 커피 한잔 후원 오픈](posts/2026/2026-09-23-224421146774.md) | ✅ Published | [Learn Deeply. Share Freely. — A New Chapter for 4FIRE](https://netcreat.substack.com/p/learn-deeply-share-freely-a-new-chapter) | `224421146774` |
-| 2026-09-23 | [IonQ의 바이오 산업 진출: 단백질 접힘에서 신약개발·제조·IP 확보까지](posts/2026/2026-09-23-224421068841.md) | ❌ Missing | — | `224421068841` |
-| 2026-09-23 | [주식 투자는 절대평가가 아닌 상대평가다](posts/2026/2026-09-23-224420579441.md) | ❌ Missing | — | `224420579441` |
 
 ## Missing from Substack
 
-Total missing: **741**
+Total missing: **744**
 
 | Naver date | Naver post | Status | Substack/YouTube | logNo |
 |---|---|---|---|---|
+| 2026-12-23 | [피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?](posts/2026/2026-12-23-224527548718.md) | ❌ Missing | — | `224527548718` |
+| 2026-12-23 | [행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가](posts/2026/2026-12-23-224527492340.md) | ❌ Missing | — | `224527492340` |
+| 2026-12-23 | [IonQ가 레이건 국방포럼에서 들은 이야기](posts/2026/2026-12-23-224527437052.md) | ❌ Missing | — | `224527437052` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=kewlCm8eGKc) | `224526316841` |
@@ -962,10 +965,13 @@ _Not calculated because the public sitemap fetch failed._
 ## Full Naver archive
 
 <details>
-<summary>Show all 885 Naver posts</summary>
+<summary>Show all 888 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack/YouTube | logNo |
 |---|---|---|---|---|
+| 2026-12-23 | [피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?](posts/2026/2026-12-23-224527548718.md) | ❌ Missing | — | `224527548718` |
+| 2026-12-23 | [행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가](posts/2026/2026-12-23-224527492340.md) | ❌ Missing | — | `224527492340` |
+| 2026-12-23 | [IonQ가 레이건 국방포럼에서 들은 이야기](posts/2026/2026-12-23-224527437052.md) | ❌ Missing | — | `224527437052` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=kewlCm8eGKc) | `224526316841` |

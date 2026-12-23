@@ -2,8 +2,38 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 885,
+  "totalArchivedPosts": 888,
   "posts": [
+    {
+      "date": "2026-12-23",
+      "published": "2026-12-23T11:50:07+11:00",
+      "title": "피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?",
+      "logNo": "224527548718",
+      "source": "https://blog.naver.com/4-fire/224527548718?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-23-224527548718.md",
+      "content_source": "naver_post",
+      "characters": 26365
+    },
+    {
+      "date": "2026-12-23",
+      "published": "2026-12-23T11:07:09+11:00",
+      "title": "행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가",
+      "logNo": "224527492340",
+      "source": "https://blog.naver.com/4-fire/224527492340?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-23-224527492340.md",
+      "content_source": "naver_post",
+      "characters": 18913
+    },
+    {
+      "date": "2026-12-23",
+      "published": "2026-12-23T10:07:48+11:00",
+      "title": "IonQ가 레이건 국방포럼에서 들은 이야기",
+      "logNo": "224527437052",
+      "source": "https://blog.naver.com/4-fire/224527437052?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-23-224527437052.md",
+      "content_source": "naver_post",
+      "characters": 17109
+    },
     {
       "date": "2026-12-22",
       "published": "2026-12-22T21:48:40+11:00",

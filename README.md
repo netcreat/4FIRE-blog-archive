@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-22T19:20:42+00:00_
+_Automatically generated: 2026-12-23T01:02:24+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -14,13 +14,16 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 885 | 142 | 741 | 0 | 2 |
-| Recent 90 days (2026-09-23 → 2026-12-22) | 182 | 97 | 83 | 0 | 2 |
+| All | 888 | 142 | 744 | 0 | 2 |
+| Recent 90 days (2026-09-24 → 2026-12-23) | 182 | 96 | 84 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack/YouTube | logNo |
 |---|---|---|---|---|
+| 2026-12-23 | [피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?](posts/2026/2026-12-23-224527548718.md) | ❌ Missing | — | `224527548718` |
+| 2026-12-23 | [행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가](posts/2026/2026-12-23-224527492340.md) | ❌ Missing | — | `224527492340` |
+| 2026-12-23 | [IonQ가 레이건 국방포럼에서 들은 이야기](posts/2026/2026-12-23-224527437052.md) | ❌ Missing | — | `224527437052` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 3부](posts/2026/2026-12-22-224526933240.md) | ❌ Missing | — | `224526933240` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 2부](posts/2026/2026-12-22-224526609232.md) | ❌ Missing | — | `224526609232` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=kewlCm8eGKc) | `224526316841` |
@@ -48,8 +51,5 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
 | 2026-12-12 | [미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름](posts/2026/2026-12-12-224513469970.md) | ❌ Missing | — | `224513469970` |
 | 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ✅ Published | [Can 100 Quantum Computers Work Together as One Giant Quantum Computer?](https://netcreat.substack.com/p/can-100-quantum-computers-work-together)<br>[양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?](https://netcreat.substack.com/p/100) | `224513211037` |
-| 2026-12-11 | [해킹은 왜 끊이지 않는가?](posts/2026/2026-12-11-224512405008.md) | ❌ Missing | — | `224512405008` |
-| 2026-12-11 | [Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?](posts/2026/2026-12-11-224512266349.md) | ❌ Missing | — | `224512266349` |
-| 2026-12-10 | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](posts/2026/2026-12-10-224511646280.md) | ✅ Published | [미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?](https://netcreat.substack.com/p/vector-atomic) | `224511646280` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).
