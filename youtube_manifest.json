@@ -196,6 +196,9 @@
     },
     "224526933240": {
       "aqbodnlCTig": "YouTube"
+    },
+    "224528451112": {
+      "omXPj7jYOx8": "YouTube"
     }
   },
   "unmatched": {
@@ -205,7 +208,7 @@
   },
   "videos": {
     "VuOOH_qjpOc": {
-      "views": 30,
+      "views": 55,
       "primary": "224526609232",
       "title": "AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? | AI 시대의 해자 2부",
       "published": "2026-12-23T06:45:01+00:00",
@@ -216,7 +219,7 @@
       "substack": []
     },
     "kewlCm8eGKc": {
-      "views": 103,
+      "views": 120,
       "primary": "224526316841",
       "title": "앱셀레라(ABCL) 3부 | 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?",
       "published": "2026-12-22T22:00:05+00:00",
@@ -226,7 +229,7 @@
       "substack": []
     },
     "5TGoL5KjMgU": {
-      "views": 212,
+      "views": 304,
       "primary": "224526276927",
       "title": "AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 | 1부",
       "published": "2026-12-22T06:45:45+00:00",
@@ -236,7 +239,7 @@
       "substack": []
     },
     "m2UVjQfmNso": {
-      "views": 154,
+      "views": 163,
       "primary": "224526181541",
       "title": "앱셀레라(ABCL) 2부 | 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?",
       "published": "2026-12-22T04:06:20+00:00",
@@ -246,7 +249,7 @@
       "substack": []
     },
     "Zl5u6ueVngU": {
-      "views": 300,
+      "views": 308,
       "primary": null,
       "title": "앱셀레라(ABCL) 1부 | 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?",
       "published": "2026-12-21T11:10:34+00:00",
@@ -256,7 +259,7 @@
       "substack": []
     },
     "iNfwxcQ4duc": {
-      "views": 151,
+      "views": 155,
       "primary": null,
       "title": "동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? | 피지컬 AI ③",
       "published": "2026-12-20T11:14:12+00:00",
@@ -315,7 +318,7 @@
       ]
     },
     "Ed9Jz-fWiqs": {
-      "views": 218,
+      "views": 219,
       "primary": null,
       "title": "아이온큐 자회사 IDQ, 양자 키를 어떻게 97% 아낄까? | 암호화 키 중계(EKR)",
       "published": "2026-12-15T05:12:32+00:00",
@@ -371,7 +374,7 @@
       "substack": []
     },
     "aqbodnlCTig": {
-      "views": 0,
+      "views": 39,
       "primary": "224526933240",
       "title": "로봇이 두 배로 일하면, 다음 주문은 절반이 될까? | AI 시대, 해자는 어디에 남는가? 3부",
       "published": "2026-12-23T13:00:22+00:00",
@@ -379,14 +382,24 @@
         "224526933240"
       ],
       "substack": []
+    },
+    "omXPj7jYOx8": {
+      "views": 91,
+      "primary": "224528451112",
+      "title": "초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? | IBM·아이온큐·퀀티넘 비교",
+      "published": "2026-12-23T14:19:00+00:00",
+      "naver": [
+        "224528451112"
+      ],
+      "substack": []
     }
   },
   "feed_ok": true,
   "cards": {
     "VuOOH_qjpOc": {
-      "attempted": "2026-12-23T13:01:38+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T13:01:38+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -426,15 +439,22 @@
           "source": "feed",
           "watch_views": 30,
           "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 55,
+          "source": "feed",
+          "watch_views": 55,
+          "card": "summary_large_image"
         }
       ],
-      "views": 30,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views": 55,
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "kewlCm8eGKc": {
-      "attempted": "2026-12-23T13:01:38+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "player",
-      "checked": "2026-12-23T13:01:38+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -474,15 +494,22 @@
           "source": "feed",
           "watch_views": 89,
           "card": "player"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 120,
+          "source": "feed",
+          "watch_views": 127,
+          "card": "player"
         }
       ],
-      "views": 103,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views": 120,
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "5TGoL5KjMgU": {
-      "attempted": "2026-12-23T13:01:38+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T13:01:38+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -522,10 +549,17 @@
           "source": "feed",
           "watch_views": 184,
           "card": "summary_large_image"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 304,
+          "source": "feed",
+          "watch_views": 304,
+          "card": "summary_large_image"
         }
       ],
-      "views": 212,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views": 304,
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "m2UVjQfmNso": {
       "attempted": "2026-12-23T13:01:38+00:00",
@@ -570,10 +604,15 @@
           "source": "feed",
           "watch_views": 148,
           "card": "player"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 163,
+          "source": "feed"
         }
       ],
-      "views": 154,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views": 163,
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "Zl5u6ueVngU": {
       "attempted": "2026-12-23T12:41:15+00:00",
@@ -616,10 +655,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 300,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 308,
+          "source": "feed"
         }
       ],
-      "views": 300,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views": 308,
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "iNfwxcQ4duc": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -658,10 +702,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 151,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 155,
+          "source": "feed"
         }
       ],
-      "views": 151,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views": 155,
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "YlvG5o23SOM": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -700,10 +749,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 104,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 104,
+          "source": "feed"
         }
       ],
       "views": 104,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "5UW9eJQDp0w": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -742,10 +796,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 142,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 142,
+          "source": "feed"
         }
       ],
       "views": 142,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "W6RltVnKYAU": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -784,10 +843,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 223,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 223,
+          "source": "feed"
         }
       ],
       "views": 223,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "i95v2oJIbac": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -826,10 +890,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 227,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 227,
+          "source": "feed"
         }
       ],
       "views": 227,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "Ed9Jz-fWiqs": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -868,10 +937,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 218,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 219,
+          "source": "feed"
         }
       ],
-      "views": 218,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views": 219,
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "UOj0U4eFZgM": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -910,10 +984,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 199,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 199,
+          "source": "feed"
         }
       ],
       "views": 199,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "9Fm2biTITC4": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -952,10 +1031,15 @@
           "at": "2026-12-23T13:01:38+00:00",
           "views": 550,
           "source": "feed"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 550,
+          "source": "feed"
         }
       ],
       "views": 550,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "VYwvj_ntG_4": {
       "attempted": "2026-12-23T10:17:47+00:00",
@@ -1817,9 +1901,9 @@
       "views_checked": "2026-12-23T13:01:38+00:00"
     },
     "UFHhHTBVWmo": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1831,15 +1915,21 @@
           "views": 432,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "player",
+          "views": 432
         }
       ],
       "views": 432,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "Q7btG-AdIPA": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1851,15 +1941,21 @@
           "views": 177,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "player",
+          "views": 177
         }
       ],
       "views": 177,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "mJXPwVnOUts": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1871,15 +1967,21 @@
           "views": 79,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "summary_large_image",
+          "views": 79
         }
       ],
       "views": 79,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "FcCBqHe4QUo": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1891,15 +1993,21 @@
           "views": 130,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "summary_large_image",
+          "views": 130
         }
       ],
       "views": 130,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "3oEbx63r0vQ": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1911,15 +2019,21 @@
           "views": 291,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "summary_large_image",
+          "views": 291
         }
       ],
       "views": 291,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "iRvKsonMr5Y": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1931,15 +2045,21 @@
           "views": 219,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "player",
+          "views": 219
         }
       ],
       "views": 219,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "Tu9w6kH0ZOg": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "player",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1951,15 +2071,21 @@
           "views": 219,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "player",
+          "views": 219
         }
       ],
       "views": 219,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "_t7yvb0K_N4": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1971,15 +2097,21 @@
           "views": 116,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "summary_large_image",
+          "views": 116
         }
       ],
       "views": 116,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "mD3U6eP0KoM": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -1991,15 +2123,21 @@
           "views": 183,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "summary_large_image",
+          "views": 183
         }
       ],
       "views": 183,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "4wPvl63vW9s": {
-      "attempted": "2026-12-23T09:25:15+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "value": "summary_large_image",
-      "checked": "2026-12-23T09:25:15+00:00",
+      "checked": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T09:09:43+00:00",
@@ -2011,10 +2149,16 @@
           "views": 96,
           "embed": true,
           "source": "snapshot"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "source": "watch",
+          "card": "summary_large_image",
+          "views": 96
         }
       ],
       "views": 96,
-      "views_checked": "2026-12-23T09:25:15+00:00"
+      "views_checked": "2026-12-23T18:59:47+00:00"
     },
     "3j2mB1tn1XA": {
       "attempted": "2026-12-23T09:25:15+00:00",
@@ -2337,7 +2481,7 @@
       "views_checked": "2026-12-23T09:25:15+00:00"
     },
     "aqbodnlCTig": {
-      "attempted": "2026-12-23T13:01:38+00:00",
+      "attempted": "2026-12-23T18:59:47+00:00",
       "history": [
         {
           "at": "2026-12-23T13:01:38+00:00",
@@ -2345,12 +2489,35 @@
           "source": "feed",
           "watch_views": 0,
           "card": "player"
+        },
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 39,
+          "source": "feed",
+          "watch_views": 39,
+          "card": "player"
         }
       ],
       "value": "player",
-      "checked": "2026-12-23T13:01:38+00:00",
-      "views": 0,
-      "views_checked": "2026-12-23T13:01:38+00:00"
+      "checked": "2026-12-23T18:59:47+00:00",
+      "views": 39,
+      "views_checked": "2026-12-23T18:59:47+00:00"
+    },
+    "omXPj7jYOx8": {
+      "attempted": "2026-12-23T18:59:47+00:00",
+      "history": [
+        {
+          "at": "2026-12-23T18:59:47+00:00",
+          "views": 91,
+          "source": "feed",
+          "watch_views": 91,
+          "card": "player"
+        }
+      ],
+      "value": "player",
+      "checked": "2026-12-23T18:59:47+00:00",
+      "views": 91,
+      "views_checked": "2026-12-23T18:59:47+00:00"
     }
   }
 }
