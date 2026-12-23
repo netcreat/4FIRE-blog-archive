@@ -1705,6 +1705,10 @@ def get_recent_rows(
 YOUTUBE = json.loads(Path("youtube_manifest.json").read_text(encoding="utf-8"))
 
 
+def video_title(title: str) -> str:
+    return re.sub(r"([\\*\[\]_\x60])", r"\\\1", title.replace("<", "&lt;").replace(">", "&gt;"))
+
+
 def video_link(video_id: str, label: str) -> str:
     if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
         raise ValueError(f"Invalid YouTube ID: {video_id}")
@@ -1872,6 +1876,9 @@ def build_markdown(
 
     lines.append("Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.")
 
+    if YOUTUBE.get("feed_ok") is False:
+        lines.extend(["", "> ⚠️ YouTube feed unavailable. Previously saved links retained."])
+
     if not sitemap_info.get("ok"):
 
         lines.append("")
@@ -2023,7 +2030,7 @@ def build_markdown(
     if YOUTUBE["unmatched"]:
         lines.extend(["", "## YouTube videos without a confirmed Naver post", ""])
         for key, title in YOUTUBE["unmatched"].items():
-            lines.append(f"- {video_link(key, title)}")
+            lines.append(f"- {video_link(key, video_title(title))}")
 
     # Full table in collapsible section
     # ------------------------------------------------------
@@ -2101,6 +2108,19 @@ def build_homepage(markdown: str) -> str:
         "[Naver blog](https://blog.naver.com/4-fire)",
         "",
     ]
+
+    if YOUTUBE.get("feed_ok") is False:
+        lines.extend(["> ⚠️ YouTube feed unavailable. Previously saved links retained.", ""])
+
+    latest = sorted(YOUTUBE.get("videos", {}).items(),
+                    key=lambda pair: pair[1]["published"], reverse=True)[:5]
+    if latest:
+        lines.extend(["## Latest YouTube videos", ""])
+        for key, info in latest:
+            label = video_title(info["title"])
+            suffix = " · 연결 대기" if key in YOUTUBE["unmatched"] else ""
+            lines.append(f"- {video_link(key, label)}{suffix}")
+        lines.append("")
 
     if "Substack public sitemap could not be fetched" in markdown:
         lines.extend([
@@ -2237,6 +2257,9 @@ def main() -> int:
     recent_summary = count_status(
         recent_rows
     )
+
+    from sync_youtube import sync
+    sync(YOUTUBE, rows)
 
     output_json = {
         "generated_at":
