@@ -1769,6 +1769,20 @@
           "SEC"
         ]
       }
+    },
+    "224528451112": {
+      "status": "published",
+      "relationship": "one_to_one",
+      "substack": [
+        {
+          "title": "초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?",
+          "english_title": "Superconducting vs. Trapped-Ion Quantum Computers: Which Comes Out Ahead on the Same Problem?",
+          "url": "https://netcreat.substack.com/p/b92",
+          "published_date": "2026-12-23",
+          "language": "ko",
+          "format": "summary"
+        }
+      ]
     }
   }
 }
