@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-23T01:07:40+00:00_
+_Automatically generated: 2026-12-23T01:24:57+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,14 +10,12 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 > ⚠️ YouTube feed unavailable. Previously saved links retained.
 
-> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
-
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 888 | 142 | 744 | 0 | 2 |
-| Recent 90 days (2026-09-24 → 2026-12-23) | 182 | 96 | 84 | 0 | 2 |
+| All | 888 | 139 | 744 | 0 | 5 |
+| Recent 90 days (2026-09-24 → 2026-12-23) | 182 | 93 | 84 | 0 | 5 |
 
 ## Latest 30 Naver posts
 
