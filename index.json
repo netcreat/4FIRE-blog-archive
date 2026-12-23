@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 889,
+  "totalArchivedPosts": 890,
   "posts": [
+    {
+      "date": "2026-12-23",
+      "published": "2026-12-23T23:24:02+11:00",
+      "title": "초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?",
+      "logNo": "224528451112",
+      "source": "https://blog.naver.com/4-fire/224528451112?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-23-224528451112.md",
+      "content_source": "naver_post",
+      "characters": 38166
+    },
     {
       "date": "2026-12-23",
       "published": "2026-12-23T19:32:24+11:00",

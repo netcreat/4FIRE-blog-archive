@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:19:20+00:00",
+  "generated_at": "2026-12-23T12:41:28+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,9 +28,9 @@
     }
   },
   "summary": {
-    "total": 889,
+    "total": 890,
     "published": 142,
-    "missing": 745,
+    "missing": 746,
     "skip": 0,
     "check": 2
   },
@@ -38,15 +38,29 @@
     "days": 90,
     "start": "2026-09-24",
     "end": "2026-12-23",
-    "total": 183,
+    "total": 184,
     "published": 96,
-    "missing": 85,
+    "missing": 86,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-23",
+        "title": "초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?",
+        "logNo": "224528451112",
+        "url": "https://blog.naver.com/4-fire/224528451112?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-23-224528451112.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-23",
