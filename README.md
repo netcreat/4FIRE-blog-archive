@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-23T01:24:57+00:00_
+_Automatically generated: 2026-12-23T08:59:13+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,17 +10,20 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 > ⚠️ YouTube feed unavailable. Previously saved links retained.
 
+> ⚠️ Live public Substack link discovery was unavailable in the latest run; confirmed manual mappings remain included.
+
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 888 | 139 | 744 | 0 | 5 |
-| Recent 90 days (2026-09-24 → 2026-12-23) | 182 | 93 | 84 | 0 | 5 |
+| All | 889 | 142 | 745 | 0 | 2 |
+| Recent 90 days (2026-09-24 → 2026-12-23) | 183 | 96 | 85 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack/YouTube | logNo |
 |---|---|---|---|---|
+| 2026-12-23 | [피지컬 AI (5) — 로봇판 Windows는 누가 차지할까? Google의 코드에서 만난 NVIDIA](posts/2026/2026-12-23-224528198697.md) | ❌ Missing | — | `224528198697` |
 | 2026-12-23 | [피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?](posts/2026/2026-12-23-224527548718.md) | ❌ Missing | — | `224527548718` |
 | 2026-12-23 | [행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가](posts/2026/2026-12-23-224527492340.md) | ❌ Missing | — | `224527492340` |
 | 2026-12-23 | [IonQ가 레이건 국방포럼에서 들은 이야기](posts/2026/2026-12-23-224527437052.md) | ❌ Missing | — | `224527437052` |
@@ -50,6 +53,5 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | `224514273865` |
 | 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | `224514187610` |
 | 2026-12-12 | [미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름](posts/2026/2026-12-12-224513469970.md) | ❌ Missing | — | `224513469970` |
-| 2026-12-12 | [IonQ의 분산형 Walking Cat 아키텍처](posts/2026/2026-12-12-224513211037.md) | ✅ Published | [Can 100 Quantum Computers Work Together as One Giant Quantum Computer?](https://netcreat.substack.com/p/can-100-quantum-computers-work-together)<br>[양자컴퓨터 100대를 연결하면 하나의 거대한 양자컴퓨터가 될까요?](https://netcreat.substack.com/p/100) | `224513211037` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

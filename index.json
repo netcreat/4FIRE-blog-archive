@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 888,
+  "totalArchivedPosts": 889,
   "posts": [
+    {
+      "date": "2026-12-23",
+      "published": "2026-12-23T19:32:24+11:00",
+      "title": "피지컬 AI (5) — 로봇판 Windows는 누가 차지할까? Google의 코드에서 만난 NVIDIA",
+      "logNo": "224528198697",
+      "source": "https://blog.naver.com/4-fire/224528198697?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-23-224528198697.md",
+      "content_source": "naver_post",
+      "characters": 16151
+    },
     {
       "date": "2026-12-23",
       "published": "2026-12-23T11:50:07+11:00",
