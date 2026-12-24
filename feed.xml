@@ -21,7 +21,35 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Thu, 24 Dec 2026 10:28:52 +0900</pubDate>
+            <pubDate>Thu, 24 Dec 2026 15:55:16 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224529440246?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224529440246</guid>
+                
+                <description><![CDATA[✅ 피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결) 130대에서 165대. 지난 6편 말미에 로봇을 도입한 공장의 두 번째 주문이 궁금하다고 썼다. 처음 들여온 로봇이 제 몫을 했다면 공장장은 같은 회사에 몇 대를 더 주문했을까? 영국 버밍엄 인근의 Arvato 물류센터에서 그 답을 하나 찾았다. 이미 로봇 130대를 쓰던 곳에서 35대를 더 들여왔다. 여기까지만 보면 성공적인 도입 사례다. 그런데 관련 기업에 투자하려고 보니 이 물류센터에 로봇을 공급한 회사도, 설치해 준 회사도 상장사였다. 나 같으면 어느 회사의 주주가 되고 싶을까? 이 물류센터에서 각각 얼마를 벌었는지는 알 수 없으니 두 회사의 올....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjRfNjMg/MDAxNzk4MDk0NzE1MTU2.o9mh42l4qSkB2Q2I2wb4PHcCZHnCsrpok9C1BWKypFgg.-JjGykbmQ48_Tz1HZ18u8qE9obcieIOvlNbyPDSJRq8g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 24 Dec 2026 15:53:46 +0900</pubDate>
+                <tag><![CDATA[피지컬AI,로봇관련주,물류자동화,산업용로봇,협동로봇,정밀감속기,머신비전,AutoStore,Kardex,HarmonicDriveSystems,FANUC,Teradyne,Cognex,GEA]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[피지컬 AI (6) — Tesla의 2만 달러와 Unitree의 4,900달러, 공장은 얼마를 내야 할까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224529412442?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224529412442</guid>
+                
+                <description><![CDATA[✅ 피지컬 AI (6) — Tesla의 2만 달러와 Unitree의 4,900달러, 공장은 얼마를 내야 할까? $29,900.00 Unitree의 휴머노이드 H2 판매 페이지에 적힌 가격이다. 소수점 아래 두 자리까지 표시해 놓고 바로 밑에 이런 설명을 붙였다. “the listed price is not the actual price.” 정작 이 가격에 파는 건 아니란다. 맞춤형 제품이니 영업팀에 따로 견적을 받으라고 한다. 지난 5편 마지막에 Tesla와 중국 로봇 기업들이 본체 가격을 낮추면 공장에서 일을 시키는 비용도 그만큼 내려갈까 하는 질문을 던졌다. 결론부터 얘기하면 본체 가격이 3만 달러에서 2만 달러로 33% 내려갔을 때, 내가 계산한 공장의 3년 총비용은 22% 줄었다. 물론 이건 같....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjRfMjI0/MDAxNzk4MDcyNjYyMDU1.8UpzQ1bhBqnl33BiLc74YKCfVVOCujxsrfWe6Rb_qpQg.Cva7zO0BL7C8ubXPQKg7CsIfZ_V5pyS-F4pRb3rQgCkg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 24 Dec 2026 15:33:26 +0900</pubDate>
+                <tag><![CDATA[피지컬AI,휴머노이드,Tesla,Optimus,Unitree,DOBOT,AGIBOT,UBTECH,FulinPrecision,Longcheer,로봇관련주,산업자동화,스마트팩토리,로봇도입비용]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -691,34 +719,6 @@
                 <description><![CDATA[✅ IonQ, 영국 ProQure 선정 2026년 12월 5일, IonQ는 영국 정부의 ProQure Phase 1에 선정됐다고 발표했다. 계약 규모는 1,290만 파운드(약 1,670만 달러)이며, Oxford에서 256큐비트 양자컴퓨터 OCTET을 제작해 NQCC에 배치할 계획이다. 특히 눈에 띄는 것은 약 30m2(9평)의 설치 면적, 40kW 미만의 소비전력, 클린룸이 필요 없는 풀스택 시스템이라는 목표다. 이번 발표는 Oxford Ionics 인수와 Superion 로드맵, 영국의 국가 양자 전략을 함께 놓고 봐야 한다. 기존 포스팅에서 분석한 내용은 간략히 연결하고 이번 계약의 새로운 의미를 중심으로 살펴본다. IonQ 공식 발표 (2026-12-05) 영국 정부 선정 발표 ✅ 1. ProQure 선정 내용 충실....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDZfODMg/MDAxNzk2NTA0MjA2MDQ4.atel78DhjZhtBUMFTJY2uBRkXU7_1KVNcG03UI4CwSUg.7CloJXpIduD59vBoDuq1B1487DBolT2VJTKLcmEITF4g.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 06 Dec 2026 06:05:24 +0900</pubDate>
                 <tag><![CDATA[IonQ,아이온큐,OxfordIonics,ProQure,OCTET,QuARTET,NQCC,Superion,양자컴퓨터,이온트랩,양자오류정정,DARPA,FTQC,양자컴퓨팅]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[뉴스]]></category>
-                <title><![CDATA[슈크렐리의 P = BQP 루머를 파헤쳐본다.]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224504887555?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224504887555</guid>
-                
-                <description><![CDATA[✅ AI가 양자컴퓨터의 존재 이유를 없앨 수 있을까? 2026년 12월 4일 미국 증시에서 마틴 슈크렐리(Martin Shkreli)가 OpenAI의 비공개 수학적 돌파구를 주장하면서 양자컴퓨팅 관련 주식이 큰 폭으로 하락했다. Yahoo Finance에 따르면 IonQ, Rigetti, D-Wave는 이날 각각 10% 넘게 하락했다. 다만 이미 장 초반부터 약세가 나타났으므로 하루 전체 하락을 하나의 루머만으로 설명할 수는 없다. [2] [3] [26] 지난 11월 27일에도 AI가 암호를 먼저 해독할 경우 양자컴퓨터의 가치가 어떻게 달라지는지 분석한 바 있다. 12월 2일에는 Anthropic의 격자 기반 암호 연구와 양자 인증의 필요성을 별도로 다뤘다. [22] [23] 이번 글에서는 한 걸음 더....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDVfMTQw/MDAxNzk2NDM1OTEzMTEw.NV3-jOmPnBSSEHt9tjqePzjO4KEBly2cY5jV7KHurMAg.BirkjvQey_UrTjxAzNskBEjzM0FVbquqw7DjfPXX3Dcg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sat, 05 Dec 2026 11:05:35 +0900</pubDate>
-                <tag><![CDATA[IonQ,아이온큐,양자컴퓨터,양자컴퓨팅,OpenAI,Anthropic,MartinShkreli,슈크렐리,PBQP,PQC,QKD,양자보안,암호해독,양자우위,NSA,MIT,4FIRE]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ의 Nexus Photonics — SP90의 광손실 문제도 해결할 수 있을까?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224503929827?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224503929827</guid>
-                
-                <description><![CDATA[✅ 서론 — 이미 소개했던 DARPA 연구의 성과가 공개되다 지난 8월 6일 Nexus Photonics를 소개하면서 UCSB·MIT·Caltech·University of Virginia와 함께 참여한 DARPA INSPIRED 프로젝트를 다뤘다. 당시에는 SiN과 III–V족 반도체를 결합해 압축광(Squeezed Light)을 만들고 검출하는 연구의 목적과 잠재적 가치를 분석했다. 관련 기존 글: IonQ가 인수한 Nexus Photonics는 무엇을 만드는가 — 양자컴퓨터의 광학계를 칩으로 바꾸는 회사 2026년 12월 2일, 해당 연구 프로그램에서 나온 성과가 Nature에 정식 공개됐다. 5월 18일 사전 논문도 존재했지만 기존 Nexus 소개 글에서는 구체적인 실험 수치를 다루지 않았다. 이번 글은 이미 설명한....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDRfMTc0/MDAxNzk2MzU5MTI3NTk4.-9k_hX6WTS2E-RhPD6gw6w8d1yk-nod7Dl2bkUCmWyIg.y3Iuf2WMA3EGwS8iKkxYOqTyzdkD6D_JUPFKz_qDBIIg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Fri, 04 Dec 2026 13:55:31 +0900</pubDate>
-                <tag><![CDATA[IonQ,아이온큐,NexusPhotonics,SkyWater,SP90,UCSB,Nature,양자컴퓨터,양자네트워크,양자센싱,광자학,SiN,InGaP,DARPA,INSPIRED,EQC,광손실,Lightsynq]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

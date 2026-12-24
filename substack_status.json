@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:29:06+00:00",
+  "generated_at": "2026-12-24T06:55:40+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,18 +28,18 @@
     }
   },
   "summary": {
-    "total": 890,
+    "total": 892,
     "published": 143,
-    "missing": 745,
+    "missing": 747,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-24",
-    "end": "2026-12-23",
-    "total": 184,
-    "published": 97,
+    "start": "2026-09-25",
+    "end": "2026-12-24",
+    "total": 183,
+    "published": 96,
     "missing": 85,
     "skip": 0,
     "check": 2
@@ -47,6 +47,34 @@
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-24",
+        "title": "피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)",
+        "logNo": "224529440246",
+        "url": "https://blog.naver.com/4-fire/224529440246?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-24-224529440246.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
+    {
+      "naver": {
+        "published_date": "2026-12-24",
+        "title": "피지컬 AI (6) — Tesla의 2만 달러와 Unitree의 4,900달러, 공장은 얼마를 내야 할까?",
+        "logNo": "224529412442",
+        "url": "https://blog.naver.com/4-fire/224529412442?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-24-224529412442.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-23",

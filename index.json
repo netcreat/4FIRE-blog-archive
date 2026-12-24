@@ -2,8 +2,28 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 890,
+  "totalArchivedPosts": 892,
   "posts": [
+    {
+      "date": "2026-12-24",
+      "published": "2026-12-24T17:53:46+11:00",
+      "title": "피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)",
+      "logNo": "224529440246",
+      "source": "https://blog.naver.com/4-fire/224529440246?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-24-224529440246.md",
+      "content_source": "naver_post",
+      "characters": 22021
+    },
+    {
+      "date": "2026-12-24",
+      "published": "2026-12-24T17:33:26+11:00",
+      "title": "피지컬 AI (6) — Tesla의 2만 달러와 Unitree의 4,900달러, 공장은 얼마를 내야 할까?",
+      "logNo": "224529412442",
+      "source": "https://blog.naver.com/4-fire/224529412442?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-24-224529412442.md",
+      "content_source": "naver_post",
+      "characters": 18990
+    },
     {
       "date": "2026-12-23",
       "published": "2026-12-23T23:24:02+11:00",

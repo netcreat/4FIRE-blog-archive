@@ -2,19 +2,21 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-24T01:29:06+00:00_
+_Automatically generated: 2026-12-24T06:55:40+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [YouTube history](SUBSTACK_STATUS.md#youtube-history) · [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
+> ⚠️ YouTube feed unavailable. Previously saved links retained.
+
 ## Latest YouTube videos
 
-- [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) · 🟠 Player · 107 views (Δ +16)
-- [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) · 🟠 Player · 53 views (Δ +14)
-- [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) · 🟢 Large · 62 views (Δ +7)
-- [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) · 🟠 Player · 129 views (Δ +9)
-- [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) · 🟢 Large · 319 views (Δ +15)
+- [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) · 🟠 Player · 260 views (Δ —)
+- [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) · 🟠 Player · 70 views (Δ —)
+- [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) · 🟢 Large · 77 views (Δ —)
+- [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) · 🟠 Player · 135 views (Δ —)
+- [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) · 🟢 Large · 353 views (Δ —)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -22,13 +24,15 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 890 | 143 | 745 | 0 | 2 |
-| Recent 90 days (2026-09-24 → 2026-12-23) | 184 | 97 | 85 | 0 | 2 |
+| All | 892 | 143 | 747 | 0 | 2 |
+| Recent 90 days (2026-09-25 → 2026-12-24) | 183 | 96 | 85 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-24 | [피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)](posts/2026/2026-12-24-224529440246.md) | ❌ Missing | — | — | `224529440246` |
+| 2026-12-24 | [피지컬 AI (6) — Tesla의 2만 달러와 Unitree의 4,900달러, 공장은 얼마를 내야 할까?](posts/2026/2026-12-24-224529412442.md) | ❌ Missing | — | — | `224529412442` |
 | 2026-12-23 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](posts/2026/2026-12-23-224528451112.md) | ✅ Published | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](https://netcreat.substack.com/p/b92)<br>[YouTube](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | `224528451112` |
 | 2026-12-23 | [피지컬 AI (5) — 로봇판 Windows는 누가 차지할까? Google의 코드에서 만난 NVIDIA](posts/2026/2026-12-23-224528198697.md) | ❌ Missing | — | — | `224528198697` |
 | 2026-12-23 | [피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?](posts/2026/2026-12-23-224527548718.md) | ❌ Missing | — | — | `224527548718` |
@@ -57,7 +61,5 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-14 | [아제르바이잔은 왜 아이온큐와 손을 잡았나?](posts/2026/2026-12-14-224516196989.md) | ❌ Missing | — | — | `224516196989` |
 | 2026-12-14 | [IDQ의 새로운 Encrypted Key Relay](posts/2026/2026-12-14-224515955541.md) | ✅ Published | [IDQ’s New Encrypted Key Relay — The Secret Behind a 97% Reduction](https://netcreat.substack.com/p/idqs-new-encrypted-key-relay-the)<br>[IDQ의 새로운 암호키 전달 기술 — 97% 절감의 비밀](https://netcreat.substack.com/p/idq-97)<br>[YouTube](https://www.youtube.com/watch?v=Ed9Jz-fWiqs) | 🟠 Player | `224515955541` |
 | 2026-12-13 | [SDT, 아이온큐에 이어 Maybell과 계약](posts/2026/2026-12-13-224514638547.md) | ❌ Missing | — | — | `224514638547` |
-| 2026-12-13 | [중국 연구진, 장거리 양자 네트워크에 대한 장애물 해결? (3)](posts/2026/2026-12-13-224514273865.md) | ❌ Missing | — | — | `224514273865` |
-| 2026-12-13 | [미국 증시 주간 브리핑(2026 W50) — 추가 긴축 전망, AI 인프라 자금조달 부담](posts/2026/2026-12-13-224514187610.md) | ❌ Missing | — | — | `224514187610` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).
