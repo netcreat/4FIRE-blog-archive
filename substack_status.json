@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:00:01+00:00",
+  "generated_at": "2026-12-24T01:29:06+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -24,7 +24,7 @@
       ],
       "error": null,
       "partial": true,
-      "latest_post": "2026-12-16"
+      "latest_post": "2026-12-23"
     }
   },
   "summary": {
@@ -64,7 +64,7 @@
           "url": "https://netcreat.substack.com/p/b92",
           "published_date": "2026-12-23",
           "part": null,
-          "public_state": "unverified"
+          "public_state": "public"
         }
       ],
       "reason": null
@@ -638,7 +638,7 @@
           "url": "https://netcreat.substack.com/p/21",
           "published_date": "2026-12-10",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-10 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
