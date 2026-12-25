@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 893,
+  "totalArchivedPosts": 894,
   "posts": [
+    {
+      "date": "2026-12-25",
+      "published": "2026-12-25T23:39:32+11:00",
+      "title": "Arm과 피지컬 AI ② 휴머노이드 한 대에 Intel CPU 두 개와 NVIDIA가 함께 들어간 이유",
+      "logNo": "224530804399",
+      "source": "https://blog.naver.com/4-fire/224530804399?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-25-224530804399.md",
+      "content_source": "naver_post",
+      "characters": 29197
+    },
     {
       "date": "2026-12-25",
       "published": "2026-12-25T14:30:50+11:00",

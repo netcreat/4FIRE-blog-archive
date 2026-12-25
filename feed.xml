@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Fri, 25 Dec 2026 19:34:42 +0900</pubDate>
+            <pubDate>Sat, 26 Dec 2026 03:43:40 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[Arm과 피지컬 AI ② 휴머노이드 한 대에 Intel CPU 두 개와 NVIDIA가 함께 들어간 이유]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224530804399?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224530804399</guid>
+                
+                <description><![CDATA[✅ Arm과 피지컬 AI ② 휴머노이드 한 대에 Intel CPU 두 개와 NVIDIA가 함께 들어간 이유  Tesla·Figure AI·Boston Dynamics·Unitree의 구매 내역으로 본 Jetson Thor와 Dragonwing IQ10 Unitree H2 Plus의 사양표에서 컴퓨터를 세어 봤다. Core i5가 하나, Core i7이 또 하나다. 그 옆에 NVIDIA Jetson T5000이 하나 더 있다. 그런데 T5000 안에도 Arm CPU가 14코어나 들어 있다. 그럼 Jetson 하나로 다 하면 될 텐데 왜 Intel 컴퓨터를 두 대나 더 넣었을까? 사양표를 다시 보니 Unitree는 i5 옆에 ‘플랫폼 기능’, i7 옆에 ‘사용자 개발’이라고 적어 놨다. 내 눈에는 i5와 i7의 성능 차이보다 누가 어느 컴퓨터의 프로그램을 바꾸느냐....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjVfMTE5/MDAxNzk4MjAyMTg0Njc4.HJ3ICKxVJt7be34FNhHimaErTsbtZTlx0rNIZLm2Knwg.xy_t5Io_aJ8vWpN-25c3K9s-Wn432jWY1RXr42W8d2Ag.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Fri, 25 Dec 2026 21:39:32 +0900</pubDate>
+                <tag><![CDATA[Arm,NVIDIA,Qualcomm,AMD,Intel,Tesla,FigureAI,BostonDynamics,Unitree,JetsonThor,Dragonwing,Renesas,NXP,EdgeAI,휴머노이드,로봇반도체]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 이번 주 핵심 요약 금요일 AI 관련주 급락으로 주초 상승분이 대부분 사라졌다. 그러나 반도체 주간 지수는 상승했고 중소형주도 상대적으로 견조했다. AI 수익화, 반도체 공시 신뢰성, 양자내성암호 전환이 핵심 쟁점이다. IonQ의 인도 협력과 주말 영국 정부 프로그램 선정은 상업화와 공공 조달을 구분해 평가할 필요가 있다. ✅ 1. 미국 증시 주간 수익률 주간 수익률은 직전 금요일 대비 가격 변동이다. Russell 수치는 반올림된 보도값이다. AP / 시장 집계 / 반도체 집계 전 산업의 종가 기반 주간 수익률은 확보하지 못했다. 아래 산업 평가는 수익률이 아니라 뉴스 기반 분석이다. ✅ 2. 산업별 흐름과 투자 시그널 DOE 신규 대형 지....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDZfMTU3/MDAxNzk2NTIzODIxMDE2.O8gaT7HFVjfl3I0qDWzfWKYKtGozQCfhT8xF6pFHc4cg.vVsIkIMAVfKmjdiLiuLTvl0HWasKMlsOVKgtxjnatZkg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 06 Dec 2026 11:27:40 +0900</pubDate>
                 <tag><![CDATA[미국증시,주간브리핑,AI,NVDA,IONQ,양자컴퓨팅,PQC,Bitcoin,MSFT,NSA,ProQure]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[뉴스]]></category>
-                <title><![CDATA[OpenAI·Anthropic 공동성명, ECC·RSA·PQC와 IonQ의 보안 전략]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224505710714?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224505710714</guid>
-                
-                <description><![CDATA[✅ AI는 이미 기존 암호의 수학적 취약점을 발견했다 2026년 12월 5일(미국 현지), OpenAI와 Anthropic이 기존 인터넷 암호 체계에서 발견한 취약점에 관해 공동성명을 발표했다. 지난 11월 27일 AI가 암호를 먼저 해독하는 경우를 분석했고, 12월 2일에는 Anthropic의 격자 암호 연구와 양자 인증, 12월 5일에는 P = BQP 루머를 다뤘다. 이번 글에서는 그 후 확인된 사실과 여전히 확인되지 않은 가설을 구분한다. 관련 기존 글 AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까? Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성 슈크렐리의 P = BQP 루머를 파헤쳐본다 이번 성명은 수학적 취약점의 발견을....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDZfMTMz/MDAxNzk2NTExMDA1NDU4.imUo4p1nXsdNSwvyyKN-3MfFTiuZBFwkkK2AbevlC8gg.CSZN5nuyKHsUlUcSWLK5WMCnH4OdGU_Qdg33g_z0asQg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sun, 06 Dec 2026 07:53:00 +0900</pubDate>
-                <tag><![CDATA[OpenAI,Anthropic,ECC,RSA,X25519,Ed25519,PQC,양자내성암호,양자컴퓨터,QDay,IonQ,QKD,Elisity,CryptoAgility,암호해석,NSA,P_BQP]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

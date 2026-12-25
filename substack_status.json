@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:34:57+00:00",
+  "generated_at": "2026-12-25T18:43:59+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,9 +28,9 @@
     }
   },
   "summary": {
-    "total": 893,
+    "total": 894,
     "published": 143,
-    "missing": 748,
+    "missing": 749,
     "skip": 0,
     "check": 2
   },
@@ -38,15 +38,29 @@
     "days": 90,
     "start": "2026-09-26",
     "end": "2026-12-25",
-    "total": 183,
+    "total": 184,
     "published": 95,
-    "missing": 86,
+    "missing": 87,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-25",
+        "title": "Arm과 피지컬 AI ② 휴머노이드 한 대에 Intel CPU 두 개와 NVIDIA가 함께 들어간 이유",
+        "logNo": "224530804399",
+        "url": "https://blog.naver.com/4-fire/224530804399?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-25-224530804399.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-25",
