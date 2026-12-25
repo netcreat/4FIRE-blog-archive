@@ -1,18 +1,16 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-24T18:44:51+00:00_
+_Automatically generated: 2026-12-25T01:21:13+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
-
-> ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 892 | 143 | 747 | 0 | 2 |
-| Recent 90 days (2026-09-25 → 2026-12-24) | 183 | 96 | 85 | 0 | 2 |
+| All | 892 | 140 | 747 | 0 | 5 |
+| Recent 90 days (2026-09-25 → 2026-12-24) | 183 | 93 | 85 | 0 | 5 |
 
 ## Recent 90 days
 
@@ -20,7 +18,7 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 |---|---|---|---|---|---|
 | 2026-12-24 | [피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)](posts/2026/2026-12-24-224529440246.md) | ❌ Missing | — | — | `224529440246` |
 | 2026-12-24 | [피지컬 AI (6) — Tesla의 2만 달러와 Unitree의 4,900달러, 공장은 얼마를 내야 할까?](posts/2026/2026-12-24-224529412442.md) | ❌ Missing | — | — | `224529412442` |
-| 2026-12-23 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](posts/2026/2026-12-23-224528451112.md) | ✅ Published | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](https://netcreat.substack.com/p/b92)<br>[YouTube](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | `224528451112` |
+| 2026-12-23 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](posts/2026/2026-12-23-224528451112.md) | ✅ Published | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](https://netcreat.substack.com/p/b92)<br>[YouTube](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player (cached) | `224528451112` |
 | 2026-12-23 | [피지컬 AI (5) — 로봇판 Windows는 누가 차지할까? Google의 코드에서 만난 NVIDIA](posts/2026/2026-12-23-224528198697.md) | ❌ Missing | — | — | `224528198697` |
 | 2026-12-23 | [피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?](posts/2026/2026-12-23-224527548718.md) | ❌ Missing | — | — | `224527548718` |
 | 2026-12-23 | [행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가](posts/2026/2026-12-23-224527492340.md) | ❌ Missing | — | — | `224527492340` |
@@ -152,9 +150,9 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 | 2026-10-19 | [Cisco Quantum Summit 2026 Day 1 — 양자 네트워크 전송 인프라를 어떻게 봐야 하나](posts/2026/2026-10-19-224446785603.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 1 — How Should We Evaluate Quantum Network Transmission Infrastructure?](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-1-how) | — | `224446785603` |
 | 2026-10-18 | [Cisco Quantum Summit 2026 Day 1 — 패널 토론](posts/2026/2026-10-18-224445836524.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-panel) | — | `224445836524` |
 | 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — PsiQuantum, Pete Shadbolt](posts/2026/2026-10-17-224444857373.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — PsiQuantum, Pete Shadbolt](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-psiquantum) | — | `224444857373` |
-| 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — 패널 토론](posts/2026/2026-10-17-224444553990.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://substack.com/home/post/p-220947419) | — | `224444553990` |
+| 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — 패널 토론](posts/2026/2026-10-17-224444553990.md) | ⚠️ Check | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://substack.com/home/post/p-220947419) | — | `224444553990` |
 | 2026-10-16 | [IonQ 3차례 유상증자 분석 — HCM은 주식을 팔고 워런트로 얼마나 벌 수 있을까?](posts/2026/2026-10-16-224443846709.md) | ❌ Missing | — | — | `224443846709` |
-| 2026-10-16 | [Cashless Exercise라는 옵션](posts/2026/2026-10-16-224443610974.md) | ✅ Published | [The Cashless Exercise Option](https://substack.com/home/post/p-220641243) | — | `224443610974` |
+| 2026-10-16 | [Cashless Exercise라는 옵션](posts/2026/2026-10-16-224443610974.md) | ⚠️ Check | [The Cashless Exercise Option](https://substack.com/home/post/p-220641243) | — | `224443610974` |
 | 2026-10-15 | [IonQ의 세 차례 유상증자: HCM이 얻은 옵션 가치와 기존 주주의 주당 손익](posts/2026/2026-10-15-224442909980.md) | ✅ Published | [IonQ’s Three Equity Offerings: HCM’s Option Value and the Per-Share Impact on Existing Shareholders](https://netcreat.substack.com/p/ionqs-three-equity-offerings-hcms) | — | `224442909980` |
 | 2026-10-15 | [IonQ는 왜 지금 또 20억 달러를 조달했을까?](posts/2026/2026-10-15-224442006517.md) | ✅ Published | [Why Is IonQ Raising Another $2 Billion Now?](https://netcreat.substack.com/p/why-is-ionq-raising-another-2-billion) | — | `224442006517` |
 | 2026-10-15 | [Cisco Quantum Summit 2026 Day 2 — IonQ, Mihir Bhaskar, 1kHz 이후의 진짜 과제](posts/2026/2026-10-15-224441914933.md) | ✅ Published | [IonQ's Distributed FTQC: The Real Challenge Beyond 1 kHz](https://netcreat.substack.com/p/ionqs-distributed-ftqc-the-real-challenge) | — | `224441914933` |
@@ -173,7 +171,7 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 | 2026-10-10 | [백악관의 $6B 과학투자 발표: 새 예산은 얼마이고, 어디로 가는가?](posts/2026/2026-10-10-224437337550.md) | ✅ Published | [The White House's $6 Billion Science Investment Announcement: How Much Is New, and Where Will It Go?](https://netcreat.substack.com/p/the-white-houses-6-billion-science) | — | `224437337550` |
 | 2026-10-09 | [아이온큐의 다음 빅 허들은 무엇인가?](posts/2026/2026-10-09-224436465772.md) | ✅ Published | [What Is IonQ’s Next Big Hurdle?](https://netcreat.substack.com/p/what-is-ionqs-next-big-hurdle) | — | `224436465772` |
 | 2026-10-09 | [인터포저가 바꾸는 반도체 생태계](posts/2026/2026-10-09-224435985869.md) | ✅ Published | [How Interposers Are Reshaping the Semiconductor Ecosystem](https://netcreat.substack.com/p/how-interposers-are-reshaping-the) | — | `224435985869` |
-| 2026-10-09 | [미국 국방부, 양자컴퓨팅에 3억 5천만 달러 투입 — DARPA Stage C와 PsiQuantum 대출, 그리고 국가 양자전략의 변화](posts/2026/2026-10-09-224435960562.md) | ✅ Published | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://substack.com/home/post/p-219518246) | — | `224435960562` |
+| 2026-10-09 | [미국 국방부, 양자컴퓨팅에 3억 5천만 달러 투입 — DARPA Stage C와 PsiQuantum 대출, 그리고 국가 양자전략의 변화](posts/2026/2026-10-09-224435960562.md) | ⚠️ Check | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://substack.com/home/post/p-219518246) | — | `224435960562` |
 | 2026-10-09 | [구름을 뚫지 못하는 레이저로 어떻게 우주 양자통신을 할까? — Capella, Skyloom, Starlink 그리고 IonQ의 QKD 전략](posts/2026/2026-10-09-224435941091.md) | ✅ Published | [How Can Space Quantum Communications Work If Lasers Cannot Penetrate Clouds? — Capella, Skyloom, Starlink, and IonQ's QKD Strategy](https://netcreat.substack.com/p/how-can-space-quantum-communications) | — | `224435941091` |
 | 2026-10-08 | [GlobalFoundries Investor Day 2026 — 광학·전력·양자·IP를 선택한 파운드리](posts/2026/2026-10-08-224435624365.md) | ❌ Missing | — | — | `224435624365` |
 | 2026-10-08 | [EUV 없는 반도체 혁명 — Kepler Computing의 강유전체 메모리, GlobalFoundries 그리고 머스크의 Terafab](posts/2026/2026-10-08-224435475308.md) | ✅ Published | [A Semiconductor Revolution Without EUV — Kepler Computing, Ferroelectric Memory, GlobalFoundries, and Musk's Terafab](https://netcreat.substack.com/p/a-semiconductor-revolution-without) | — | `224435475308` |
@@ -958,7 +956,16 @@ Total missing: **747**
 
 ## Unmatched public Substack posts
 
-✅ All discovered Substack posts are mapped.
+These are public Substack posts found in this run but are not referenced by any Naver `logNo` in the manifest.
+
+| Substack post | Public sitemap year |
+|---|---|
+| [☕ Supporters' Lounge 오픈](https://netcreat.substack.com/p/supporters-lounge) | 2026 |
+| [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://netcreat.substack.com/p/the-pentagons-350-million-quantum) | 2026 |
+| [The Cashless Exercise Option](https://netcreat.substack.com/p/the-cashless-exercise-option) | 2026 |
+| [IONQ, 얼마나 하락한 것인가?](https://netcreat.substack.com/p/ionq) | 2026 |
+| [Elisity Technical Deep Dive (3) — Network Data Collection, Device Identification, and AI-Driven Analysis](https://netcreat.substack.com/p/elisity-technical-deep-dive-3-network) | 2026 |
+| [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요? 그리고 비트코인은요?](https://netcreat.substack.com/p/ai-d5e) | 2026 |
 
 ## YouTube videos without a confirmed Naver post
 
@@ -980,21 +987,21 @@ No changes detected yet.
 
 | Video | X Card | Card checked | Embed | Views | Δ | Views checked |
 |---|---|---|---|---:|---:|---|
-| [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2026-12-24T18:44:36+00:00 | — | 556 | +251 | 2026-12-24T18:44:36+00:00 |
-| [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2026-12-24T18:44:36+00:00 | — | 91 | +20 | 2026-12-24T18:44:36+00:00 |
-| [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2026-12-24T18:44:36+00:00 | — | 90 | +11 | 2026-12-24T18:44:36+00:00 |
-| [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) | 🟠 Player | 2026-12-24T18:44:36+00:00 | — | 151 | +14 | 2026-12-24T18:44:36+00:00 |
-| [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) | 🟢 Large | 2026-12-24T18:44:36+00:00 | — | 395 | +28 | 2026-12-24T18:44:36+00:00 |
-| [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) | 🟠 Player | 2026-12-23T13:01:38+00:00 | — | 206 | +21 | 2026-12-24T18:44:36+00:00 |
-| [앱셀레라(ABCL) 1부 \| 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?](https://www.youtube.com/watch?v=Zl5u6ueVngU) | 🟠 Player | 2026-12-24T18:44:36+00:00 | — | 344 | +15 | 2026-12-24T18:44:36+00:00 |
-| [동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? \| 피지컬 AI ③](https://www.youtube.com/watch?v=iNfwxcQ4duc) | 🟠 Player | 2026-12-24T06:55:27+00:00 | — | 158 | +1 | 2026-12-24T18:44:36+00:00 |
-| [그림을 그리던 AI는 어떻게 로봇의 손을 움직일까? \| 피지컬 AI ②](https://www.youtube.com/watch?v=YlvG5o23SOM) | 🟢 Large | 2026-12-24T06:55:27+00:00 | — | 104 | +0 | 2026-12-24T18:44:36+00:00 |
-| [로봇이 전선을 놓쳤다. 그다음은? \| 성공률 90%인 두 로봇, 생산량이 다른 이유 \| 피지컬 AI ①](https://www.youtube.com/watch?v=5UW9eJQDp0w) | 🟠 Player | 2026-12-24T06:55:27+00:00 | — | 143 | +1 | 2026-12-24T18:44:36+00:00 |
-| [아이온큐의 10kHz, 왜 2,856개가 223개로 줄었을까? \| 양자 메모리와 분산 양자컴퓨팅](https://www.youtube.com/watch?v=W6RltVnKYAU) | 🟠 Player | 2026-12-24T06:55:27+00:00 | — | 226 | +1 | 2026-12-24T18:44:36+00:00 |
-| [아이온큐 워킹 캣, 19개 모듈을 연결하면 어디서 막힐까? \| 분산 양자컴퓨팅의 네트워크 병목](https://www.youtube.com/watch?v=i95v2oJIbac) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 227 | +0 | 2026-12-24T18:44:36+00:00 |
-| [아이온큐 자회사 IDQ, 양자 키를 어떻게 97% 아낄까? \| 암호화 키 중계(EKR)](https://www.youtube.com/watch?v=Ed9Jz-fWiqs) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 222 | +1 | 2026-12-24T18:44:36+00:00 |
-| [Quantum City](https://www.youtube.com/watch?v=UOj0U4eFZgM) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 199 | +0 | 2026-12-24T18:44:36+00:00 |
-| [AI가 암호를 깨면 양자컴퓨터는 끝일까?](https://www.youtube.com/watch?v=9Fm2biTITC4) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 550 | +0 | 2026-12-24T18:44:36+00:00 |
+| [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player (cached) | 2026-12-24T18:44:36+00:00 | — | 570 | +14 | 2026-12-25T01:21:13+00:00 |
+| [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2026-12-24T18:44:36+00:00 | — | 94 | +3 | 2026-12-25T01:21:13+00:00 |
+| [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2026-12-24T18:44:36+00:00 | — | 97 | +7 | 2026-12-25T01:21:13+00:00 |
+| [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) | 🟠 Player | 2026-12-24T18:44:36+00:00 | — | 155 | +4 | 2026-12-25T01:21:13+00:00 |
+| [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) | 🟢 Large | 2026-12-24T18:44:36+00:00 | — | 403 | +8 | 2026-12-25T01:21:13+00:00 |
+| [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) | 🟠 Player | 2026-12-23T13:01:38+00:00 | — | 208 | +2 | 2026-12-25T01:21:13+00:00 |
+| [앱셀레라(ABCL) 1부 \| 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?](https://www.youtube.com/watch?v=Zl5u6ueVngU) | 🟠 Player | 2026-12-24T18:44:36+00:00 | — | 346 | +2 | 2026-12-25T01:21:13+00:00 |
+| [동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? \| 피지컬 AI ③](https://www.youtube.com/watch?v=iNfwxcQ4duc) | 🟠 Player | 2026-12-24T06:55:27+00:00 | — | 158 | +0 | 2026-12-25T01:21:13+00:00 |
+| [그림을 그리던 AI는 어떻게 로봇의 손을 움직일까? \| 피지컬 AI ②](https://www.youtube.com/watch?v=YlvG5o23SOM) | 🟢 Large | 2026-12-24T06:55:27+00:00 | — | 104 | +0 | 2026-12-25T01:21:13+00:00 |
+| [로봇이 전선을 놓쳤다. 그다음은? \| 성공률 90%인 두 로봇, 생산량이 다른 이유 \| 피지컬 AI ①](https://www.youtube.com/watch?v=5UW9eJQDp0w) | 🟠 Player | 2026-12-24T06:55:27+00:00 | — | 143 | +0 | 2026-12-25T01:21:13+00:00 |
+| [아이온큐의 10kHz, 왜 2,856개가 223개로 줄었을까? \| 양자 메모리와 분산 양자컴퓨팅](https://www.youtube.com/watch?v=W6RltVnKYAU) | 🟠 Player | 2026-12-24T06:55:27+00:00 | — | 226 | +0 | 2026-12-25T01:21:13+00:00 |
+| [아이온큐 워킹 캣, 19개 모듈을 연결하면 어디서 막힐까? \| 분산 양자컴퓨팅의 네트워크 병목](https://www.youtube.com/watch?v=i95v2oJIbac) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 227 | +0 | 2026-12-25T01:21:13+00:00 |
+| [아이온큐 자회사 IDQ, 양자 키를 어떻게 97% 아낄까? \| 암호화 키 중계(EKR)](https://www.youtube.com/watch?v=Ed9Jz-fWiqs) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 222 | +0 | 2026-12-25T01:21:13+00:00 |
+| [Quantum City](https://www.youtube.com/watch?v=UOj0U4eFZgM) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 199 | +0 | 2026-12-25T01:21:13+00:00 |
+| [AI가 암호를 깨면 양자컴퓨터는 끝일까?](https://www.youtube.com/watch?v=9Fm2biTITC4) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 550 | +0 | 2026-12-25T01:21:13+00:00 |
 | [IonQ가 커질수록 누가 더 이익을 얻는가?](https://www.youtube.com/watch?v=VYwvj_ntG_4) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 1,614 | — | 2026-12-24T10:24:32+00:00 |
 | [Elisity 기술 심층 분석](https://www.youtube.com/watch?v=tRKQAnpHCdk) | 🟠 Player | 2026-12-24T10:24:32+00:00 | — | 475 | — | 2026-12-24T10:24:32+00:00 |
 | [Shake shack Burger in NY.](https://www.youtube.com/watch?v=r7JKNexvccU) | 🟢 Large | 2026-12-24T10:24:32+00:00 | — | 285 | +0 | 2026-12-24T10:24:32+00:00 |
@@ -1064,7 +1071,7 @@ No changes detected yet.
 |---|---|---|---|---|---|
 | 2026-12-24 | [피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)](posts/2026/2026-12-24-224529440246.md) | ❌ Missing | — | — | `224529440246` |
 | 2026-12-24 | [피지컬 AI (6) — Tesla의 2만 달러와 Unitree의 4,900달러, 공장은 얼마를 내야 할까?](posts/2026/2026-12-24-224529412442.md) | ❌ Missing | — | — | `224529412442` |
-| 2026-12-23 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](posts/2026/2026-12-23-224528451112.md) | ✅ Published | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](https://netcreat.substack.com/p/b92)<br>[YouTube](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | `224528451112` |
+| 2026-12-23 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](posts/2026/2026-12-23-224528451112.md) | ✅ Published | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](https://netcreat.substack.com/p/b92)<br>[YouTube](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player (cached) | `224528451112` |
 | 2026-12-23 | [피지컬 AI (5) — 로봇판 Windows는 누가 차지할까? Google의 코드에서 만난 NVIDIA](posts/2026/2026-12-23-224528198697.md) | ❌ Missing | — | — | `224528198697` |
 | 2026-12-23 | [피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?](posts/2026/2026-12-23-224527548718.md) | ❌ Missing | — | — | `224527548718` |
 | 2026-12-23 | [행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가](posts/2026/2026-12-23-224527492340.md) | ❌ Missing | — | — | `224527492340` |
@@ -1196,9 +1203,9 @@ No changes detected yet.
 | 2026-10-19 | [Cisco Quantum Summit 2026 Day 1 — 양자 네트워크 전송 인프라를 어떻게 봐야 하나](posts/2026/2026-10-19-224446785603.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 1 — How Should We Evaluate Quantum Network Transmission Infrastructure?](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-1-how) | — | `224446785603` |
 | 2026-10-18 | [Cisco Quantum Summit 2026 Day 1 — 패널 토론](posts/2026/2026-10-18-224445836524.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-panel) | — | `224445836524` |
 | 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — PsiQuantum, Pete Shadbolt](posts/2026/2026-10-17-224444857373.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — PsiQuantum, Pete Shadbolt](https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-psiquantum) | — | `224444857373` |
-| 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — 패널 토론](posts/2026/2026-10-17-224444553990.md) | ✅ Published | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://substack.com/home/post/p-220947419) | — | `224444553990` |
+| 2026-10-17 | [Cisco Quantum Summit 2026 Day 2 — 패널 토론](posts/2026/2026-10-17-224444553990.md) | ⚠️ Check | [Cisco Quantum Summit 2026 Day 2 — Panel Discussion](https://substack.com/home/post/p-220947419) | — | `224444553990` |
 | 2026-10-16 | [IonQ 3차례 유상증자 분석 — HCM은 주식을 팔고 워런트로 얼마나 벌 수 있을까?](posts/2026/2026-10-16-224443846709.md) | ❌ Missing | — | — | `224443846709` |
-| 2026-10-16 | [Cashless Exercise라는 옵션](posts/2026/2026-10-16-224443610974.md) | ✅ Published | [The Cashless Exercise Option](https://substack.com/home/post/p-220641243) | — | `224443610974` |
+| 2026-10-16 | [Cashless Exercise라는 옵션](posts/2026/2026-10-16-224443610974.md) | ⚠️ Check | [The Cashless Exercise Option](https://substack.com/home/post/p-220641243) | — | `224443610974` |
 | 2026-10-15 | [IonQ의 세 차례 유상증자: HCM이 얻은 옵션 가치와 기존 주주의 주당 손익](posts/2026/2026-10-15-224442909980.md) | ✅ Published | [IonQ’s Three Equity Offerings: HCM’s Option Value and the Per-Share Impact on Existing Shareholders](https://netcreat.substack.com/p/ionqs-three-equity-offerings-hcms) | — | `224442909980` |
 | 2026-10-15 | [IonQ는 왜 지금 또 20억 달러를 조달했을까?](posts/2026/2026-10-15-224442006517.md) | ✅ Published | [Why Is IonQ Raising Another $2 Billion Now?](https://netcreat.substack.com/p/why-is-ionq-raising-another-2-billion) | — | `224442006517` |
 | 2026-10-15 | [Cisco Quantum Summit 2026 Day 2 — IonQ, Mihir Bhaskar, 1kHz 이후의 진짜 과제](posts/2026/2026-10-15-224441914933.md) | ✅ Published | [IonQ's Distributed FTQC: The Real Challenge Beyond 1 kHz](https://netcreat.substack.com/p/ionqs-distributed-ftqc-the-real-challenge) | — | `224441914933` |
@@ -1217,7 +1224,7 @@ No changes detected yet.
 | 2026-10-10 | [백악관의 $6B 과학투자 발표: 새 예산은 얼마이고, 어디로 가는가?](posts/2026/2026-10-10-224437337550.md) | ✅ Published | [The White House's $6 Billion Science Investment Announcement: How Much Is New, and Where Will It Go?](https://netcreat.substack.com/p/the-white-houses-6-billion-science) | — | `224437337550` |
 | 2026-10-09 | [아이온큐의 다음 빅 허들은 무엇인가?](posts/2026/2026-10-09-224436465772.md) | ✅ Published | [What Is IonQ’s Next Big Hurdle?](https://netcreat.substack.com/p/what-is-ionqs-next-big-hurdle) | — | `224436465772` |
 | 2026-10-09 | [인터포저가 바꾸는 반도체 생태계](posts/2026/2026-10-09-224435985869.md) | ✅ Published | [How Interposers Are Reshaping the Semiconductor Ecosystem](https://netcreat.substack.com/p/how-interposers-are-reshaping-the) | — | `224435985869` |
-| 2026-10-09 | [미국 국방부, 양자컴퓨팅에 3억 5천만 달러 투입 — DARPA Stage C와 PsiQuantum 대출, 그리고 국가 양자전략의 변화](posts/2026/2026-10-09-224435960562.md) | ✅ Published | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://substack.com/home/post/p-219518246) | — | `224435960562` |
+| 2026-10-09 | [미국 국방부, 양자컴퓨팅에 3억 5천만 달러 투입 — DARPA Stage C와 PsiQuantum 대출, 그리고 국가 양자전략의 변화](posts/2026/2026-10-09-224435960562.md) | ⚠️ Check | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://substack.com/home/post/p-219518246) | — | `224435960562` |
 | 2026-10-09 | [구름을 뚫지 못하는 레이저로 어떻게 우주 양자통신을 할까? — Capella, Skyloom, Starlink 그리고 IonQ의 QKD 전략](posts/2026/2026-10-09-224435941091.md) | ✅ Published | [How Can Space Quantum Communications Work If Lasers Cannot Penetrate Clouds? — Capella, Skyloom, Starlink, and IonQ's QKD Strategy](https://netcreat.substack.com/p/how-can-space-quantum-communications) | — | `224435941091` |
 | 2026-10-08 | [GlobalFoundries Investor Day 2026 — 광학·전력·양자·IP를 선택한 파운드리](posts/2026/2026-10-08-224435624365.md) | ❌ Missing | — | — | `224435624365` |
 | 2026-10-08 | [EUV 없는 반도체 혁명 — Kepler Computing의 강유전체 메모리, GlobalFoundries 그리고 머스크의 Terafab](posts/2026/2026-10-08-224435475308.md) | ✅ Published | [A Semiconductor Revolution Without EUV — Kepler Computing, Ferroelectric Memory, GlobalFoundries, and Musk's Terafab](https://netcreat.substack.com/p/a-semiconductor-revolution-without) | — | `224435475308` |
