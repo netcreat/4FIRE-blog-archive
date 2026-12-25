@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Fri, 25 Dec 2026 10:21:05 +0900</pubDate>
+            <pubDate>Fri, 25 Dec 2026 19:34:42 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[Arm과 피지컬 AI ① QuEra의 레이저를 고치던 Claude 옆에 왜 Arm이 있을까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224530328152?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224530328152</guid>
+                
+                <description><![CDATA[✅ QuEra의 레이저에서 시작한 MHS, Qualcomm의 도전과 Arm의 반도체 전략 700번 가운데 695번. 양자컴퓨터를 만드는 QuEra의 발표를 읽다가 이 숫자에서 잠시 멈췄다. 양자컴퓨터의 연산 성능을 비교하는 자료라면 99.3%가 어느 게이트의 충실도인지부터 살펴봤을 텐데, 이번에는 레이저가 엉뚱한 주파수로 벗어났을 때 다시 제자리로 돌아온 횟수였다. 중성원자 방식의 양자컴퓨터는 레이저로 원자를 제어한다. 주파수가 목표값에서 크게 벗어나면 숙련된 엔지니어가 실험대 앞에 앉아 5~10분씩 걸리던 복구 작업을 10~14초 만에 끝냈다고 한다. 웬만한 장애는 6초도 걸리지 않았다. 여기까지 읽고 나니 한 가지 궁금해졌다. 앞으로 QuEra가 양....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjVfMTc5/MDAxNzk4MTYxNjMxNDE1.-5JqZ3b4RmR69lBJO25bxhLOaO-mdzIKEqLA1z1NTI8g.PJX6HnjasCrvssDHDYLo6V_8DRLmcL6LEjvPqMCNZqYg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Fri, 25 Dec 2026 12:30:50 +0900</pubDate>
+                <tag><![CDATA[Arm,Anthropic,QuEra,MHS,NVIDIA,Qualcomm,피지컬AI,ROS2,Isaac,LeRobot,AI해자,로봇표준화]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ AI는 이미 기존 암호의 수학적 취약점을 발견했다 2026년 12월 5일(미국 현지), OpenAI와 Anthropic이 기존 인터넷 암호 체계에서 발견한 취약점에 관해 공동성명을 발표했다. 지난 11월 27일 AI가 암호를 먼저 해독하는 경우를 분석했고, 12월 2일에는 Anthropic의 격자 암호 연구와 양자 인증, 12월 5일에는 P = BQP 루머를 다뤘다. 이번 글에서는 그 후 확인된 사실과 여전히 확인되지 않은 가설을 구분한다. 관련 기존 글 AI가 암호를 먼저 해독한다면 양자컴퓨터의 가치는 사라질까? Anthropic의 PQC 암호해석 — 제2의 Q-Day와 양자 인증의 필요성 슈크렐리의 P = BQP 루머를 파헤쳐본다 이번 성명은 수학적 취약점의 발견을....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDZfMTMz/MDAxNzk2NTExMDA1NDU4.imUo4p1nXsdNSwvyyKN-3MfFTiuZBFwkkK2AbevlC8gg.CSZN5nuyKHsUlUcSWLK5WMCnH4OdGU_Qdg33g_z0asQg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 06 Dec 2026 07:53:00 +0900</pubDate>
                 <tag><![CDATA[OpenAI,Anthropic,ECC,RSA,X25519,Ed25519,PQC,양자내성암호,양자컴퓨터,QDay,IonQ,QKD,Elisity,CryptoAgility,암호해석,NSA,P_BQP]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[9평 규모 OCTET과 11개 기업의 Phase 2 경쟁 분석]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224505677117?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224505677117</guid>
-                
-                <description><![CDATA[✅ IonQ, 영국 ProQure 선정 2026년 12월 5일, IonQ는 영국 정부의 ProQure Phase 1에 선정됐다고 발표했다. 계약 규모는 1,290만 파운드(약 1,670만 달러)이며, Oxford에서 256큐비트 양자컴퓨터 OCTET을 제작해 NQCC에 배치할 계획이다. 특히 눈에 띄는 것은 약 30m2(9평)의 설치 면적, 40kW 미만의 소비전력, 클린룸이 필요 없는 풀스택 시스템이라는 목표다. 이번 발표는 Oxford Ionics 인수와 Superion 로드맵, 영국의 국가 양자 전략을 함께 놓고 봐야 한다. 기존 포스팅에서 분석한 내용은 간략히 연결하고 이번 계약의 새로운 의미를 중심으로 살펴본다. IonQ 공식 발표 (2026-12-05) 영국 정부 선정 발표 ✅ 1. ProQure 선정 내용 충실....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDZfODMg/MDAxNzk2NTA0MjA2MDQ4.atel78DhjZhtBUMFTJY2uBRkXU7_1KVNcG03UI4CwSUg.7CloJXpIduD59vBoDuq1B1487DBolT2VJTKLcmEITF4g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sun, 06 Dec 2026 06:05:24 +0900</pubDate>
-                <tag><![CDATA[IonQ,아이온큐,OxfordIonics,ProQure,OCTET,QuARTET,NQCC,Superion,양자컴퓨터,이온트랩,양자오류정정,DARPA,FTQC,양자컴퓨팅]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

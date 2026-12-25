@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 892,
+  "totalArchivedPosts": 893,
   "posts": [
+    {
+      "date": "2026-12-25",
+      "published": "2026-12-25T14:30:50+11:00",
+      "title": "Arm과 피지컬 AI ① QuEra의 레이저를 고치던 Claude 옆에 왜 Arm이 있을까?",
+      "logNo": "224530328152",
+      "source": "https://blog.naver.com/4-fire/224530328152?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-25-224530328152.md",
+      "content_source": "naver_post",
+      "characters": 20016
+    },
     {
       "date": "2026-12-24",
       "published": "2026-12-24T17:53:46+11:00",
