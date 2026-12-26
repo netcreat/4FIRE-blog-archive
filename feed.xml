@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sat, 26 Dec 2026 17:47:01 +0900</pubDate>
+            <pubDate>Sat, 26 Dec 2026 19:00:23 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224531681998?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224531681998</guid>
+                
+                <description><![CDATA[✅ Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?  액추에이터에서 시작해 Schaeffler와 Qualcomm의 주가까지 살펴본 이유 처음에는 Arm이 궁금했다. NVIDIA도 Arm의 설계를 쓰고 Qualcomm도 Arm의 명령어를 쓴다. 로봇 회사가 직접 반도체를 만들면 Arm이 제안할 제품이 하나 더 생긴다. 그렇다면 로봇 산업에 투자할 때 가장 먼저 사야 할 주식도 Arm일까? 여기서 두 가지가 마음에 걸렸다. 로봇 회사가 부품을 사는 데 가장 많은 돈을 쓰는 곳은 따로 있었다. 그리고 내가 Arm의 주주가 되려면 이미 시장이 그 기대에 얼마를 매겨 놓았는지부터 알아야 했다. 이번에는 주문서 세 장을 놓고 따져 봤....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjZfMTc2/MDAxNzk4Mjc0Njg2MjQ5.wt9rjDQpHy_ZUhRPQ7mojyAa_-gNVClXzOMSg0xXU2cg.ydsAASonFPNalpKUI_PVrCoXU9SZzbhrmPsPUXpPk14g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 26 Dec 2026 18:28:13 +0900</pubDate>
+                <tag><![CDATA[Arm,NVIDIA,Qualcomm,Schaeffler,ROBOTIS,RegalRexnord,HarmonicDriveSystems,Nabtesco,THK,피지컬AI,휴머노이드,액추에이터,로봇주]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 해시 기반 전자서명, PQSB 그리고 마이그레이션의 현실 2025년 11월에는 비트코인이 사용하는 암호학적 원리와 양자컴퓨터에 취약한 이유를 닉 카터의 분석을 바탕으로 살펴봤다. 2026년 12월에는 AI의 암호분석까지 화두가 되면서 양자내성 전환이 다시 중요한 논쟁으로 떠올랐다. 최근 사건과 커뮤니티 논쟁을 정리하는 과정에서 X의 엔팔좋아(@NPjoa_Hodl)님의 게시물 일부를 참고했다. 풍자적 표현은 사실로 인용하지 않고, 기술적 분석은 연구진의 공개 자료와 공식 제안을 바탕으로 별도로 진행했다. 이번 글은 기존에 다뤘던 암호학 설명을 반복하기보다는 해시 기반 서명의 원리, 프로토콜 변경 없이 가능한 PQSB, 그리고 실제 양자내....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDdfMjA3/MDAxNzk2NjM4MjA5MzMx.LXipfjulXzG7qXIF4npUqJBimKcQ3WZyUoH5-8j-QmUg.zhtoUjEVtWJHzMNxQ-NgpwVXlXZrLqjlj0FWro99b50g.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Mon, 07 Dec 2026 19:41:45 +0900</pubDate>
                 <tag><![CDATA[비트코인,양자컴퓨터,양자내성암호,PQC,PQSB,Lamport,ECC,SHA256,QDay,Bitcoin,EspressoSystems,UTXO,암호학]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[투자일반]]></category>
-                <title><![CDATA[미국은 왜 스테이블코인에 베팅하는가?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224507569366?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224507569366</guid>
-                
-                <description><![CDATA[✅ 디지털 달러 패권 전쟁 2026년 12월 7일 기준. 미국은 GENIUS Act를 제정하고 암호화폐 시장 구조를 정비하는 CLARITY Act를 추진해 왔다. 그런데 스테이블코인 시장은 최근 정체되고 있다. 이미 달러를 사용할 수 있는 사람이 달러를 디지털 코인으로 바꿔 쓰는 것이 미국 정부에 무슨 이득이 있을까? 핵심은 결제 기술이 아니라 전 세계의 신규 달러 수요, 단기 국채 수요, 그리고 미래 금융시장의 결제 표준이다. 하지만 스테이블코인 발행량 증가가 국채 순수 신규 수요 증가를 의미하지는 않는다. 미국 정부와 은행, 발행사, 소비자의 이해관계도 서로 다르다. ✅ 1. 스테이블코인이란 무엇인가? - 카지노에서 사용하는 칩? 스테이블코인....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDdfOTkg/MDAxNzk2NjM3MzQ3Njcw.wh2TXFroWNuWTvUr8-I7SfBkpNyWGbn9gIpujwGYbesg.pHN9Ac77efZQ806ZZL3UOhNO0mWJLkOyKRu3RRxlkokg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Mon, 07 Dec 2026 19:04:47 +0900</pubDate>
-                <tag><![CDATA[스테이블코인,미국국채,달러패권,GENIUSAct,CLARITYAct,USDC,USDT,Circle,Coinbase,디지털달러,토큰화,RWA,양자보안]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

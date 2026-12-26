@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 895,
+  "totalArchivedPosts": 896,
   "posts": [
+    {
+      "date": "2026-12-26",
+      "published": "2026-12-26T20:28:13+11:00",
+      "title": "Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?",
+      "logNo": "224531681998",
+      "source": "https://blog.naver.com/4-fire/224531681998?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-26-224531681998.md",
+      "content_source": "naver_post",
+      "characters": 39535
+    },
     {
       "date": "2026-12-26",
       "published": "2026-12-26T12:27:54+11:00",
