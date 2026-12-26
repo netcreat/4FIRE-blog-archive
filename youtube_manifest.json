@@ -205,6 +205,9 @@
     },
     "224528451112": {
       "omXPj7jYOx8": "YouTube"
+    },
+    "224529412442": {
+      "1yyZfxWPBVM": "YouTube"
     }
   },
   "unmatched": {
@@ -419,6 +422,16 @@
       "naver": [
         "224527548718",
         "224528198697"
+      ],
+      "substack": []
+    },
+    "1yyZfxWPBVM": {
+      "views": 2,
+      "primary": "224529412442",
+      "title": "테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? | 피지컬 AI ⑥",
+      "published": "2026-12-26T11:28:15+00:00",
+      "naver": [
+        "224529412442"
       ],
       "substack": []
     }
@@ -3849,6 +3862,21 @@
       "checked": "2026-12-26T10:00:33+00:00",
       "views": 54,
       "views_checked": "2026-12-26T10:00:33+00:00"
+    },
+    "1yyZfxWPBVM": {
+      "attempted": "2026-12-26T11:58:50+00:00",
+      "history": [
+        {
+          "at": "2026-12-26T11:58:50+00:00",
+          "views": 2,
+          "source": "feed",
+          "card": "summary_large_image"
+        }
+      ],
+      "value": "summary_large_image",
+      "checked": "2026-12-26T11:58:50+00:00",
+      "views": 2,
+      "views_checked": "2026-12-26T11:58:50+00:00"
     }
   }
 }
