@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 894,
+  "totalArchivedPosts": 895,
   "posts": [
+    {
+      "date": "2026-12-26",
+      "published": "2026-12-26T12:27:54+11:00",
+      "title": "Arm과 피지컬 AI ③ Figure AI가 자체 칩을 만들면 Arm은 얼마를 더 벌까?",
+      "logNo": "224531217038",
+      "source": "https://blog.naver.com/4-fire/224531217038?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-26-224531217038.md",
+      "content_source": "naver_post",
+      "characters": 18764
+    },
     {
       "date": "2026-12-25",
       "published": "2026-12-25T23:39:32+11:00",

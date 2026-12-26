@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sat, 26 Dec 2026 10:11:34 +0900</pubDate>
+            <pubDate>Sat, 26 Dec 2026 17:47:01 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[연재]]></category>
+                <title><![CDATA[Arm과 피지컬 AI ③ Figure AI가 자체 칩을 만들면 Arm은 얼마를 더 벌까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224531217038?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224531217038</guid>
+                
+                <description><![CDATA[✅ Arm과 피지컬 AI ③ Figure AI가 자체 칩을 만들면 Arm은 얼마를 더 벌까?  Zena CSS에서 AGI CPU까지, Arm의 로봇 반도체 영업 공고를 열어 봤다 로봇 회사가 NVIDIA에서 사 오던 컴퓨터를 내년부터 직접 만들기로 했다. NVIDIA 영업팀이라면 사라질 주문부터 계산할 것 같다. 그런데 그 컴퓨터 안에 CPU 설계를 공급하던 Arm의 영업팀이라면 어떨까? 기존에는 NVIDIA와 계약했다. 이번에는 로봇 회사를 직접 찾아가 볼 이유가 생겼다. 무엇을 팔면 될까? CPU 설계 하나만 넘겨주면 될까, 아니면 고객이 고생할 일을 미리 해 놓고 그만큼 더 받을 수 있을까? Arm의 매출이 늘어난다고 결론 내리기 전에, 기존 칩에서 받던 돈과 새 칩에서....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjZfMjQw/MDAxNzk4MjQ3MDA5NDky.1IFf0T8gBLD8yn4WDp0JbYOb8Q4lT6qvNdY_FNtAJJEg.5NrgfeV9kgJGvY9bx17atczs7WsUAANz5cL6VmDM760g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 26 Dec 2026 10:27:54 +0900</pubDate>
+                <tag><![CDATA[Arm,ZenaCSS,AGICPU,NVIDIA,Qualcomm,FigureAI,Tesla,ASIC,팹리스,반도체설계,휴머노이드,피지컬AI]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 디지털 달러 패권 전쟁 2026년 12월 7일 기준. 미국은 GENIUS Act를 제정하고 암호화폐 시장 구조를 정비하는 CLARITY Act를 추진해 왔다. 그런데 스테이블코인 시장은 최근 정체되고 있다. 이미 달러를 사용할 수 있는 사람이 달러를 디지털 코인으로 바꿔 쓰는 것이 미국 정부에 무슨 이득이 있을까? 핵심은 결제 기술이 아니라 전 세계의 신규 달러 수요, 단기 국채 수요, 그리고 미래 금융시장의 결제 표준이다. 하지만 스테이블코인 발행량 증가가 국채 순수 신규 수요 증가를 의미하지는 않는다. 미국 정부와 은행, 발행사, 소비자의 이해관계도 서로 다르다. ✅ 1. 스테이블코인이란 무엇인가? - 카지노에서 사용하는 칩? 스테이블코인....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDdfOTkg/MDAxNzk2NjM3MzQ3Njcw.wh2TXFroWNuWTvUr8-I7SfBkpNyWGbn9gIpujwGYbesg.pHN9Ac77efZQ806ZZL3UOhNO0mWJLkOyKRu3RRxlkokg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Mon, 07 Dec 2026 19:04:47 +0900</pubDate>
                 <tag><![CDATA[스테이블코인,미국국채,달러패권,GENIUSAct,CLARITYAct,USDC,USDT,Circle,Coinbase,디지털달러,토큰화,RWA,양자보안]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[브리핑]]></category>
-                <title><![CDATA[미국 증시 주간 브리핑(2026 W49) — AI 수익성 검증과 양자보안 전환]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224505852669?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224505852669</guid>
-                
-                <description><![CDATA[✅ 이번 주 핵심 요약 금요일 AI 관련주 급락으로 주초 상승분이 대부분 사라졌다. 그러나 반도체 주간 지수는 상승했고 중소형주도 상대적으로 견조했다. AI 수익화, 반도체 공시 신뢰성, 양자내성암호 전환이 핵심 쟁점이다. IonQ의 인도 협력과 주말 영국 정부 프로그램 선정은 상업화와 공공 조달을 구분해 평가할 필요가 있다. ✅ 1. 미국 증시 주간 수익률 주간 수익률은 직전 금요일 대비 가격 변동이다. Russell 수치는 반올림된 보도값이다. AP / 시장 집계 / 반도체 집계 전 산업의 종가 기반 주간 수익률은 확보하지 못했다. 아래 산업 평가는 수익률이 아니라 뉴스 기반 분석이다. ✅ 2. 산업별 흐름과 투자 시그널 DOE 신규 대형 지....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDZfMTU3/MDAxNzk2NTIzODIxMDE2.O8gaT7HFVjfl3I0qDWzfWKYKtGozQCfhT8xF6pFHc4cg.vVsIkIMAVfKmjdiLiuLTvl0HWasKMlsOVKgtxjnatZkg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sun, 06 Dec 2026 11:27:40 +0900</pubDate>
-                <tag><![CDATA[미국증시,주간브리핑,AI,NVDA,IONQ,양자컴퓨팅,PQC,Bitcoin,MSFT,NSA,ProQure]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

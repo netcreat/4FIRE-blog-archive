@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-26T01:11:52+00:00_
+_Automatically generated: 2026-12-26T08:47:17+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,11 +10,11 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 ## Latest YouTube videos
 
-- [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) · 🟠 Player · 46 views (Δ —)
-- [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) · 🟠 Player · 100 views (Δ +19)
-- [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) · 🟠 Player · 599 views (Δ +1)
-- [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) · 🟠 Player · 112 views (Δ +4)
-- [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) · 🟢 Large · 110 views (Δ +1)
+- [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) · 🟠 Player · 36 views (Δ -10)
+- [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) · 🟠 Player · 113 views (Δ +13)
+- [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) · 🟠 Player · 606 views (Δ +7)
+- [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) · 🟠 Player · 126 views (Δ +14)
+- [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) · 🟢 Large · 121 views (Δ +11)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -22,13 +22,14 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 894 | 143 | 749 | 0 | 2 |
-| Recent 90 days (2026-09-26 → 2026-12-25) | 184 | 95 | 87 | 0 | 2 |
+| All | 895 | 143 | 750 | 0 | 2 |
+| Recent 90 days (2026-09-27 → 2026-12-26) | 184 | 94 | 88 | 0 | 2 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-26 | [Arm과 피지컬 AI ③ Figure AI가 자체 칩을 만들면 Arm은 얼마를 더 벌까?](posts/2026/2026-12-26-224531217038.md) | ❌ Missing | — | — | `224531217038` |
 | 2026-12-25 | [Arm과 피지컬 AI ② 휴머노이드 한 대에 Intel CPU 두 개와 NVIDIA가 함께 들어간 이유](posts/2026/2026-12-25-224530804399.md) | ❌ Missing | — | — | `224530804399` |
 | 2026-12-25 | [Arm과 피지컬 AI ① QuEra의 레이저를 고치던 Claude 옆에 왜 Arm이 있을까?](posts/2026/2026-12-25-224530328152.md) | ❌ Missing | — | — | `224530328152` |
 | 2026-12-24 | [피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)](posts/2026/2026-12-24-224529440246.md) | ❌ Missing | — | — | `224529440246` |
@@ -58,6 +59,5 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-16 | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](posts/2026/2026-12-16-224518759365.md) | ✅ Published | [IonQ의 분산 양자컴퓨팅, 10kHz의 의미](https://netcreat.substack.com/p/ionq-10khz)<br>[YouTube](https://www.youtube.com/watch?v=W6RltVnKYAU) | 🟠 Player | `224518759365` |
 | 2026-12-15 | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](posts/2026/2026-12-15-224517648610.md) | ✅ Published | [IonQ의 9월 ECC 모델과 12월 분산 Walking Cat](https://netcreat.substack.com/p/ionq-9-ecc-12-walking-cat)<br>[YouTube](https://www.youtube.com/watch?v=i95v2oJIbac) | 🟠 Player | `224517648610` |
 | 2026-12-15 | [아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?](posts/2026/2026-12-15-224516546193.md) | ❌ Missing | — | — | `224516546193` |
-| 2026-12-14 | [아제르바이잔은 왜 아이온큐와 손을 잡았나?](posts/2026/2026-12-14-224516196989.md) | ❌ Missing | — | — | `224516196989` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

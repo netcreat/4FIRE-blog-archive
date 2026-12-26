@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:11:52+00:00",
+  "generated_at": "2026-12-26T08:47:17+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,25 +28,39 @@
     }
   },
   "summary": {
-    "total": 894,
+    "total": 895,
     "published": 143,
-    "missing": 749,
+    "missing": 750,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-26",
-    "end": "2026-12-25",
+    "start": "2026-09-27",
+    "end": "2026-12-26",
     "total": 184,
-    "published": 95,
-    "missing": 87,
+    "published": 94,
+    "missing": 88,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-26",
+        "title": "Arm과 피지컬 AI ③ Figure AI가 자체 칩을 만들면 Arm은 얼마를 더 벌까?",
+        "logNo": "224531217038",
+        "url": "https://blog.naver.com/4-fire/224531217038?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-26-224531217038.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-25",
