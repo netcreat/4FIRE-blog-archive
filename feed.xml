@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sat, 26 Dec 2026 19:00:23 +0900</pubDate>
+            <pubDate>Sat, 26 Dec 2026 21:00:21 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[Usual Life]]></category>
+                <title><![CDATA[얼음이 없이 보낸 Summer Christmas]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224531737926?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224531737926</guid>
+                
+                <description><![CDATA[✅ 채소는 어는데 얼음은 안 얼었다 | LG GF-L708PL 제빙기 수리 후기 크리스마스 당일날은 마트를 비롯한 대부분의 업소가 문을 닫는다. 그런데, 제빙 기능이 있는 냉장고가 망가져서 얼음통이 비어 있었다. 제빙기능 덕분에 냉동실에서 따로 얼음을 만들지 않고 있었기 때문에 난감했다. 왼쪽 야채칸에 넣어 둔 채소는 얼어 버리는데, 정작 얼어야 할 제빙기에서는 얼음이 하나도 안 만들어졌다. 정수기 물은 잘 나왔다. 냉장고 앞에 있는 Ice On/Off 버튼을 3초간 눌러 제빙 기능을 끄고 반나절 뒤 다시 켰다. 그래도 얼음은 생기지 않았다. 나중에 설명서를 보니 이 버튼은 자동 제빙을 켜고 끄는 기능이었다. 반나절 꺼 뒀다고 안쪽까지 다....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjZfMjIw/MDAxNzk4MjgwNTA2MTEw.-LkO-PHHIr5jKJosJ-V1JmN2J7wifjWaDgneXj0viS4g.VPCt8VEGD4Qsit_l0L4Q2X0gzx4_mfJkjPq2jGufgsIg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 26 Dec 2026 19:35:26 +0900</pubDate>
+                <tag><![CDATA[LG냉장고,GFL708PL,제빙기,아이스메이커,얼음이안얼때,냉장고수리,제빙기결빙,시드니생활]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 기존 네트워크를 바꾸지 않고 양자 시대에 대비한다 2026년 12월 7일(미국 현지 발표일), IonQ의 Quantum Platform 책임자 Jordan Shapiro와 Field Quantum Security Officer Simon Sinisha Patkovic이 공동으로 기업 보안 전략을 설명하는 글을 발표했다. 이 글은 Elisity의 신원 기반 접근 제어와 IonQ의 양자내성 키 공급 기술을 하나의 기업 보안 전략으로 묶어, CIO와 CISO가 지금 무엇을 해야 하는지 구체적으로 제시한다. 특히 주목할 점은 업그레이드할 수 없는 장비는 접근을 제한하고, 기존 암호화 장비가 외부 키를 받아들일 수 있다면 데이터 경로를 그대로 유지하면서 양자내성 키를 공급한다는 두 가지 전략이다. 다만 공식 글....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMTAy/MDAxNzk2NjgxMzE2NDI0.cr_wDMfC6ce1C4ujz5hVI733SM8b_WwbjuQsBMWLwLUg.wd7amEmpX_ORXmIi050hPmBc_Sgnpl4MSYYIctguhywg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 08 Dec 2026 07:13:38 +0900</pubDate>
                 <tag><![CDATA[IonQ,아이온큐,Elisity,IDQuantique,IDQ,PQC,QKD,QSPM,ZeroTrust,Microsegmentation,CryptoAgility,양자보안,양자내성암호]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[투자일반]]></category>
-                <title><![CDATA[비트코인은 양자내성으로 전환할 수 있을까?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224507606703?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224507606703</guid>
-                
-                <description><![CDATA[✅ 해시 기반 전자서명, PQSB 그리고 마이그레이션의 현실 2025년 11월에는 비트코인이 사용하는 암호학적 원리와 양자컴퓨터에 취약한 이유를 닉 카터의 분석을 바탕으로 살펴봤다. 2026년 12월에는 AI의 암호분석까지 화두가 되면서 양자내성 전환이 다시 중요한 논쟁으로 떠올랐다. 최근 사건과 커뮤니티 논쟁을 정리하는 과정에서 X의 엔팔좋아(@NPjoa_Hodl)님의 게시물 일부를 참고했다. 풍자적 표현은 사실로 인용하지 않고, 기술적 분석은 연구진의 공개 자료와 공식 제안을 바탕으로 별도로 진행했다. 이번 글은 기존에 다뤘던 암호학 설명을 반복하기보다는 해시 기반 서명의 원리, 프로토콜 변경 없이 가능한 PQSB, 그리고 실제 양자내....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDdfMjA3/MDAxNzk2NjM4MjA5MzMx.LXipfjulXzG7qXIF4npUqJBimKcQ3WZyUoH5-8j-QmUg.zhtoUjEVtWJHzMNxQ-NgpwVXlXZrLqjlj0FWro99b50g.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Mon, 07 Dec 2026 19:41:45 +0900</pubDate>
-                <tag><![CDATA[비트코인,양자컴퓨터,양자내성암호,PQC,PQSB,Lamport,ECC,SHA256,QDay,Bitcoin,EspressoSystems,UTXO,암호학]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

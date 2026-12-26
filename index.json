@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 896,
+  "totalArchivedPosts": 897,
   "posts": [
+    {
+      "date": "2026-12-26",
+      "published": "2026-12-26T21:35:26+11:00",
+      "title": "얼음이 없이 보낸 Summer Christmas",
+      "logNo": "224531737926",
+      "source": "https://blog.naver.com/4-fire/224531737926?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-26-224531737926.md",
+      "content_source": "naver_post",
+      "characters": 5629
+    },
     {
       "date": "2026-12-26",
       "published": "2026-12-26T20:28:13+11:00",
