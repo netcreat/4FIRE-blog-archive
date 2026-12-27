@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sun, 27 Dec 2026 06:50:40 +0900</pubDate>
+            <pubDate>Sun, 27 Dec 2026 13:23:11 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[브리핑]]></category>
+                <title><![CDATA[미국 증시 주간 브리핑 (2026 W52) — 반도체의 역주행, AI 투자와 자금조달의 명암]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224532302593?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224532302593</guid>
+                
+                <description><![CDATA[✅ 이번 주 핵심 요약  미국 증시: 주요 4대 지수 상승에도 SOX -4.43%  AI·반도체: 첨단 수출통제와 SK hynix $10B 펀드 투자 ⚛️ 양자산업: IonQ 재판매 등록, LR-QAOA 연구와 Marvell PQC 인증  IONQ 옵션 수급: 주간 -15.52%, Call Wall $40→$35, IV -9.1%p  우주산업: Rocket Lab LOXSAT 발사 성공  피지컬 AI: Renesas 휴머노이드 반도체 협력  자금 이동: BTC +9.14%, 현물 ETF 소폭 순유입  거시경제: 3분기 GDP 4.3%, 11월 PCE 3.8% ✅ 1. 주요 지수 및 시장 동향 주식은 12월 18일 대비 24일 미국 정규장 종가, BTC는 12월 18일 대비 25일 UTC 확정 일봉 기준이다. 25일은 크리스마스 휴장이다. 주요 4대....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjdfMjcx/MDAxNzk4MzM2MTY4MTEy.y92rZ_7dJV_Vb70RQDmYPnAQlQaN8NePVYj1npYRrwog.gGDBgCuOM2AqifGh1B_wVzQCChKDG-lWeANBnWRbDTMg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sun, 27 Dec 2026 10:57:29 +0900</pubDate>
+                <tag><![CDATA[미국증시,주간브리핑,양자컴퓨팅,반도체,인공지능,우주산업,원자력]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 유타주 Notch 계약부터 2027년 신규 수주 후보까지 2026년 12월 7일 미국 현지 시간, IonQ는 유타주의 민간 클라우드 기업 Notch Compute와 3년간 양자컴퓨팅·보안·센싱 제품 및 서비스를 공급하는 계획을 발표했다. 공식 자료 이번 계약에서 중요한 것은 Tempo 한 대보다 민간 자본이 복수 제품을 구매하고 다시 최종 고객에게 서비스하는 사업 모델이다. 미국 주별 양자 정책, 지역 거점 계약, 순수 민간 수요, 관계사 거래 및 향후 수주 후보를 나누어 살펴본다. 기준일은 2026년 12월 8일(시드니)이다. 공개 발표를 기준으로 한 주요 사례 목록이다. 비공개 계약을 포함한 전수 목록은 아니며, 계약 금액은 미국 달러 기준이다. ✅ 1. Not....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMjU4/MDAxNzk2Njg1NzE2OTk5.FcagT-eL_hRzkKIsL4m5pXwQ2M3VRGDuCfKFZs65pKYg.7CxKzwJ8XA-Tu3U0xRZcPrSIbooeiD1xh79oPdyUGSEg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 08 Dec 2026 08:37:13 +0900</pubDate>
                 <tag><![CDATA[아이온큐,IONQ,NotchCompute,HorizonQuantum,SDT,QuantumBasel,Congruity360,SkyWater,Qolab,DWave,Elisity,IDQuantique,FloridaLambdaRail,FIU,Superion256,Tempo,양자컴퓨팅,양자보안,크로스셀링,민간계약,AQ]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ가 공개한 Elisity와 IDQ의 연결고리]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224508061350?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224508061350</guid>
-                
-                <description><![CDATA[✅ 기존 네트워크를 바꾸지 않고 양자 시대에 대비한다 2026년 12월 7일(미국 현지 발표일), IonQ의 Quantum Platform 책임자 Jordan Shapiro와 Field Quantum Security Officer Simon Sinisha Patkovic이 공동으로 기업 보안 전략을 설명하는 글을 발표했다. 이 글은 Elisity의 신원 기반 접근 제어와 IonQ의 양자내성 키 공급 기술을 하나의 기업 보안 전략으로 묶어, CIO와 CISO가 지금 무엇을 해야 하는지 구체적으로 제시한다. 특히 주목할 점은 업그레이드할 수 없는 장비는 접근을 제한하고, 기존 암호화 장비가 외부 키를 받아들일 수 있다면 데이터 경로를 그대로 유지하면서 양자내성 키를 공급한다는 두 가지 전략이다. 다만 공식 글....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMTAy/MDAxNzk2NjgxMzE2NDI0.cr_wDMfC6ce1C4ujz5hVI733SM8b_WwbjuQsBMWLwLUg.wd7amEmpX_ORXmIi050hPmBc_Sgnpl4MSYYIctguhywg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Tue, 08 Dec 2026 07:13:38 +0900</pubDate>
-                <tag><![CDATA[IonQ,아이온큐,Elisity,IDQuantique,IDQ,PQC,QKD,QSPM,ZeroTrust,Microsegmentation,CryptoAgility,양자보안,양자내성암호]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

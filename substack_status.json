@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:50:58+00:00",
+  "generated_at": "2026-12-27T04:23:34+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,25 +28,39 @@
     }
   },
   "summary": {
-    "total": 897,
+    "total": 898,
     "published": 143,
-    "missing": 752,
+    "missing": 753,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-27",
-    "end": "2026-12-26",
+    "start": "2026-09-28",
+    "end": "2026-12-27",
     "total": 186,
-    "published": 94,
-    "missing": 90,
+    "published": 93,
+    "missing": 91,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-27",
+        "title": "미국 증시 주간 브리핑 (2026 W52) — 반도체의 역주행, AI 투자와 자금조달의 명암",
+        "logNo": "224532302593",
+        "url": "https://blog.naver.com/4-fire/224532302593?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-27-224532302593.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-26",
