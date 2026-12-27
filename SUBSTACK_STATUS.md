@@ -1,11 +1,9 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-27T05:46:53+00:00_
+_Automatically generated: 2026-12-27T13:18:41+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
-
-> ⚠️ YouTube feed unavailable. Previously saved links retained.
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -13,13 +11,14 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 898 | 143 | 753 | 0 | 2 |
-| Recent 90 days (2026-09-28 → 2026-12-27) | 186 | 93 | 91 | 0 | 2 |
+| All | 899 | 143 | 754 | 0 | 2 |
+| Recent 90 days (2026-09-28 → 2026-12-27) | 187 | 93 | 92 | 0 | 2 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-27 | [AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?](posts/2026/2026-12-27-224532831101.md) | ❌ Missing | — | — | `224532831101` |
 | 2026-12-27 | [미국 증시 주간 브리핑 (2026 W52) — 반도체의 역주행, AI 투자와 자금조달의 명암](posts/2026/2026-12-27-224532302593.md) | ❌ Missing | — | — | `224532302593` |
 | 2026-12-26 | [얼음이 없이 보낸 Summer Christmas](posts/2026/2026-12-26-224531737926.md) | ❌ Missing | — | — | `224531737926` |
 | 2026-12-26 | [Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?](posts/2026/2026-12-26-224531681998.md) | ❌ Missing | — | — | `224531681998` |
@@ -209,10 +208,11 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 
 ## Missing from Substack
 
-Total missing: **753**
+Total missing: **754**
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-27 | [AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?](posts/2026/2026-12-27-224532831101.md) | ❌ Missing | — | — | `224532831101` |
 | 2026-12-27 | [미국 증시 주간 브리핑 (2026 W52) — 반도체의 역주행, AI 투자와 자금조달의 명암](posts/2026/2026-12-27-224532302593.md) | ❌ Missing | — | — | `224532302593` |
 | 2026-12-26 | [얼음이 없이 보낸 Summer Christmas](posts/2026/2026-12-26-224531737926.md) | ❌ Missing | — | — | `224531737926` |
 | 2026-12-26 | [Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?](posts/2026/2026-12-26-224531681998.md) | ❌ Missing | — | — | `224531681998` |
@@ -991,21 +991,21 @@ No changes detected yet.
 
 | Video | X Card | Card checked | Embed | Views | Δ | Views checked |
 |---|---|---|---|---:|---:|---|
-| [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 19 | +16 | 2026-12-27T05:46:38+00:00 |
-| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 41 | +1 | 2026-12-27T05:46:38+00:00 |
-| [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 127 | +10 | 2026-12-27T05:46:38+00:00 |
-| [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 131 | +0 | 2026-12-27T05:46:38+00:00 |
-| [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 631 | +0 | 2026-12-27T05:46:38+00:00 |
-| [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2026-12-26T21:50:43+00:00 | — | 138 | +3 | 2026-12-26T21:50:43+00:00 |
-| [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2026-12-26T10:00:33+00:00 | — | 143 | +3 | 2026-12-26T21:50:43+00:00 |
-| [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 197 | +62 | 2026-12-27T04:23:20+00:00 |
-| [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) | 🟢 Large | 2026-12-26T12:00:25+00:00 | — | 500 | +3 | 2026-12-26T21:50:43+00:00 |
-| [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) | 🟠 Player | 2026-12-26T17:40:33+00:00 | — | 230 | +1 | 2026-12-26T21:50:43+00:00 |
-| [앱셀레라(ABCL) 1부 \| 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?](https://www.youtube.com/watch?v=Zl5u6ueVngU) | 🟠 Player | 2026-12-26T12:00:25+00:00 | — | 378 | +0 | 2026-12-26T21:50:43+00:00 |
-| [동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? \| 피지컬 AI ③](https://www.youtube.com/watch?v=iNfwxcQ4duc) | 🟠 Player | 2026-12-26T08:47:04+00:00 | — | 158 | +0 | 2026-12-26T21:50:43+00:00 |
-| [그림을 그리던 AI는 어떻게 로봇의 손을 움직일까? \| 피지컬 AI ②](https://www.youtube.com/watch?v=YlvG5o23SOM) | 🟢 Large | 2026-12-26T08:47:04+00:00 | — | 104 | +0 | 2026-12-26T21:50:43+00:00 |
-| [로봇이 전선을 놓쳤다. 그다음은? \| 성공률 90%인 두 로봇, 생산량이 다른 이유 \| 피지컬 AI ①](https://www.youtube.com/watch?v=5UW9eJQDp0w) | 🟠 Player | 2026-12-26T10:00:33+00:00 | — | 144 | +0 | 2026-12-26T21:50:43+00:00 |
-| [아이온큐의 10kHz, 왜 2,856개가 223개로 줄었을까? \| 양자 메모리와 분산 양자컴퓨팅](https://www.youtube.com/watch?v=W6RltVnKYAU) | 🟠 Player | 2026-12-26T10:00:33+00:00 | — | 226 | +0 | 2026-12-26T21:50:43+00:00 |
+| [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 81 | — | 2026-12-27T13:18:28+00:00 |
+| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-27T13:18:28+00:00 | — | 47 | +33 | 2026-12-27T13:18:28+00:00 |
+| [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 189 | +95 | 2026-12-27T13:18:28+00:00 |
+| [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 133 | +4 | 2026-12-27T13:18:28+00:00 |
+| [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 635 | +12 | 2026-12-27T13:18:28+00:00 |
+| [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2026-12-26T21:50:43+00:00 | — | 139 | +1 | 2026-12-27T13:18:28+00:00 |
+| [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2026-12-26T10:00:33+00:00 | — | 151 | +8 | 2026-12-27T13:18:28+00:00 |
+| [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 206 | +15 | 2026-12-27T13:18:28+00:00 |
+| [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) | 🟢 Large | 2026-12-26T12:00:25+00:00 | — | 502 | +2 | 2026-12-27T13:18:28+00:00 |
+| [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) | 🟠 Player | 2026-12-26T17:40:33+00:00 | — | 240 | +10 | 2026-12-27T13:18:28+00:00 |
+| [앱셀레라(ABCL) 1부 \| 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?](https://www.youtube.com/watch?v=Zl5u6ueVngU) | 🟠 Player | 2026-12-26T12:00:25+00:00 | — | 383 | +5 | 2026-12-27T13:18:28+00:00 |
+| [동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? \| 피지컬 AI ③](https://www.youtube.com/watch?v=iNfwxcQ4duc) | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 158 | +0 | 2026-12-27T13:18:28+00:00 |
+| [그림을 그리던 AI는 어떻게 로봇의 손을 움직일까? \| 피지컬 AI ②](https://www.youtube.com/watch?v=YlvG5o23SOM) | 🟢 Large | 2026-12-27T13:18:28+00:00 | — | 105 | +1 | 2026-12-27T13:18:28+00:00 |
+| [로봇이 전선을 놓쳤다. 그다음은? \| 성공률 90%인 두 로봇, 생산량이 다른 이유 \| 피지컬 AI ①](https://www.youtube.com/watch?v=5UW9eJQDp0w) | 🟠 Player | 2026-12-26T10:00:33+00:00 | — | 146 | +2 | 2026-12-27T13:18:28+00:00 |
+| [아이온큐의 10kHz, 왜 2,856개가 223개로 줄었을까? \| 양자 메모리와 분산 양자컴퓨팅](https://www.youtube.com/watch?v=W6RltVnKYAU) | 🟠 Player | 2026-12-26T10:00:33+00:00 | — | 226 | +0 | 2026-12-27T13:18:28+00:00 |
 | [아이온큐 워킹 캣, 19개 모듈을 연결하면 어디서 막힐까? \| 분산 양자컴퓨팅의 네트워크 병목](https://www.youtube.com/watch?v=i95v2oJIbac) | 🟠 Player | 2026-12-26T10:00:33+00:00 | — | 227 | +0 | 2026-12-26T21:50:43+00:00 |
 | [아이온큐 자회사 IDQ, 양자 키를 어떻게 97% 아낄까? \| 암호화 키 중계(EKR)](https://www.youtube.com/watch?v=Ed9Jz-fWiqs) | 🟠 Player | 2026-12-26T10:00:33+00:00 | — | 222 | +0 | 2026-12-26T10:00:33+00:00 |
 | [Quantum City](https://www.youtube.com/watch?v=UOj0U4eFZgM) | 🟠 Player | 2026-12-26T12:00:25+00:00 | — | 199 | — | 2026-12-26T12:00:25+00:00 |
@@ -1054,14 +1054,14 @@ No changes detected yet.
 | [4wPvl63vW9s](https://www.youtube.com/watch?v=4wPvl63vW9s) · 223922572470 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 96 | +0 | 2026-12-27T05:46:38+00:00 |
 | [3j2mB1tn1XA](https://www.youtube.com/watch?v=3j2mB1tn1XA) · 223922572470 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 140 | +1 | 2026-12-27T05:46:38+00:00 |
 | [41Sjem8a60w](https://www.youtube.com/watch?v=41Sjem8a60w) · 224292357515 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 322 | +0 | 2026-12-27T05:46:38+00:00 |
-| [WdpptKYzMLU](https://www.youtube.com/watch?v=WdpptKYzMLU) · 224292088324 | 🟠 Player | 2026-12-26T08:47:04+00:00 | — | 255 | +0 | 2026-12-26T08:47:04+00:00 |
-| [YwWHnFiQttA](https://www.youtube.com/watch?v=YwWHnFiQttA) · 224291829759 | 🟠 Player | 2026-12-26T08:47:04+00:00 | — | 193 | +0 | 2026-12-26T08:47:04+00:00 |
-| [NFK_fXL8IP4](https://www.youtube.com/watch?v=NFK_fXL8IP4) · 224291366321 | 🟠 Player | 2026-12-26T08:47:04+00:00 | — | 132 | +0 | 2026-12-26T08:47:04+00:00 |
-| [v-rfbYJntcY](https://www.youtube.com/watch?v=v-rfbYJntcY) · 224291212182 | 🟢 Large | 2026-12-26T08:47:04+00:00 | — | 210 | +0 | 2026-12-26T08:47:04+00:00 |
-| [HgIw1F2-0M0](https://www.youtube.com/watch?v=HgIw1F2-0M0) · 224291015454 | 🟢 Large | 2026-12-26T08:47:04+00:00 | — | 471 | +0 | 2026-12-26T08:47:04+00:00 |
-| [GeD2-1C1XKU](https://www.youtube.com/watch?v=GeD2-1C1XKU) · 224290687812 | 🟢 Large | 2026-12-26T08:47:04+00:00 | — | 167 | +0 | 2026-12-26T08:47:04+00:00 |
-| [L8nCDuYx4dI](https://www.youtube.com/watch?v=L8nCDuYx4dI) · 224290421134 | 🟠 Player | 2026-12-26T08:47:04+00:00 | — | 213 | +0 | 2026-12-26T08:47:04+00:00 |
-| [EQb0enMJutY](https://www.youtube.com/watch?v=EQb0enMJutY) · 224288821590 | 🟢 Large | 2026-12-26T08:47:04+00:00 | — | 323 | +0 | 2026-12-26T08:47:04+00:00 |
+| [WdpptKYzMLU](https://www.youtube.com/watch?v=WdpptKYzMLU) · 224292088324 | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 255 | +0 | 2026-12-27T13:18:28+00:00 |
+| [YwWHnFiQttA](https://www.youtube.com/watch?v=YwWHnFiQttA) · 224291829759 | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 193 | +0 | 2026-12-27T13:18:28+00:00 |
+| [NFK_fXL8IP4](https://www.youtube.com/watch?v=NFK_fXL8IP4) · 224291366321 | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 132 | +0 | 2026-12-27T13:18:28+00:00 |
+| [v-rfbYJntcY](https://www.youtube.com/watch?v=v-rfbYJntcY) · 224291212182 | 🟢 Large | 2026-12-27T13:18:28+00:00 | — | 210 | +0 | 2026-12-27T13:18:28+00:00 |
+| [HgIw1F2-0M0](https://www.youtube.com/watch?v=HgIw1F2-0M0) · 224291015454 | 🟢 Large | 2026-12-27T13:18:28+00:00 | — | 472 | +1 | 2026-12-27T13:18:28+00:00 |
+| [GeD2-1C1XKU](https://www.youtube.com/watch?v=GeD2-1C1XKU) · 224290687812 | 🟢 Large | 2026-12-27T13:18:28+00:00 | — | 167 | +0 | 2026-12-27T13:18:28+00:00 |
+| [L8nCDuYx4dI](https://www.youtube.com/watch?v=L8nCDuYx4dI) · 224290421134 | 🟠 Player | 2026-12-27T13:18:28+00:00 | — | 213 | +0 | 2026-12-27T13:18:28+00:00 |
+| [EQb0enMJutY](https://www.youtube.com/watch?v=EQb0enMJutY) · 224288821590 | 🟢 Large | 2026-12-27T13:18:28+00:00 | — | 323 | +0 | 2026-12-27T13:18:28+00:00 |
 | [VMV7Bog9lQc](https://www.youtube.com/watch?v=VMV7Bog9lQc) · 224288393273 | 🟠 Player | 2026-12-26T10:00:33+00:00 | — | 467 | +0 | 2026-12-26T10:00:33+00:00 |
 | [jxVS-i_dxAY](https://www.youtube.com/watch?v=jxVS-i_dxAY) · 224288391936 | 🟢 Large | 2026-12-26T10:00:33+00:00 | — | 400 | +0 | 2026-12-26T10:00:33+00:00 |
 | [U3J36NWnzZU](https://www.youtube.com/watch?v=U3J36NWnzZU) · 224288145776 | 🟠 Player | 2026-12-26T10:00:33+00:00 | — | 274 | +0 | 2026-12-26T10:00:33+00:00 |
@@ -1073,10 +1073,11 @@ No changes detected yet.
 ## Full Naver archive
 
 <details>
-<summary>Show all 898 Naver posts</summary>
+<summary>Show all 899 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-27 | [AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?](posts/2026/2026-12-27-224532831101.md) | ❌ Missing | — | — | `224532831101` |
 | 2026-12-27 | [미국 증시 주간 브리핑 (2026 W52) — 반도체의 역주행, AI 투자와 자금조달의 명암](posts/2026/2026-12-27-224532302593.md) | ❌ Missing | — | — | `224532302593` |
 | 2026-12-26 | [얼음이 없이 보낸 Summer Christmas](posts/2026/2026-12-26-224531737926.md) | ❌ Missing | — | — | `224531737926` |
 | 2026-12-26 | [Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?](posts/2026/2026-12-26-224531681998.md) | ❌ Missing | — | — | `224531681998` |

@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sun, 27 Dec 2026 14:46:30 +0900</pubDate>
+            <pubDate>Sun, 27 Dec 2026 22:18:22 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자일반]]></category>
+                <title><![CDATA[AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224532831101?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224532831101</guid>
+                
+                <description><![CDATA[✅ NVIDIA, Synopsys 그리고 IonQ Zemax 없이 렌즈의 초점거리를 계산했다. 그 값이 맞는지 확인하려다 다시 Zemax를 만났다. 얼마 전 AI와 무료 프로그램으로 렌즈를 설계할 수 있으니 이제 Ansys Zemax OpticStudio와 작별해도 된다는 글을 봤다. 글에 나온 연 1만5,000달러는 모든 고객에게 적용되는 가격은 아니다. 미 해군 항공전센터의 2026년 7월 계약에서는 Premium 사용권 한 개가 연 1만1,190달러였다. 그 글과 함께 올라온 영상에서는 빛이 일곱 장의 렌즈를 통과하며 꺾이는 모습을 볼 수 있었다. 글쓴이는 Apple GPU로 빛의 경로를 계산했다고 설명했다.https://x.com/kenonews/status/2136241891033133295?WB=jl-24eGGgBeEiKY....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjdfMTYy/MDAxNzk4MzY4Njg4NDAy.YBO9rAAWjhPsk6p8z_qGCSWhUCJOBUan5LvrYKevgp4g.NPtgxtiUEQnN2HnjeTYnESj_vlRP6vre0zurqHfegaUg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sun, 27 Dec 2026 19:45:33 +0900</pubDate>
+                <tag><![CDATA[NVIDIA,Synopsys,IonQ,Ansys,Zemax,Optiland,OpenUSD,CAE,Autopilot,양자컴퓨팅,기술적해자]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ IonQ의 양자보안 경쟁력 — Q-Day보다 먼저 찾아오는 구축 병목(Deployment Bottleneck) 12월 7일 Decode39에 공개된 IonQ Italia CEO 마르코 피스토이아(Marco Pistoia)의 인터뷰는 양자보안 시장의 수요뿐 아니라 실제 전환을 완료할 수 있는 시간에 주목하게 한다. 양자컴퓨터가 언제 기존 암호를 위협할 것인지도 중요하지만, 그 전에 수많은 기업이 얼마나 빠르게 보안 체계를 전환할 수 있는지가 더 현실적인 문제다. 이번 글의 핵심은 Mosca의 부등식에서 Y, 즉 전환 시간을 줄이는 것이 IonQ의 제품 통합 전략과 어떻게 연결되는가이다. 시장 수요와 공급 능력이라는 관점에, 공급된 제품을 실제 운영 환경에 설치하고 검증할 수 있는....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMTQg/MDAxNzk2NzAxNTEzMDY1.6PU4yxfvrGe1Es5u3AE92p5Emx1mX4--GpPpwVg5iRgg.BdQRZaXxTlx4IWSFrPb3CTKTDAeRs9wpz-Koa9ttwrUg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 08 Dec 2026 12:57:31 +0900</pubDate>
                 <tag><![CDATA[IonQ,아이온큐,MarcoPistoia,양자보안,PQC,QKD,Elisity,IDQuantique,MoscaInequality,DeploymentBottleneck,ZeroTrust,QSPM,CryptoAgility,QDay,HNDL,양자내성암호]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[IonQ의 민간 시장 확대와 크로스 셀링]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224508116028?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224508116028</guid>
-                
-                <description><![CDATA[✅ 유타주 Notch 계약부터 2027년 신규 수주 후보까지 2026년 12월 7일 미국 현지 시간, IonQ는 유타주의 민간 클라우드 기업 Notch Compute와 3년간 양자컴퓨팅·보안·센싱 제품 및 서비스를 공급하는 계획을 발표했다. 공식 자료 이번 계약에서 중요한 것은 Tempo 한 대보다 민간 자본이 복수 제품을 구매하고 다시 최종 고객에게 서비스하는 사업 모델이다. 미국 주별 양자 정책, 지역 거점 계약, 순수 민간 수요, 관계사 거래 및 향후 수주 후보를 나누어 살펴본다. 기준일은 2026년 12월 8일(시드니)이다. 공개 발표를 기준으로 한 주요 사례 목록이다. 비공개 계약을 포함한 전수 목록은 아니며, 계약 금액은 미국 달러 기준이다. ✅ 1. Not....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMjU4/MDAxNzk2Njg1NzE2OTk5.FcagT-eL_hRzkKIsL4m5pXwQ2M3VRGDuCfKFZs65pKYg.7CxKzwJ8XA-Tu3U0xRZcPrSIbooeiD1xh79oPdyUGSEg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Tue, 08 Dec 2026 08:37:13 +0900</pubDate>
-                <tag><![CDATA[아이온큐,IONQ,NotchCompute,HorizonQuantum,SDT,QuantumBasel,Congruity360,SkyWater,Qolab,DWave,Elisity,IDQuantique,FloridaLambdaRail,FIU,Superion256,Tempo,양자컴퓨팅,양자보안,크로스셀링,민간계약,AQ]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

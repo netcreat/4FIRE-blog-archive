@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:46:53+00:00",
+  "generated_at": "2026-12-27T13:18:41+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,9 +28,9 @@
     }
   },
   "summary": {
-    "total": 898,
+    "total": 899,
     "published": 143,
-    "missing": 753,
+    "missing": 754,
     "skip": 0,
     "check": 2
   },
@@ -38,15 +38,29 @@
     "days": 90,
     "start": "2026-09-28",
     "end": "2026-12-27",
-    "total": 186,
+    "total": 187,
     "published": 93,
-    "missing": 91,
+    "missing": 92,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-27",
+        "title": "AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?",
+        "logNo": "224532831101",
+        "url": "https://blog.naver.com/4-fire/224532831101?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-27-224532831101.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-27",

@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 898,
+  "totalArchivedPosts": 899,
   "posts": [
+    {
+      "date": "2026-12-27",
+      "published": "2026-12-27T21:45:33+11:00",
+      "title": "AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?",
+      "logNo": "224532831101",
+      "source": "https://blog.naver.com/4-fire/224532831101?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-27-224532831101.md",
+      "content_source": "naver_post",
+      "characters": 27365
+    },
     {
       "date": "2026-12-27",
       "published": "2026-12-27T12:57:29+11:00",
