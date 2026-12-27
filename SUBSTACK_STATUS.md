@@ -1,6 +1,6 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-27T04:23:34+00:00_
+_Automatically generated: 2026-12-27T05:46:53+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
@@ -991,11 +991,11 @@ No changes detected yet.
 
 | Video | X Card | Card checked | Embed | Views | Δ | Views checked |
 |---|---|---|---|---:|---:|---|
-| [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 3 | +1 | 2026-12-27T04:23:20+00:00 |
-| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-27T04:23:20+00:00 | — | 40 | — | 2026-12-27T04:23:20+00:00 |
-| [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 117 | — | 2026-12-27T04:23:20+00:00 |
-| [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 131 | — | 2026-12-27T04:23:20+00:00 |
-| [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 631 | +371 | 2026-12-27T04:23:20+00:00 |
+| [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 19 | +16 | 2026-12-27T05:46:38+00:00 |
+| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 41 | +1 | 2026-12-27T05:46:38+00:00 |
+| [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 127 | +10 | 2026-12-27T05:46:38+00:00 |
+| [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 131 | +0 | 2026-12-27T05:46:38+00:00 |
+| [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 631 | +0 | 2026-12-27T05:46:38+00:00 |
 | [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2026-12-26T21:50:43+00:00 | — | 138 | +3 | 2026-12-26T21:50:43+00:00 |
 | [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2026-12-26T10:00:33+00:00 | — | 143 | +3 | 2026-12-26T21:50:43+00:00 |
 | [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 197 | +62 | 2026-12-27T04:23:20+00:00 |
@@ -1044,16 +1044,16 @@ No changes detected yet.
 | [6nRBluKgpn0](https://www.youtube.com/watch?v=6nRBluKgpn0) · 224298264332 | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 143 | +0 | 2026-12-27T04:23:20+00:00 |
 | [UFHhHTBVWmo](https://www.youtube.com/watch?v=UFHhHTBVWmo) · 224300213615 | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 432 | +0 | 2026-12-27T04:23:20+00:00 |
 | [Q7btG-AdIPA](https://www.youtube.com/watch?v=Q7btG-AdIPA) · 224298965156 | 🟠 Player | 2026-12-27T04:23:20+00:00 | — | 177 | +0 | 2026-12-27T04:23:20+00:00 |
-| [mJXPwVnOUts](https://www.youtube.com/watch?v=mJXPwVnOUts) · 224298220473 | 🟢 Large | 2026-12-26T01:11:36+00:00 | — | 79 | +0 | 2026-12-26T01:11:36+00:00 |
-| [FcCBqHe4QUo](https://www.youtube.com/watch?v=FcCBqHe4QUo) · 224297955197 | 🟢 Large | 2026-12-26T01:11:36+00:00 | — | 130 | +0 | 2026-12-26T01:11:36+00:00 |
-| [3oEbx63r0vQ](https://www.youtube.com/watch?v=3oEbx63r0vQ) · 224296206770 | 🟢 Large | 2026-12-26T01:11:36+00:00 | — | 291 | +0 | 2026-12-26T01:11:36+00:00 |
-| [iRvKsonMr5Y](https://www.youtube.com/watch?v=iRvKsonMr5Y) · 224093293020 | 🟠 Player | 2026-12-26T01:11:36+00:00 | — | 219 | +0 | 2026-12-26T01:11:36+00:00 |
-| [Tu9w6kH0ZOg](https://www.youtube.com/watch?v=Tu9w6kH0ZOg) · 224091381043 | 🟠 Player | 2026-12-26T01:11:36+00:00 | — | 219 | +0 | 2026-12-26T01:11:36+00:00 |
-| [_t7yvb0K_N4](https://www.youtube.com/watch?v=_t7yvb0K_N4) · 223922874802 | 🟢 Large | 2026-12-26T01:11:36+00:00 | — | 117 | +1 | 2026-12-26T01:11:36+00:00 |
-| [mD3U6eP0KoM](https://www.youtube.com/watch?v=mD3U6eP0KoM) · 223922874802 | 🟢 Large | 2026-12-26T01:11:36+00:00 | — | 183 | +0 | 2026-12-26T01:11:36+00:00 |
-| [4wPvl63vW9s](https://www.youtube.com/watch?v=4wPvl63vW9s) · 223922572470 | 🟢 Large | 2026-12-26T01:11:36+00:00 | — | 96 | +0 | 2026-12-26T01:11:36+00:00 |
-| [3j2mB1tn1XA](https://www.youtube.com/watch?v=3j2mB1tn1XA) · 223922572470 | 🟢 Large | 2026-12-26T01:11:36+00:00 | — | 139 | +0 | 2026-12-26T01:11:36+00:00 |
-| [41Sjem8a60w](https://www.youtube.com/watch?v=41Sjem8a60w) · 224292357515 | 🟢 Large | 2026-12-26T01:11:36+00:00 | — | 322 | +1 | 2026-12-26T01:11:36+00:00 |
+| [mJXPwVnOUts](https://www.youtube.com/watch?v=mJXPwVnOUts) · 224298220473 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 79 | +0 | 2026-12-27T05:46:38+00:00 |
+| [FcCBqHe4QUo](https://www.youtube.com/watch?v=FcCBqHe4QUo) · 224297955197 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 130 | +0 | 2026-12-27T05:46:38+00:00 |
+| [3oEbx63r0vQ](https://www.youtube.com/watch?v=3oEbx63r0vQ) · 224296206770 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 291 | +0 | 2026-12-27T05:46:38+00:00 |
+| [iRvKsonMr5Y](https://www.youtube.com/watch?v=iRvKsonMr5Y) · 224093293020 | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 219 | +0 | 2026-12-27T05:46:38+00:00 |
+| [Tu9w6kH0ZOg](https://www.youtube.com/watch?v=Tu9w6kH0ZOg) · 224091381043 | 🟠 Player | 2026-12-27T05:46:38+00:00 | — | 219 | +0 | 2026-12-27T05:46:38+00:00 |
+| [_t7yvb0K_N4](https://www.youtube.com/watch?v=_t7yvb0K_N4) · 223922874802 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 117 | +0 | 2026-12-27T05:46:38+00:00 |
+| [mD3U6eP0KoM](https://www.youtube.com/watch?v=mD3U6eP0KoM) · 223922874802 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 183 | +0 | 2026-12-27T05:46:38+00:00 |
+| [4wPvl63vW9s](https://www.youtube.com/watch?v=4wPvl63vW9s) · 223922572470 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 96 | +0 | 2026-12-27T05:46:38+00:00 |
+| [3j2mB1tn1XA](https://www.youtube.com/watch?v=3j2mB1tn1XA) · 223922572470 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 140 | +1 | 2026-12-27T05:46:38+00:00 |
+| [41Sjem8a60w](https://www.youtube.com/watch?v=41Sjem8a60w) · 224292357515 | 🟢 Large | 2026-12-27T05:46:38+00:00 | — | 322 | +0 | 2026-12-27T05:46:38+00:00 |
 | [WdpptKYzMLU](https://www.youtube.com/watch?v=WdpptKYzMLU) · 224292088324 | 🟠 Player | 2026-12-26T08:47:04+00:00 | — | 255 | +0 | 2026-12-26T08:47:04+00:00 |
 | [YwWHnFiQttA](https://www.youtube.com/watch?v=YwWHnFiQttA) · 224291829759 | 🟠 Player | 2026-12-26T08:47:04+00:00 | — | 193 | +0 | 2026-12-26T08:47:04+00:00 |
 | [NFK_fXL8IP4](https://www.youtube.com/watch?v=NFK_fXL8IP4) · 224291366321 | 🟠 Player | 2026-12-26T08:47:04+00:00 | — | 132 | +0 | 2026-12-26T08:47:04+00:00 |
