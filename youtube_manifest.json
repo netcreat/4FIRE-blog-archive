@@ -208,6 +208,9 @@
     },
     "224529412442": {
       "1yyZfxWPBVM": "YouTube"
+    },
+    "224529440246": {
+      "TkL4m1QuvwI": "YouTube"
     }
   },
   "unmatched": {
@@ -432,6 +435,16 @@
       "published": "2026-12-26T11:28:15+00:00",
       "naver": [
         "224529412442"
+      ],
+      "substack": []
+    },
+    "TkL4m1QuvwI": {
+      "views": 2,
+      "primary": "224529440246",
+      "title": "로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? | 피지컬 AI ⑦ 완결",
+      "published": "2026-12-27T03:41:26+00:00",
+      "naver": [
+        "224529440246"
       ],
       "substack": []
     }
@@ -4300,6 +4313,22 @@
       "checked": "2026-12-26T21:50:43+00:00",
       "views": 14,
       "views_checked": "2026-12-26T21:50:43+00:00"
+    },
+    "TkL4m1QuvwI": {
+      "attempted": "2026-12-27T04:20:46+00:00",
+      "history": [
+        {
+          "at": "2026-12-27T04:20:46+00:00",
+          "views": 2,
+          "source": "watch",
+          "card": "player",
+          "embed": true
+        }
+      ],
+      "value": "player",
+      "checked": "2026-12-27T04:20:46+00:00",
+      "views": 2,
+      "views_checked": "2026-12-27T04:20:46+00:00"
     }
   }
 }
