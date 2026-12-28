@@ -97,6 +97,7 @@ class PublishingTests(unittest.TestCase):
         self.assertEqual(status.extract_original_naver_ids(f'<script>"Original Korean version: {source}"</script><p>Related: {other}</p>'), [])
         self.assertEqual(status.extract_original_naver_ids(f'<p>Original Korean version: <a href="{source}">read</a></p>'), ['224511359633'])
         self.assertEqual(status.extract_original_naver_ids(f'<p>네이버 원문: {source}</p>'), ['224511359633'])
+        self.assertEqual(status.extract_original_naver_ids(f'{source}\n{other}'), ['224511359633','224511646280'])
         self.assertEqual(status.extract_original_naver_ids(f'<h2>Original Korean versions</h2><ul><li><a href="{source}">Honeywell</a></li><li><a href="{other}">Optical clocks</a></li></ul>'), ['224511359633','224511646280'])
         self.assertEqual(status.extract_original_naver_ids('<p>Original Korean version: https://blog.naver.com/other/224511359633</p>'), [])
 

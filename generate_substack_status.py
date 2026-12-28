@@ -972,10 +972,12 @@ def extract_original_naver_ids(body: str) -> list[str]:
         is_label = bool(ORIGINAL_LABEL.match(label))
         bare_url = bool(naver_original_id(label))
         original_list_item = bool(ids) and (bare_url or pure_link)
-        if is_label or (original_section and original_list_item) or (not seen_text and bare_url):
+        opening_original = not seen_text and bare_url
+        if is_label or (original_section and original_list_item) or opening_original:
             result.update(ids)
-        # A heading-only label can be followed by a list of bare original URLs.
-        original_section = is_label or (original_section and original_list_item)
+        # Consecutive source-only rows in the opening or original section
+        # can be intentional combined editions. Do not publish the first alone.
+        original_section = is_label or opening_original or (original_section and original_list_item)
         seen_text = True
     return sorted(result)
 
