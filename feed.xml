@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Mon, 28 Dec 2026 20:31:41 +0900</pubDate>
+            <pubDate>Mon, 28 Dec 2026 23:43:54 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[덴마크 DTU, IonQ 위상 게이트 수의계약]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224534549537?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224534549537</guid>
+                
+                <description><![CDATA[✅ 덴마크 DTU가 원하는 IonQ 위상 게이트, 9개월 안에 48배 개선해야 할까? 덴마크 공과대학교(DTU)가 IonQ로부터 양자 네트워크 노드를 도입하려 한다. 그런데 공고를 읽다가 한 대목에서 멈췄다. 칩을 두 종류나 받으면서 장비에 꽂을 수 있는 칩은 한 번에 하나뿐이라고 한다. 우선순위는 위상 게이트다. 2027년 9월 납품 시점에 이 칩이 합의한 요건을 충족하지 못하면 진폭 게이트를 쓴다. DTU는 왜 이미 실험에 쓰인 진폭 게이트를 예비로 돌렸을까? 관련 논문 두 편을 나란히 놓고 계산해 봤다. IonQ가 지난 10월 발표한 실험 소자를 DTU의 방식으로 환산하면 내부 협동도가 약 27이다. 이 숫자는 빛과 물질의 상호작용이 손실에 비해 얼....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjhfMjgx/MDAxNzk4NDY4Nzg1MzYx.qKsrXkfVoRpdsyy4q9FwLn-2Wfy1VUNNEmTz_3pZHhMg.DUVVsf6C2qUKOdY0xuLYHP0ZIkHnGPwCXcqr0uAjhYUg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Mon, 28 Dec 2026 23:29:13 +0900</pubDate>
+                <tag><![CDATA[IonQ,Lightsynq,DTU,SiV,양자컴퓨팅,양자네트워크,양자메모리,위상게이트,광자양자컴퓨터,양자오류정정,GKP,SkyWater,PsiQuantum,Xanadu]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ SHRINCS, P-521 그리고 사토시의 코인 12월 7일 미국 시간, Antoine Poinsot이 공개한 개발자 10인의 설계안이 주목받고 있다. 핵심은 기존 secp256k1을 신규 출력 형식에서 제외하고 SHA-256 기반 SHRINCS와 선택적 P-521 경로, 그리고 ECC 폐기 정책을 결합하는 것이다. 이틀 전 비트코인은 양자내성으로 전환할 수 있을까?에서 Lamport 일회용 서명, Espresso의 PQSB, 거래 수수료와 마이그레이션의 현실을 분석했다. 이번에는 그 설명을 반복하기보다 신규 설계의 기술적 의미와 다른 후보들의 절충점을 집중적으로 살펴본다. 결론부터 말하면, 비트코인은 기술적으로 양자내성으로 전환할 수 있다. 그러나 새로운 서명 알고리즘을 도입하....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDlfMTY5/MDAxNzk2Nzg0NDE3MTQ5.tFLT68B7Cji7a68so8QJpnFcbY4tcRcuBp_yfByVstQg.eBeRK-KDuLZRaHA2gi6VrwqFIBGrJiNk9EElFra1ZVwg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Wed, 09 Dec 2026 13:27:53 +0900</pubDate>
                 <tag><![CDATA[비트코인,양자컴퓨터,양자내성암호,PQC,SHRINCS,P521,P2MR,Tripwire,BIP360,BIP361,PQSB,SHA256,NIST,QDay,암호민첩성]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Q-Networking]]></category>
-                <title><![CDATA[PQC와 QKD에 대한 오해, 그리고 PQC 붐의 진실]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224508753837?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224508753837</guid>
-                
-                <description><![CDATA[✅ 누구의 기술이고, 누가 돈을 버는가? 2026년 12월 8일 기준. 최근 양자 보안 이슈가 부각되면서 “PQC를 잘하는 기업은 어디인가?”라는 질문을 자주 받는다. 답변으로 실스큐(SEALSQ)가 등장하는 경우가 많은데, 과연 그렇게 단순하게 답할 수 있을까? 이는 마치 “RSA를 잘하는 기업은 어디인가?”라고 묻는 것과 비슷하다. 알고리즘을 개발하는 기업, 이를 구현하는 기업, 보안 반도체를 제조하는 기업, 실제 네트워크에서 운영하는 기업은 서로 다르다. 암호 알고리즘의 안전성과 암호키의 안전성은 별개의 문제다. 그리고 양자 보안 기술과 양자 컴퓨터를 연결하는 기술도 구분해야 한다. 이미 2025년부터 이 문제를 여러 글에서 다뤄왔....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfNTMg/MDAxNzk2NzE1MzAzNjM2.qdqlwy1l6vZ51qXYes5UyKtIqEHofdzlfxLuzDp_9DMg.a3XXJNqcfnsjFPwKyRKygd4mNzNB3PbxN7pYEk6NGnog.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Tue, 08 Dec 2026 16:53:58 +0900</pubDate>
-                <tag><![CDATA[5586,PQC,QKD,양자내성암호,양자보안,SEALSQ,IonQ,IDQuantique,TPM,HSM,SecureElement,Cloudflare,Zscaler,QSPM,CryptoAgility,포토닉인터커넥트,양자컴퓨터]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 900,
+  "totalArchivedPosts": 901,
   "posts": [
+    {
+      "date": "2026-12-29",
+      "published": "2026-12-29T01:29:13+11:00",
+      "title": "덴마크 DTU, IonQ 위상 게이트 수의계약",
+      "logNo": "224534549537",
+      "source": "https://blog.naver.com/4-fire/224534549537?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-29-224534549537.md",
+      "content_source": "naver_post",
+      "characters": 56210
+    },
     {
       "date": "2026-12-28",
       "published": "2026-12-28T14:35:11+11:00",
