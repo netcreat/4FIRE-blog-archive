@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:06:22+00:00",
+  "generated_at": "2026-12-28T09:15:26+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,25 +28,39 @@
     }
   },
   "summary": {
-    "total": 899,
+    "total": 900,
     "published": 143,
-    "missing": 754,
+    "missing": 755,
     "skip": 0,
     "check": 2
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-28",
-    "end": "2026-12-27",
+    "start": "2026-09-29",
+    "end": "2026-12-28",
     "total": 187,
-    "published": 93,
-    "missing": 92,
+    "published": 92,
+    "missing": 93,
     "skip": 0,
     "check": 2
   },
   "auto_matches": [],
   "unmatched_substack_posts": [],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-28",
+        "title": "IonQ, 2026년 결산과 2027년 관전 포인트",
+        "logNo": "224533694560",
+        "url": "https://blog.naver.com/4-fire/224533694560?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-28-224533694560.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-27",

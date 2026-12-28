@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Mon, 28 Dec 2026 10:06:03 +0900</pubDate>
+            <pubDate>Mon, 28 Dec 2026 18:15:08 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IonQ, 2026년 결산과 2027년 관전 포인트]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224533694560?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224533694560</guid>
+                
+                <description><![CDATA[✅ 양자컴퓨터를 판 IonQ가 연산시간을 다시 산다면? 지난 9월 24일, 나는 Florida International University에 Superion 256을 판매한 소식을 전하며 플로리다의 대학 연구망이 양자컴퓨팅 수요로 이어질 가능성에 주목했다. 그런데 연말에 이 대학의 이사회 자료를 다시 들여다보다가 한 문장에서 멈췄다. 대학이 2,500만 달러에 양자컴퓨터를 사면, 가동 후에는 IonQ에 전체 연산 용량의 최대 절반을 사 달라고 요구할 수 있다는 내용이었다. 지난 7월 협상안에 들어 있었던 조건이다. 9월에 계약 체결을 발표한 사실은 확인되지만 최종 계약서에 이 조건이 그대로 남았는지는 확인되지 않는다. 대학이 넘긴 시간을 IonQ가 다시 팔려면, 어딘....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjhfNjIg/MDAxNzk4NDI4MzM4NDUw.0WexYo7fMs7VgZN0NqbkpUBZmOK_nuFqsc9qFBOv5Dkg.ATykDyMxmI2ys8MTQQYhWfJMUvcs6VPdljm_t6YDJcsg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Mon, 28 Dec 2026 12:35:11 +0900</pubDate>
+                <tag><![CDATA[IonQ,IONQ,양자컴퓨팅,양자컴퓨터,QPU,QCaaS,Superion,QuantumBasel,Quantinuum,산학협력,미국주식,기업분석]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 누구의 기술이고, 누가 돈을 버는가? 2026년 12월 8일 기준. 최근 양자 보안 이슈가 부각되면서 “PQC를 잘하는 기업은 어디인가?”라는 질문을 자주 받는다. 답변으로 실스큐(SEALSQ)가 등장하는 경우가 많은데, 과연 그렇게 단순하게 답할 수 있을까? 이는 마치 “RSA를 잘하는 기업은 어디인가?”라고 묻는 것과 비슷하다. 알고리즘을 개발하는 기업, 이를 구현하는 기업, 보안 반도체를 제조하는 기업, 실제 네트워크에서 운영하는 기업은 서로 다르다. 암호 알고리즘의 안전성과 암호키의 안전성은 별개의 문제다. 그리고 양자 보안 기술과 양자 컴퓨터를 연결하는 기술도 구분해야 한다. 이미 2025년부터 이 문제를 여러 글에서 다뤄왔....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfNTMg/MDAxNzk2NzE1MzAzNjM2.qdqlwy1l6vZ51qXYes5UyKtIqEHofdzlfxLuzDp_9DMg.a3XXJNqcfnsjFPwKyRKygd4mNzNB3PbxN7pYEk6NGnog.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Tue, 08 Dec 2026 16:53:58 +0900</pubDate>
                 <tag><![CDATA[5586,PQC,QKD,양자내성암호,양자보안,SEALSQ,IonQ,IDQuantique,TPM,HSM,SecureElement,Cloudflare,Zscaler,QSPM,CryptoAgility,포토닉인터커넥트,양자컴퓨터]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[Q-Day보다 먼저 찾아오는 새로운 병목 (GPU, 메모리 병목이 아니다)]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224508439588?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224508439588</guid>
-                
-                <description><![CDATA[✅ IonQ의 양자보안 경쟁력 — Q-Day보다 먼저 찾아오는 구축 병목(Deployment Bottleneck) 12월 7일 Decode39에 공개된 IonQ Italia CEO 마르코 피스토이아(Marco Pistoia)의 인터뷰는 양자보안 시장의 수요뿐 아니라 실제 전환을 완료할 수 있는 시간에 주목하게 한다. 양자컴퓨터가 언제 기존 암호를 위협할 것인지도 중요하지만, 그 전에 수많은 기업이 얼마나 빠르게 보안 체계를 전환할 수 있는지가 더 현실적인 문제다. 이번 글의 핵심은 Mosca의 부등식에서 Y, 즉 전환 시간을 줄이는 것이 IonQ의 제품 통합 전략과 어떻게 연결되는가이다. 시장 수요와 공급 능력이라는 관점에, 공급된 제품을 실제 운영 환경에 설치하고 검증할 수 있는....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDhfMTQg/MDAxNzk2NzAxNTEzMDY1.6PU4yxfvrGe1Es5u3AE92p5Emx1mX4--GpPpwVg5iRgg.BdQRZaXxTlx4IWSFrPb3CTKTDAeRs9wpz-Koa9ttwrUg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Tue, 08 Dec 2026 12:57:31 +0900</pubDate>
-                <tag><![CDATA[IonQ,아이온큐,MarcoPistoia,양자보안,PQC,QKD,Elisity,IDQuantique,MoscaInequality,DeploymentBottleneck,ZeroTrust,QSPM,CryptoAgility,QDay,HNDL,양자내성암호]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

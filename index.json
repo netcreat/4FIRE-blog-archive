@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 899,
+  "totalArchivedPosts": 900,
   "posts": [
+    {
+      "date": "2026-12-28",
+      "published": "2026-12-28T14:35:11+11:00",
+      "title": "IonQ, 2026년 결산과 2027년 관전 포인트",
+      "logNo": "224533694560",
+      "source": "https://blog.naver.com/4-fire/224533694560?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-28-224533694560.md",
+      "content_source": "naver_post",
+      "characters": 52730
+    },
     {
       "date": "2026-12-27",
       "published": "2026-12-27T21:45:33+11:00",
