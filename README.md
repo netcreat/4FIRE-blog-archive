@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-28T22:29:15+00:00_
+_Automatically generated: 2026-12-28T22:44:17+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,11 +10,11 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 ## Latest YouTube videos
 
-- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large · 32 views (Δ +4)
-- [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) · 🟠 Player · 122 views (Δ +7)
-- [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) · 🟢 Large · 91 views (Δ +3)
-- [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) · 🟠 Player · 244 views (Δ +12)
-- [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) · 🟠 Player · 160 views (Δ +2)
+- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large · 32 views (Δ +0)
+- [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) · 🟠 Player · 123 views (Δ +1)
+- [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) · 🟢 Large · 91 views (Δ +0)
+- [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) · 🟠 Player · 244 views (Δ +0)
+- [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) · 🟠 Player · 160 views (Δ +0)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -22,15 +22,15 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 901 | 144 | 755 | 0 | 2 |
-| Recent 90 days (2026-09-30 → 2026-12-29) | 187 | 92 | 93 | 0 | 2 |
+| All | 901 | 141 | 757 | 0 | 3 |
+| Recent 90 days (2026-09-30 → 2026-12-29) | 187 | 89 | 95 | 0 | 3 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | — | — | `224534549537` |
-| 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ✅ Published | [The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy](https://netcreat.substack.com/p/the-pentagons-350-million-quantum) | — | `224533694560` |
+| 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | — | — | `224533694560` |
 | 2026-12-27 | [AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?](posts/2026/2026-12-27-224532831101.md) | ❌ Missing | — | — | `224532831101` |
 | 2026-12-27 | [미국 증시 주간 브리핑 (2026 W52) — 반도체의 역주행, AI 투자와 자금조달의 명암](posts/2026/2026-12-27-224532302593.md) | ❌ Missing | — | — | `224532302593` |
 | 2026-12-26 | [얼음이 없이 보낸 Summer Christmas](posts/2026/2026-12-26-224531737926.md) | ❌ Missing | — | — | `224531737926` |

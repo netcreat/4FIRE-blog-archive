@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:29:15+00:00",
+  "generated_at": "2026-12-28T22:44:17+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -29,23 +29,79 @@
   },
   "summary": {
     "total": 901,
-    "published": 144,
-    "missing": 755,
+    "published": 141,
+    "missing": 757,
     "skip": 0,
-    "check": 2
+    "check": 3
   },
   "recent_summary": {
     "days": 90,
     "start": "2026-09-30",
     "end": "2026-12-29",
     "total": 187,
-    "published": 92,
-    "missing": 93,
+    "published": 89,
+    "missing": 95,
     "skip": 0,
-    "check": 2
+    "check": 3
   },
   "auto_matches": [],
-  "unmatched_substack_posts": [],
+  "unmatched_substack_posts": [
+    {
+      "url": "https://netcreat.substack.com/p/ionq-vector-atomic-honeywell",
+      "title": "IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장",
+      "sitemap_year": "2026",
+      "published_date": "2026-12-10",
+      "post_id": null,
+      "match_review": {
+        "reason": "no_explicit_original",
+        "candidates": [
+          {
+            "logNo": "224527437052",
+            "score": 250,
+            "shared_urls": [
+              "https://investors.ionq.com/news/news-details/2026/UPDATED-DARPA-Selects-IonQ-to-Produce-Next-Generation-Atomic-Clocks/default.aspx",
+              "https://www.ion.org/jnc/abstracts.cfm"
+            ],
+            "shared_identifiers": [
+              "DARPA",
+              "GPS",
+              "MINT",
+              "PNT",
+              "UPDATED-DARPA-"
+            ]
+          },
+          {
+            "logNo": "224533694560",
+            "score": 230,
+            "shared_urls": [
+              "https://investors.ionq.com/news/news-details/2026/IonQ-and-Notch-Compute-Sign-a-Multi-Year-Multi-Product-Agreement-to-Bring-Quantum-Computing-Networking-and-Sensing-to-Utah/default.aspx",
+              "https://www.ionq.com/news/ionq-and-honeywell-aerospace-expand-partnership-to-advance-next-generation-quantum-navigation-for-national-security"
+            ],
+            "shared_identifiers": [
+              "DARPA",
+              "MOU",
+              "Q-CTRL"
+            ]
+          },
+          {
+            "logNo": "224079007073",
+            "score": 160,
+            "shared_urls": [
+              "https://www.energy.gov/technologycommercialization/articles/doe-strengthens-quantum-space-collaboration-three-new-partners"
+            ],
+            "shared_identifiers": [
+              "DARPA",
+              "DIU",
+              "DOE",
+              "GPS",
+              "MOU",
+              "PNT"
+            ]
+          }
+        ]
+      }
+    }
+  ],
   "posts": [
     {
       "naver": {
@@ -69,18 +125,10 @@
         "url": "https://blog.naver.com/4-fire/224533694560?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-12-28-224533694560.md"
       },
-      "status": "published",
-      "status_label": "✅ Published",
-      "relationship": "one_to_one",
-      "substack": [
-        {
-          "title": "The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy",
-          "url": "https://netcreat.substack.com/p/the-pentagons-350-million-quantum",
-          "published_date": "2026-10-09",
-          "part": null,
-          "public_state": "unverified"
-        }
-      ],
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
       "reason": null
     },
     {
@@ -885,19 +933,16 @@
         "url": "https://blog.naver.com/4-fire/224508116028?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-12-08-224508116028.md"
       },
-      "status": "published",
-      "status_label": "✅ Published",
-      "relationship": "one_to_one",
-      "substack": [
-        {
-          "title": "IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장",
-          "url": "https://netcreat.substack.com/p/ionq-vector-atomic-honeywell",
-          "published_date": "2026-12-10",
-          "part": null,
-          "public_state": "public"
-        }
-      ],
-      "reason": null
+      "status": "check",
+      "status_label": "⚠️ Check",
+      "relationship": null,
+      "substack": [],
+      "reason": "Prior automatic match was based only on shared citations. Korean Honeywell title corresponds more closely to Naver 224511359633; live original backlink is unverified. No confirmed edition for this Naver post.",
+      "review_candidate": {
+        "title": "IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장",
+        "url": "https://netcreat.substack.com/p/ionq-vector-atomic-honeywell",
+        "published_date": "2026-12-10"
+      }
     },
     {
       "naver": {
@@ -984,7 +1029,7 @@
           "format": "summary"
         }
       ],
-      "reason": "Unknown manifest status: 'check'"
+      "reason": "User flagged this association as possibly incorrect on 2026-12-08. Substack source could not be directly verified. Keep prior candidate for review; do not treat as a confirmed publication."
     },
     {
       "naver": {
@@ -998,7 +1043,7 @@
       "status_label": "⚠️ Check",
       "relationship": null,
       "substack": [],
-      "reason": "Unknown manifest status: 'check'"
+      "reason": "Author explicitly rejected the automatic OCTET–Pentagon association on 2026-12-08. No confirmed Substack edition. Retain this empty review record to prevent the automatic matcher from assigning the rejected article again."
     },
     {
       "naver": {
@@ -2452,18 +2497,10 @@
         "url": "https://blog.naver.com/4-fire/224445836524?fromRss=true&trackingCode=rss",
         "github_archive": "posts/2026/2026-10-18-224445836524.md"
       },
-      "status": "published",
-      "status_label": "✅ Published",
-      "relationship": "one_to_one",
-      "substack": [
-        {
-          "title": "Cisco Quantum Summit 2026 Day 2 — Panel Discussion",
-          "url": "https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-panel",
-          "published_date": "2026-10-18",
-          "part": null,
-          "public_state": "unverified"
-        }
-      ],
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
       "reason": null
     },
     {
@@ -2502,7 +2539,7 @@
       "substack": [
         {
           "title": "Cisco Quantum Summit 2026 Day 2 — Panel Discussion",
-          "url": "https://substack.com/home/post/p-220947419",
+          "url": "https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-panel",
           "published_date": "2026-10-18",
           "part": null,
           "public_state": "unverified"
@@ -2538,7 +2575,7 @@
       "substack": [
         {
           "title": "The Cashless Exercise Option",
-          "url": "https://substack.com/home/post/p-220641243",
+          "url": "https://netcreat.substack.com/p/the-cashless-exercise-option",
           "published_date": "2026-10-16",
           "part": null,
           "public_state": "unverified"
@@ -2940,7 +2977,7 @@
       "substack": [
         {
           "title": "The Pentagon’s $350 Million Quantum Push — DARPA Stage C, PsiQuantum’s Loan, and a Shift in U.S. Quantum Strategy",
-          "url": "https://substack.com/home/post/p-219518246",
+          "url": "https://netcreat.substack.com/p/the-pentagons-350-million-quantum",
           "published_date": "2026-10-09",
           "part": null,
           "public_state": "unverified"
