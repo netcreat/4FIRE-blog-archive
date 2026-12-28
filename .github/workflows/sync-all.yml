@@ -11,6 +11,7 @@ on:
       - "youtube_manifest.json"
       - "sync_youtube.py"
       - "generate_substack_status.py"
+      - "test_publishing_sync.py"
       - ".github/SYNC_ALL_TRIGGER.txt"
 
   schedule:
@@ -46,6 +47,7 @@ jobs:
         run: |
           python -m py_compile sync_naver.py
           python -m py_compile generate_substack_status.py sync_youtube.py
+          python -m unittest -v test_publishing_sync
 
       - name: Sync Naver Blog
         run: |

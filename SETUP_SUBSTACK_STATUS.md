@@ -39,3 +39,9 @@ If a forced refresh is needed, update `.github/SYNC_ALL_TRIGGER.txt`.
 - Add `status: "skip"` for Naver-only posts that should not be published on Substack.
 - Public Substack discovery can fail because Substack may return HTTP 403 to GitHub-hosted runners. Existing manifest mappings are still preserved and used.
 - Drafts and scheduled/unpublished Substack posts are not expected to appear as public posts.
+
+## Automatic matching safety
+
+Only an unambiguous original link from the actual Substack article to a Naver post by `4-fire` can create a new Published mapping automatically. Common sources and technical keywords are review candidates only. An original backlink to an existing mapping or unknown Naver ID must never trigger a different match. Numeric Substack post IDs identify reader-route/public URL aliases when available. Explicitly curated split, combined, or separate-language editions remain valid and require editorial evidence. A suspected match can be stored with `status: "check"` without a linked publication until its original is confirmed.
+
+Run regression tests with `python -m unittest -v test_publishing_sync`.

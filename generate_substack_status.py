@@ -7,7 +7,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qs, quote, urljoin, urlsplit, urlunsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -232,16 +232,11 @@ def recent_rss_posts(base_url):
         if not day or not entry.get("title"):
             continue
         body = entry.get("content") or entry.get("description") or ""
-        # A related-post link alone must never overwrite an existing mapping.
-        source = re.search(r"https?://(?:m\.)?blog\.naver\.com/4-fire/(\d{9,14})\b", body)
         posts[url] = {
             "url": url, "title": entry["title"], "sitemap_year": str(day.year),
             "published_date": day.isoformat(),
-            "_rss_fingerprint": {
-                "urls": fingerprint_urls(body), "ids": fingerprint_ids(body),
-                "published_date": day.isoformat(),
-                "naver_log_no": source[1] if source and source.start() < 1500 else None,
-            },
+            "post_id": substack_post_id({"url": entry.get("guid")}),
+            "_rss_fingerprint": article_fingerprint(body, day.isoformat()),
         }
     if not posts:
         raise ValueError("No valid RSS entries")
@@ -428,6 +423,8 @@ def discover_substack_posts(base_url: str) -> tuple[dict, dict]:
                 )
 
                 public_posts[href] = {
+                    **public_posts.get(href, {}),
+                    "post_id": substack_post_id({"post_id": post.get("id")}),
                     "title":
                         post.get("title"),
 
@@ -584,8 +581,9 @@ def discover_substack_posts(base_url: str) -> tuple[dict, dict]:
                 )
 
                 public_posts[href] = {
+                    **public_posts.get(href, {}),
                     "title":
-                        title or None,
+                        title or public_posts.get(href, {}).get("title"),
 
                     "url":
                         href,
@@ -666,6 +664,7 @@ def discover_substack_posts(base_url: str) -> tuple[dict, dict]:
                 )
 
                 public_posts[href] = {
+                    **existing,
                     "title":
                         title
                         or existing.get(
@@ -755,20 +754,22 @@ def discover_substack_posts(base_url: str) -> tuple[dict, dict]:
                     )
                 )
 
+                body = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or item.findtext("description") or ""
+                rss_date = existing.get("published_date")
+                if not rss_date and item.findtext("pubDate"):
+                    from email.utils import parsedate_to_datetime
+                    try:
+                        rss_date = parsedate_to_datetime(item.findtext("pubDate")).date().isoformat()
+                    except (TypeError, ValueError):
+                        pass
                 public_posts[href] = {
-                    "title":
-                        title
-                        or existing.get(
-                            "title"
-                        ),
-
-                    "url":
-                        href,
-
-                    "sitemap_year":
-                        existing.get(
-                            "sitemap_year"
-                        ),
+                    **existing,
+                    "title": title or existing.get("title"),
+                    "url": href,
+                    "sitemap_year": existing.get("sitemap_year") or (rss_date or "")[:4] or None,
+                    "published_date": rss_date,
+                    "post_id": existing.get("post_id") or substack_post_id({"url": item.findtext("guid")}),
+                    **({"_rss_fingerprint": article_fingerprint(body, rss_date)} if body else {}),
                 }
 
             fetch_info[
@@ -887,24 +888,102 @@ def fingerprint_ids(text: str) -> set[str]:
     return result
 
 
-def extract_naver_log_no(text: str) -> str | None:
-    patterns = [
-        r"blog\.naver\.com/(?:4-fire/)?(\d{9,})",
-        r"[?&]logNo=(\d{9,})",
-        r"""\blogNo[=: ]+["']?(\d{9,})""",
-    ]
-
-    for pattern in patterns:
-        match = re.search(
-            pattern,
-            text or "",
-            flags=re.IGNORECASE,
-        )
-
+def substack_post_id(entry: dict) -> str | None:
+    """Use a numeric post ID, or the verified Substack reader-route alias."""
+    value = str(entry.get("post_id") or "")
+    if re.fullmatch(r"[0-9]+", value):
+        return value
+    parts = urlsplit(canonical_url(entry.get("url")))
+    if parts.netloc in {"substack.com", "www.substack.com"}:
+        match = re.fullmatch(r"/home/post/p-([0-9]+)", parts.path)
         if match:
             return match.group(1)
-
     return None
+
+
+def post_identity(entry: dict) -> set[str]:
+    keys = set()
+    url = canonical_url(entry.get("url"))
+    post_id = substack_post_id(entry)
+    if url:
+        keys.add("url:" + url)
+    if post_id:
+        keys.add("id:" + post_id)
+    return keys
+
+
+def naver_original_id(url: str) -> str | None:
+    """Accept only this author's exact Naver post URLs, not arbitrary logNo strings."""
+    try:
+        parts = urlsplit(url.strip().rstrip(".,;"))
+    except ValueError:
+        return None
+    if parts.scheme not in {"https", "http"} or parts.netloc.lower() not in {"blog.naver.com", "m.blog.naver.com"}:
+        return None
+    match = re.fullmatch(r"/4-fire/([0-9]{9,14})/?", parts.path)
+    if match:
+        return match.group(1)
+    if parts.path.lower() == "/postview.naver":
+        query = parse_qs(parts.query)
+        ids = query.get("logNo", [])
+        if query.get("blogId") == ["4-fire"] and len(ids) == 1 and re.fullmatch(r"[0-9]{9,14}", ids[0]):
+            return ids[0]
+    return None
+
+
+ORIGINAL_LABEL = re.compile(
+    r"^(?:original\s+(?:(?:korean|naver)\s+)?(?:version|post|article|source)s?"
+    r"|korean\s+originals?|(?:네이버|한글|한국어)\s*원문|원문(?:\s*링크)?)\s*(?:[:：–—-]|$)",
+    re.IGNORECASE,
+)
+
+
+def extract_original_naver_ids(body: str) -> list[str]:
+    """Only explicit original labels or an opening bare source URL can publish.
+
+    Related-post links, later citations, arbitrary JSON metadata and a common
+    external source are never proof of a translation relationship.
+    """
+    if not body:
+        return []
+    if (original := naver_original_id(body)):
+        return [original]
+    soup = BeautifulSoup(body, "html.parser")
+    for unwanted in soup(["script", "style", "nav", "footer", "aside"]):
+        unwanted.decompose()
+    blocks = soup.find_all(["p", "li", "h1", "h2", "h3", "h4", "h5", "h6", "blockquote"])
+    if blocks:
+        # Select leaf blocks so nested lists/quotes do not repeat links.
+        blocks = [block for block in blocks if not block.find(["p", "li", "h1", "h2", "h3", "h4", "h5", "h6", "blockquote"])]
+        entries = [(block.get_text(" ", strip=True), [a.get("href", "") for a in block.find_all("a", href=True)],
+                    bool(block.find("a", href=True)) and block.get_text(" ", strip=True) == " ".join(a.get_text(" ", strip=True) for a in block.find_all("a", href=True))) for block in blocks]
+    else:
+        entries = [(line.strip(), [], False) for line in soup.get_text("\n").splitlines()]
+        if not entries or (len(entries) == 1 and soup.find("a", href=True)):
+            entries = [(soup.get_text(" ", strip=True), [a.get("href", "") for a in soup.find_all("a", href=True)], False)]
+    result = set()
+    original_section = False
+    seen_text = False
+    for label, hrefs, pure_link in entries:
+        if not label:
+            continue
+        raw_urls = re.findall(r"https?://[^\s<>\"'\]\)]+", label)
+        ids = {found for url in hrefs + raw_urls if (found := naver_original_id(url))}
+        is_label = bool(ORIGINAL_LABEL.match(label))
+        bare_url = bool(naver_original_id(label))
+        original_list_item = bool(ids) and (bare_url or pure_link)
+        if is_label or (original_section and original_list_item) or (not seen_text and bare_url):
+            result.update(ids)
+        # A heading-only label can be followed by a list of bare original URLs.
+        original_section = is_label or (original_section and original_list_item)
+        seen_text = True
+    return sorted(result)
+
+
+def article_fingerprint(body: str, published_date: str | None, post_id=None) -> dict:
+    return {"urls": fingerprint_urls(body), "ids": fingerprint_ids(body),
+            "original_naver_ids": extract_original_naver_ids(body),
+            "published_date": published_date, "post_id": substack_post_id({"post_id": post_id})}
 
 
 def read_naver_fingerprint(post: dict) -> dict:
@@ -961,6 +1040,8 @@ def fetch_substack_fingerprint(url: str) -> dict:
     )
 
     combined = ""
+    article_body = ""
+    post_id = None
     published_date = None
 
     if slug:
@@ -982,16 +1063,13 @@ def fetch_substack_fingerprint(url: str) -> dict:
                     else payload
                 )
 
+                article_body = str(post.get("body_html") or "")
+                post_id = substack_post_id({"post_id": post.get("id")})
                 text_parts = [
                     str(post.get("title") or ""),
                     str(post.get("subtitle") or ""),
                     str(post.get("description") or ""),
-                    str(post.get("truncated_body_text") or ""),
-                    str(post.get("body_html") or ""),
-                    json.dumps(
-                        post,
-                        ensure_ascii=False,
-                    ),
+                    article_body,
                 ]
 
                 combined = "\n".join(
@@ -1016,13 +1094,15 @@ def fetch_substack_fingerprint(url: str) -> dict:
             )
 
     # Fallback to the normal public article page.
-    if not combined:
+    if not article_body:
         html = get_html(url)
         soup = BeautifulSoup(
             html,
             "html.parser",
         )
 
+        body = soup.select_one(".body.markup, .post-content, article")
+        article_body = str(body) if body is not None else ""
         links = []
 
         for anchor in soup.find_all(
@@ -1085,300 +1165,77 @@ def fetch_substack_fingerprint(url: str) -> dict:
         "ids": fingerprint_ids(
             combined
         ),
-        "naver_log_no":
-            extract_naver_log_no(
-                combined
-            ),
+        "original_naver_ids": extract_original_naver_ids(article_body),
+        "post_id": post_id,
         "published_date":
             published_date,
     }
 
 
-def auto_match_unmapped_substack(
-    naver_index: dict,
-    manifest: dict,
-    public_posts: dict,
-) -> list[dict]:
+def auto_match_unmapped_substack(naver_index: dict, manifest: dict, public_posts: dict) -> list[dict]:
+    """Publish only an unambiguous explicit original backlink.
+
+    Deduplicate by URL and stable post ID, including reader-route aliases.
+    Shared citations/keywords are review evidence only, never Published. If
+    a backlink points to an already mapped/unknown original, stop rather than
+    falling through to another Naver article. Multiple originals are left for
+    deliberate split/combined editorial mapping.
     """
-    Automatically map newly discovered PUBLIC Substack posts.
-
-    High-confidence rules:
-      1. Direct Naver logNo appears in the Substack article -> exact match.
-      2. At least 2 identical external source URLs.
-      3. 1 identical external source URL + at least 2 identical
-         distinctive identifiers.
-
-    If confidence is not high enough, the post is left unmatched for
-    human/ChatGPT review. We deliberately prefer a missed automatic match
-    over a wrong automatic match.
-    """
-
-    mappings = get_manifest_mapping(
-        manifest
-    )
-
-    referenced_urls = set()
-
+    mappings = get_manifest_mapping(manifest)
+    referenced = set()
     for mapping in mappings.values():
-        for entry in mapping.get(
-            "substack",
-            [],
-        ):
-            url = canonical_url(
-                entry.get("url")
-            )
-
-            if url:
-                referenced_urls.add(url)
-
-    unmatched_public = [
-        (url, item)
-        for url, item in public_posts.items()
-        if url not in referenced_urls
-    ]
-
-    if not unmatched_public:
-        return []
-
-    naver_posts = {
-        str(post.get("logNo")): post
-        for post in naver_index.get(
-            "posts",
-            [],
-        )
-        if post.get("logNo")
-    }
-
-    candidate_posts = {
-        log_no: post
-        for log_no, post in naver_posts.items()
-        if log_no not in mappings
-    }
-
-    fingerprints = {
-        log_no:
-            read_naver_fingerprint(
-                post
-            )
-        for log_no, post
-        in candidate_posts.items()
-    }
-
+        for entry in mapping.get("substack", []):
+            referenced.update(post_identity(entry))
+    naver_posts = {str(post["logNo"]): post for post in naver_index.get("posts", []) if post.get("logNo")}
+    candidates = {key: post for key, post in naver_posts.items() if key not in mappings}
     changes = []
-
-    for substack_url, public_item in unmatched_public:
-
-        print(
-            f"Trying auto-match: "
-            f"{public_item.get('title') or substack_url}"
-        )
-
-        try:
-            sub_fp = public_item.get("_rss_fingerprint") or (
-                fetch_substack_fingerprint(
-                    substack_url
-                )
-            )
-        except Exception as exc:
-            print(
-                f"  Could not inspect "
-                f"Substack article: {exc}"
-            )
+    fingerprints = None
+    for url, item in public_posts.items():
+        identity = post_identity({**item, "url": url})
+        if identity & referenced:
             continue
-
-        direct_log_no = (
-            sub_fp.get(
-                "naver_log_no"
-            )
-        )
-
-        if (
-            direct_log_no
-            and direct_log_no
-            in candidate_posts
-        ):
-            chosen = direct_log_no
-            reason = "direct_naver_logNo"
-            score = 10000
-            shared_urls = set()
-            shared_ids = set()
-
-        else:
-            scored = []
-
-            for log_no, fp in fingerprints.items():
-
-                shared_urls = (
-                    sub_fp["urls"]
-                    & fp["urls"]
-                )
-
-                shared_ids = (
-                    sub_fp["ids"]
-                    & fp["ids"]
-                )
-
-                score = (
-                    len(shared_urls) * 100
-                    + len(shared_ids) * 10
-                )
-
-                high_confidence = (
-                    len(shared_urls) >= 2
-                    or (
-                        len(shared_urls) >= 1
-                        and len(shared_ids) >= 2
-                    )
-                )
-
-                if high_confidence:
-                    scored.append(
-                        (
-                            score,
-                            log_no,
-                            shared_urls,
-                            shared_ids,
-                        )
-                    )
-
-            scored.sort(
-                reverse=True,
-                key=lambda item: item[0],
-            )
-
-            if not scored:
-                print(
-                    "  No high-confidence "
-                    "Naver match."
-                )
-                continue
-
-            best = scored[0]
-
-            # Do not auto-match a tie.
-            if (
-                len(scored) > 1
-                and scored[1][0]
-                == best[0]
-            ):
-                print(
-                    "  Ambiguous top score; "
-                    "leaving unmatched."
-                )
-                continue
-
-            (
-                score,
-                chosen,
-                shared_urls,
-                shared_ids,
-            ) = best
-
-            reason = (
-                "shared_sources_and_identifiers"
-            )
-
-        post = candidate_posts[
-            chosen
-        ]
-
-        substack_entry = {
-            "title":
-                public_item.get(
-                    "title"
-                ),
-
-            "url":
-                substack_url,
-
-            "published_date":
-                sub_fp.get(
-                    "published_date"
-                ),
-        }
-
-        mappings[chosen] = {
-            "status":
-                "published",
-
-            "relationship":
-                "one_to_one",
-
-            "substack": [
-                substack_entry
-            ],
-
-            "auto_match": {
-                "method":
-                    reason,
-
-                "score":
-                    score,
-
-                "matched_at":
-                    datetime.now(
-                        timezone.utc
-                    ).replace(
-                        microsecond=0
-                    ).isoformat(),
-
-                "shared_urls":
-                    sorted(
-                        shared_urls
-                    ),
-
-                "shared_identifiers":
-                    sorted(
-                        shared_ids
-                    ),
-            },
-        }
-
-        changes.append({
-            "logNo":
-                chosen,
-
-            "naver_title":
-                post.get(
-                    "title"
-                ),
-
-            "substack_title":
-                public_item.get(
-                    "title"
-                ),
-
-            "substack_url":
-                substack_url,
-
-            "method":
-                reason,
-
-            "score":
-                score,
-        })
-
-        # Prevent a second unmatched Substack post in this same run
-        # from attaching to the same Naver post.
-        candidate_posts.pop(
-            chosen,
-            None,
-        )
-
-        fingerprints.pop(
-            chosen,
-            None,
-        )
-
-        print(
-            f"  AUTO-MATCHED -> "
-            f"{chosen}: "
-            f"{post.get('title')}"
-        )
-
-    if changes:
-        manifest["mappings"] = mappings
-
+        try:
+            fp = item.get("_rss_fingerprint") or fetch_substack_fingerprint(url)
+        except Exception as exc:
+            item["match_review"] = {"reason": "article_unavailable"}
+            print(f"  Could not inspect Substack article: {exc}")
+            continue
+        post_id = substack_post_id({"post_id": fp.get("post_id")}) or substack_post_id(item)
+        if post_id:
+            item["post_id"] = post_id
+            identity.add("id:" + post_id)
+        if identity & referenced:
+            continue
+        originals = sorted(set(fp.get("original_naver_ids") or []))
+        if len(originals) != 1 or originals[0] not in candidates:
+            if originals:
+                item["match_review"] = {"reason": "multiple_originals" if len(originals) > 1 else "original_already_mapped_or_unknown", "original_naver_ids": originals}
+            else:
+                if fingerprints is None:
+                    fingerprints = {key: read_naver_fingerprint(post) for key, post in candidates.items()}
+                scores = []
+                for key, nfp in fingerprints.items():
+                    if key not in candidates:
+                        continue
+                    urls = fp.get("urls", set()) & nfp["urls"]
+                    ids = fp.get("ids", set()) & nfp["ids"]
+                    if len(urls) >= 2 or (urls and len(ids) >= 2):
+                        scores.append({"logNo": key, "score": len(urls)*100+len(ids)*10,
+                                       "shared_urls": sorted(urls), "shared_identifiers": sorted(ids)})
+                item["match_review"] = {"reason": "no_explicit_original", "candidates": sorted(scores, key=lambda x: x["score"], reverse=True)[:3]}
+            continue
+        chosen = originals[0]
+        entry = {"title": item.get("title"), "url": url, "published_date": fp.get("published_date") or item.get("published_date")}
+        if post_id:
+            entry["post_id"] = post_id
+        mappings[chosen] = {"status": "published", "relationship": "one_to_one", "substack": [entry],
+                            "auto_match": {"method": "direct_naver_logNo", "score": 10000,
+                                           "matched_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat()}}
+        changes.append({"logNo": chosen, "naver_title": candidates[chosen].get("title"), "substack_title": item.get("title"),
+                        "substack_url": url, "method": "direct_naver_logNo", "score": 10000})
+        referenced.update(identity)
+        candidates.pop(chosen)
+        print(f"  AUTO-MATCHED -> {chosen}: {naver_posts[chosen].get('title')}")
     return changes
 
 
@@ -1449,7 +1306,8 @@ def build_status(
     mappings = get_manifest_mapping(manifest)
 
     rows = []
-    referenced_public_urls = set()
+    referenced_public_keys = set()
+    public_by_id = {pid: item for url, item in public_posts.items() if (pid := substack_post_id({**item, "url": url}))}
 
     for post in naver_index.get("posts", []):
 
@@ -1528,10 +1386,10 @@ def build_status(
                 raw_url = entry.get("url")
                 url = canonical_url(raw_url)
 
-                if url:
-                    referenced_public_urls.add(url)
-
-                public = public_posts.get(url)
+                referenced_public_keys.update(post_identity(entry))
+                public = public_posts.get(url) or public_by_id.get(substack_post_id(entry))
+                if public:
+                    referenced_public_keys.update(post_identity(public))
 
                 # If sitemap fetch failed, do not downgrade
                 # a known good manifest entry.
@@ -1556,7 +1414,7 @@ def build_status(
                         ),
 
                     "url":
-                        raw_url,
+                        public.get("url") if public and substack_post_id(entry) and substack_post_id(public) == substack_post_id(entry) else raw_url,
 
                     "published_date":
                         entry.get(
@@ -1634,10 +1492,8 @@ def build_status(
                 "substack",
                 [],
             ),
-            "reason": (
-                "Unknown manifest status: "
-                f"{mapping_status!r}"
-            ),
+            "reason": mapping.get("reason") or f"Unknown manifest status: {mapping_status!r}",
+            **({"review_candidate": mapping["review_candidate"]} if mapping.get("review_candidate") else {}),
         })
 
     rows.sort(
@@ -1663,7 +1519,7 @@ def build_status(
             reverse=True,
         ):
 
-            if url in referenced_public_urls:
+            if post_identity({**item, "url": url}) & referenced_public_keys:
                 continue
 
             unmatched_substack.append(
@@ -2120,10 +1976,10 @@ def build_markdown(
 
         lines.append("")
         lines.append(
-            "| Substack post | Public sitemap year |"
+            "| Substack post | Public sitemap year | Match review |"
         )
         lines.append(
-            "|---|---|"
+            "|---|---|---|"
         )
 
         for item in unmatched_substack:
@@ -2135,10 +1991,11 @@ def build_markdown(
 
             url = item.get("url")
 
-            lines.append(
-                f"| [{title}]({url}) | "
-                f"{md_escape(item.get('sitemap_year'))} |"
-            )
+            review = item.get("match_review") or {}
+            reason = review.get("reason", "unverified")
+            suggestions = review.get("original_naver_ids") or [c["logNo"] for c in review.get("candidates", [])]
+            review_text = reason + (": " + ", ".join(suggestions) if suggestions else "")
+            lines.append(f"| [{title}]({url}) | {md_escape(item.get('sitemap_year'))} | {md_escape(review_text)} |")
 
     else:
 
