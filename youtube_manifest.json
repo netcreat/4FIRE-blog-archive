@@ -211,6 +211,9 @@
     },
     "224529440246": {
       "TkL4m1QuvwI": "YouTube"
+    },
+    "224530328152": {
+      "o-nh6sHLze0": "YouTube"
     }
   },
   "unmatched": {
@@ -445,6 +448,16 @@
       "published": "2026-12-27T03:41:26+00:00",
       "naver": [
         "224529440246"
+      ],
+      "substack": []
+    },
+    "o-nh6sHLze0": {
+      "views": 3,
+      "primary": "224530328152",
+      "title": "Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 | Arm과 피지컬 AI ①",
+      "published": "2026-12-28T09:04:57+00:00",
+      "naver": [
+        "224530328152"
       ],
       "substack": []
     }
@@ -4854,6 +4867,22 @@
       "checked": "2026-12-28T01:06:05+00:00",
       "views": 106,
       "views_checked": "2026-12-28T01:06:05+00:00"
+    },
+    "o-nh6sHLze0": {
+      "attempted": "2026-12-28T09:12:55+00:00",
+      "history": [
+        {
+          "at": "2026-12-28T09:12:55+00:00",
+          "views": 3,
+          "source": "watch",
+          "card": "summary_large_image",
+          "embed": true
+        }
+      ],
+      "value": "summary_large_image",
+      "checked": "2026-12-28T09:12:55+00:00",
+      "views": 3,
+      "views_checked": "2026-12-28T09:12:55+00:00"
     }
   }
 }
