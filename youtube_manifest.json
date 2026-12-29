@@ -214,6 +214,12 @@
     },
     "224530328152": {
       "o-nh6sHLze0": "YouTube"
+    },
+    "224532831101": {
+      "7vvC5QXwJwU": "YouTube"
+    },
+    "224530804399": {
+      "l_-yZCoaWBE": "YouTube"
     }
   },
   "unmatched": {
@@ -458,6 +464,26 @@
       "published": "2026-12-28T09:04:57+00:00",
       "naver": [
         "224530328152"
+      ],
+      "substack": []
+    },
+    "7vvC5QXwJwU": {
+      "views": 10,
+      "primary": "224532831101",
+      "title": "AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ",
+      "published": "2026-12-29T12:43:01+00:00",
+      "naver": [
+        "224532831101"
+      ],
+      "substack": []
+    },
+    "l_-yZCoaWBE": {
+      "views": 12,
+      "primary": "224530804399",
+      "title": "휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 | Arm과 피지컬 AI ②",
+      "published": "2026-12-29T11:00:22+00:00",
+      "naver": [
+        "224530804399"
       ],
       "substack": []
     }
@@ -5663,6 +5689,38 @@
       "checked": "2026-12-28T22:45:08+00:00",
       "views": 32,
       "views_checked": "2026-12-28T22:45:08+00:00"
+    },
+    "7vvC5QXwJwU": {
+      "attempted": "2026-12-29T12:56:18+00:00",
+      "history": [
+        {
+          "at": "2026-12-29T12:56:18+00:00",
+          "views": 10,
+          "source": "watch",
+          "card": "player",
+          "embed": true
+        }
+      ],
+      "value": "player",
+      "checked": "2026-12-29T12:56:18+00:00",
+      "views": 10,
+      "views_checked": "2026-12-29T12:56:18+00:00"
+    },
+    "l_-yZCoaWBE": {
+      "attempted": "2026-12-29T12:56:19+00:00",
+      "history": [
+        {
+          "at": "2026-12-29T12:56:19+00:00",
+          "views": 12,
+          "source": "watch",
+          "card": "summary_large_image",
+          "embed": true
+        }
+      ],
+      "value": "summary_large_image",
+      "checked": "2026-12-29T12:56:19+00:00",
+      "views": 12,
+      "views_checked": "2026-12-29T12:56:19+00:00"
     }
   }
 }
