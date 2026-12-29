@@ -2,33 +2,34 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-28T22:45:21+00:00_
+_Automatically generated: 2026-12-29T07:09:22+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [YouTube history](SUBSTACK_STATUS.md#youtube-history) · [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
+> ⚠️ YouTube feed unavailable. Previously saved links retained.
+
 ## Latest YouTube videos
 
-- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large · 32 views (Δ +0)
+- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large (cached) · 32 views (Δ +0)
 - [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) · 🟠 Player · 122 views (Δ -1)
 - [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) · 🟢 Large · 91 views (Δ +0)
 - [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) · 🟠 Player · 242 views (Δ -2)
 - [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) · 🟠 Player · 160 views (Δ +0)
 
-> ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
-
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 901 | 141 | 757 | 0 | 3 |
-| Recent 90 days (2026-09-30 → 2026-12-29) | 187 | 89 | 95 | 0 | 3 |
+| All | 902 | 141 | 758 | 0 | 3 |
+| Recent 90 days (2026-09-30 → 2026-12-29) | 188 | 89 | 96 | 0 | 3 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | — | — | `224535247775` |
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | — | — | `224534549537` |
 | 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | — | — | `224533694560` |
 | 2026-12-27 | [AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?](posts/2026/2026-12-27-224532831101.md) | ❌ Missing | — | — | `224532831101` |
@@ -37,7 +38,7 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-26 | [Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?](posts/2026/2026-12-26-224531681998.md) | ❌ Missing | — | — | `224531681998` |
 | 2026-12-26 | [Arm과 피지컬 AI ③ Figure AI가 자체 칩을 만들면 Arm은 얼마를 더 벌까?](posts/2026/2026-12-26-224531217038.md) | ❌ Missing | — | — | `224531217038` |
 | 2026-12-25 | [Arm과 피지컬 AI ② 휴머노이드 한 대에 Intel CPU 두 개와 NVIDIA가 함께 들어간 이유](posts/2026/2026-12-25-224530804399.md) | ❌ Missing | — | — | `224530804399` |
-| 2026-12-25 | [Arm과 피지컬 AI ① QuEra의 레이저를 고치던 Claude 옆에 왜 Arm이 있을까?](posts/2026/2026-12-25-224530328152.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | `224530328152` |
+| 2026-12-25 | [Arm과 피지컬 AI ① QuEra의 레이저를 고치던 Claude 옆에 왜 Arm이 있을까?](posts/2026/2026-12-25-224530328152.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large (cached) | `224530328152` |
 | 2026-12-24 | [피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)](posts/2026/2026-12-24-224529440246.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | `224529440246` |
 | 2026-12-24 | [피지컬 AI (6) — Tesla의 2만 달러와 Unitree의 4,900달러, 공장은 얼마를 내야 할까?](posts/2026/2026-12-24-224529412442.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | `224529412442` |
 | 2026-12-23 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](posts/2026/2026-12-23-224528451112.md) | ✅ Published | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까?](https://netcreat.substack.com/p/b92)<br>[YouTube](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | `224528451112` |
@@ -58,6 +59,5 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | — | `224523752331` |
 | 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | — | `224523636256` |
 | 2026-12-19 | [백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?](posts/2026/2026-12-19-224522479551.md) | ❌ Missing | — | — | `224522479551` |
-| 2026-12-18 | [피지컬 AI (2) — 그림을 그리던 AI는 어떻게 로봇의 손을 움직일까?](posts/2026/2026-12-18-224521576254.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=YlvG5o23SOM) | 🟢 Large | `224521576254` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

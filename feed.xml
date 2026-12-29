@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Tue, 29 Dec 2026 07:45:05 +0900</pubDate>
+            <pubDate>Tue, 29 Dec 2026 16:09:07 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[IonQ]]></category>
+                <title><![CDATA[IonQ의 S&P MidCap 400 편입]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224535247775?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224535247775</guid>
+                
+                <description><![CDATA[✅ IonQ의 S&P MidCap 400 편입, 기관은 얼마를 더 살까? S&P Dow Jones Indices가 2026년 12월 28일 발표한 지수 변경 공지를 보면, 2027년 1월 4일 개장 전에 IonQ가 Equitable Holdings(EQH)의 자리를 이어받아 S&P MidCap 400에 들어간다. 주주 입장에서 두 가지가 궁금했다. 이 지수를 따라가는 펀드에 1만 달러를 투자하면 그중 얼마가 IonQ 주식에 배정될까? 그리고 펀드들이 주식을 사들이면 공매도 투자자들도 주식을 되사야 할까? 지수에 이미 들어 있는 400개 종목을 이용해 직접 계산해 봤다. 12월 28일 정규장 종가를 기준으로 계산한 IonQ의 예상 비중은 약 0.405%다. 1만 달러 중 약 40.5달러다. 이 비중을 적용하면....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMjlfMTc0/MDAxNzk4NTEyNzU2MTYx.siO79aA2xFIX5CVwO6lNQ2j8Mb7SOglO5wpiVA5qg30g.7v6ANIcneZ-iLwm14016ev9wN9rchLKSkhpwtVM31rQg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Tue, 29 Dec 2026 13:26:11 +0900</pubDate>
+                <tag><![CDATA[IonQ,IONQ,SP400,MidCap400,지수편입,ETF,패시브자금,공매도,숏스퀴즈]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 창과 방패, Gauss 전기추진 그리고 수직계열화 2026년 12월 8일(미국 현지), Rocket Lab은 NASA의 GDC 임무에 사용할 위성의 개발부터 궤도 운영까지 맡는 최대 3,680만 달러 규모 계약을 발표했다. 계약 금액보다 중요한 것은 자체 전기추진 시스템 Gauss를 적용한 최초의 All-Electric Photon 위성을 실제 NASA 임무에 투입하고, 위성 제작·발사·운영을 통합 제공한다는 점이다. NASA의 발표에는 Impulse Space도 포함돼 있다. 향후 위성군 전체를 Rocket Lab이 수주했다는 뜻은 아니다. ✅ 1. 계약 주요 내용 NASA는 2026년 초 경쟁 방식으로 진행한 임무 개념 설계 단계에서도 Rocket Lab을 선정했다. 이번 계약은 개념 연구에서 실제 임....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDlfMTk2/MDAxNzk2Nzk4MTMyOTQ2.eVLLZxaM9yK4UvX2b7oxK790Op6UzVrUrsNhDLOW_7gg.eHJ23aGBnYH79S9l3M4uMyFbksy6VKBqjSTH1zRtikEg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Wed, 09 Dec 2026 15:38:39 +0900</pubDate>
                 <tag><![CDATA[RocketLab,RKLB,로켓랩,NASA,GDC,Sword,Shield,Photon,Gauss,Electron,ImpulseSpace,전기추진,우주기상,위성,수직계열화]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[투자일반]]></category>
-                <title><![CDATA[비트코인의 양자내성 전환은 어디까지 왔는가?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224509790110?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224509790110</guid>
-                
-                <description><![CDATA[✅ SHRINCS, P-521 그리고 사토시의 코인 12월 7일 미국 시간, Antoine Poinsot이 공개한 개발자 10인의 설계안이 주목받고 있다. 핵심은 기존 secp256k1을 신규 출력 형식에서 제외하고 SHA-256 기반 SHRINCS와 선택적 P-521 경로, 그리고 ECC 폐기 정책을 결합하는 것이다. 이틀 전 비트코인은 양자내성으로 전환할 수 있을까?에서 Lamport 일회용 서명, Espresso의 PQSB, 거래 수수료와 마이그레이션의 현실을 분석했다. 이번에는 그 설명을 반복하기보다 신규 설계의 기술적 의미와 다른 후보들의 절충점을 집중적으로 살펴본다. 결론부터 말하면, 비트코인은 기술적으로 양자내성으로 전환할 수 있다. 그러나 새로운 서명 알고리즘을 도입하....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDlfMTY5/MDAxNzk2Nzg0NDE3MTQ5.tFLT68B7Cji7a68so8QJpnFcbY4tcRcuBp_yfByVstQg.eBeRK-KDuLZRaHA2gi6VrwqFIBGrJiNk9EElFra1ZVwg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 09 Dec 2026 13:27:53 +0900</pubDate>
-                <tag><![CDATA[비트코인,양자컴퓨터,양자내성암호,PQC,SHRINCS,P521,P2MR,Tripwire,BIP360,BIP361,PQSB,SHA256,NIST,QDay,암호민첩성]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
