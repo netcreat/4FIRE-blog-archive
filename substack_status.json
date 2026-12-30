@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:45:27+00:00",
+  "generated_at": "2026-12-30T02:04:23+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,19 +28,19 @@
     }
   },
   "summary": {
-    "total": 902,
+    "total": 903,
     "published": 141,
-    "missing": 758,
+    "missing": 759,
     "skip": 0,
     "check": 3
   },
   "recent_summary": {
     "days": 90,
-    "start": "2026-09-30",
-    "end": "2026-12-29",
-    "total": 188,
-    "published": 89,
-    "missing": 96,
+    "start": "2026-10-01",
+    "end": "2026-12-30",
+    "total": 186,
+    "published": 86,
+    "missing": 97,
     "skip": 0,
     "check": 3
   },
@@ -103,6 +103,20 @@
     }
   ],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-30",
+        "title": "미국 행정부의 국가우주안보전략 (National Space Security Strategy)",
+        "logNo": "224536398817",
+        "url": "https://blog.naver.com/4-fire/224536398817?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-30-224536398817.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-29",

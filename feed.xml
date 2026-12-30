@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Wed, 30 Dec 2026 08:45:10 +0900</pubDate>
+            <pubDate>Wed, 30 Dec 2026 11:04:05 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[미국 행정부의 국가우주안보전략 (National Space Security Strategy)]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224536398817?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224536398817</guid>
+                
+                <description><![CDATA[✅ 미국 우주안보전략에 왜 SI와 양자기술이 등장했을까? 지난해 12월 트럼프 대통령이 서명한 미국 우주우위 확보 행정명령을 살펴본 적이 있다. 당시에는 2028년 달 착륙과 2030년 달 기지, 그리고 우주 원자력에 눈이 갔다. 1년 뒤인 2026년 12월 29일 미국이 국가우주안보전략(National Space Security Strategy)을 공개했다. 이번에 내 눈에 들어온 단어는 7쪽의 Super Intelligence와 10쪽의 quantum이었다. 우주에 로켓을 쏘고 위성을 띄우는 데 벌써 초지능과 양자컴퓨터까지 필요한 것일까? 원문을 따라가 보니 두 단어를 서로 다르게 읽어야 했다. SI는 미국 행정부가 AI를 부르는 새 명칭이고, 10쪽에 쓴 quantum은 양자컴퓨팅과 센싱....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMzBfMTI4/MDAxNzk4NTk0NDM5NjY4.8B9JJSLQOPAluXyLVNLu3NbdZxMiXE793hY1X06_pMYg.Nk1iGnjbrjhNudaJIBXPq3IDBlBV2XtuEsVQjxYBM7sg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 30 Dec 2026 10:46:32 +0900</pubDate>
+                <tag><![CDATA[미국우주안보전략,우주산업,위성통신,양자컴퓨팅,양자센싱,광원자시계,인공지능,SpaceX,RocketLab,L3Harris,NVIDIA,Palantir,IonQ,GoldenDome]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미 2026년 12월 8일, Tanuj Khattar, Adam Zalcman, Martin Ekerå, Ryan Babbush, Craig Gidney 연구진이 타원곡선 암호에 대한 분산 양자 공격 연구를 arXiv에 공개했다. 논문은 충분한 성능의 내결함성 양자컴퓨터 여러 대를 활용하면 공개키가 알려진 이후의 연산 시간을 수분에서 약 21초로 줄일 수 있다고 제시한다. 핵심은 새로운 양자컴퓨터의 실증이 아니라, 기존 양자 알고리즘의 병렬화를 통한 지연시간 감소이다. 구글의 알고리즘 연구와 IonQ의 하드웨어 특화 자원 추정은 서로 보완적이다. 최근 작성한 비트코인의 양자내성 전환은 어디까지 왔는가? 및 비트코인은 양자내성으로 전....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfNTAg/MDAxNzk2ODYxNDE3MDYy.UZRKW_4G2yL4q5BQC38G0TMAjjwtWVtcjdujvlmTNakg.TkMUj8o6Mzk5HiFF3MmTdAPMZJ3lP1ZkeMVfbF3V-7Ug.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Thu, 10 Dec 2026 11:58:55 +0900</pubDate>
                 <tag><![CDATA[양자컴퓨팅,분산양자컴퓨팅,아이온큐,IonQ,GoogleQuantumAI,비트코인,이더리움,양자내성암호,QDay,양자오류정정,qLDPC,WalkingCat,양자네트워크,FTQC]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[스페이스]]></category>
-                <title><![CDATA[로켓랩(Rocket Lab), NASA GDC 계약 수주]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224509965988?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224509965988</guid>
-                
-                <description><![CDATA[✅ 창과 방패, Gauss 전기추진 그리고 수직계열화 2026년 12월 8일(미국 현지), Rocket Lab은 NASA의 GDC 임무에 사용할 위성의 개발부터 궤도 운영까지 맡는 최대 3,680만 달러 규모 계약을 발표했다. 계약 금액보다 중요한 것은 자체 전기추진 시스템 Gauss를 적용한 최초의 All-Electric Photon 위성을 실제 NASA 임무에 투입하고, 위성 제작·발사·운영을 통합 제공한다는 점이다. NASA의 발표에는 Impulse Space도 포함돼 있다. 향후 위성군 전체를 Rocket Lab이 수주했다는 뜻은 아니다. ✅ 1. 계약 주요 내용 NASA는 2026년 초 경쟁 방식으로 진행한 임무 개념 설계 단계에서도 Rocket Lab을 선정했다. 이번 계약은 개념 연구에서 실제 임....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMDlfMTk2/MDAxNzk2Nzk4MTMyOTQ2.eVLLZxaM9yK4UvX2b7oxK790Op6UzVrUrsNhDLOW_7gg.eHJ23aGBnYH79S9l3M4uMyFbksy6VKBqjSTH1zRtikEg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Wed, 09 Dec 2026 15:38:39 +0900</pubDate>
-                <tag><![CDATA[RocketLab,RKLB,로켓랩,NASA,GDC,Sword,Shield,Photon,Gauss,Electron,ImpulseSpace,전기추진,우주기상,위성,수직계열화]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 902,
+  "totalArchivedPosts": 903,
   "posts": [
+    {
+      "date": "2026-12-30",
+      "published": "2026-12-30T12:46:32+11:00",
+      "title": "미국 행정부의 국가우주안보전략 (National Space Security Strategy)",
+      "logNo": "224536398817",
+      "source": "https://blog.naver.com/4-fire/224536398817?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-30-224536398817.md",
+      "content_source": "naver_post",
+      "characters": 47569
+    },
     {
       "date": "2026-12-29",
       "published": "2026-12-29T15:26:11+11:00",
