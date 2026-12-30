@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-30T23:38:57+00:00_
+_Automatically generated: 2026-12-30T23:42:49+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,13 +10,11 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 ## Latest YouTube videos
 
-- [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 🟢 Large · 85 views (Δ +50)
-- [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) · 🟢 Large · 67 views (Δ +21)
+- [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 🟢 Large · 85 views (Δ +0)
+- [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) · 🟢 Large · 67 views (Δ +0)
 - [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) · 🟠 Player · 29 views (Δ +0)
-- [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) · 🟠 Player · 49 views (Δ +3)
-- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 37 views (Δ +1)
-
-> ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
+- [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) · 🟠 Player · 49 views (Δ +0)
+- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 37 views (Δ +0)
 
 ## Summary
 
@@ -29,7 +27,7 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | — | — | `224537197161` |
+| 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jv90A7_l3Qo) | ❔ Unknown | `224537197161` |
 | 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | `224536398817` |
 | 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | `224535247775` |
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | `224534549537` |
