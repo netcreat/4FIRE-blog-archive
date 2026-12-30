@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-30T02:04:23+00:00_
+_Automatically generated: 2026-12-30T02:05:56+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,11 +10,11 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 ## Latest YouTube videos
 
-- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 1 views (Δ —)
+- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 1 views (Δ +0)
 - [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) · 🟠 Player · 95 views (Δ +0)
-- [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) · 🟢 Large · 39 views (Δ +5)
-- [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) · 🟢 Large · 143 views (Δ +10)
-- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large · 51 views (Δ +0)
+- [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) · 🟢 Large · 39 views (Δ +0)
+- [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) · 🟢 Large · 143 views (Δ +0)
+- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large · 53 views (Δ +2)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -32,7 +32,7 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | — | — | `224536398817` |
 | 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | — | — | `224535247775` |
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | `224534549537` |
-| 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | — | — | `224533694560` |
+| 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=spS-jTTBbLQ) | ❔ Unknown | `224533694560` |
 | 2026-12-27 | [AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?](posts/2026/2026-12-27-224532831101.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | `224532831101` |
 | 2026-12-27 | [미국 증시 주간 브리핑 (2026 W52) — 반도체의 역주행, AI 투자와 자금조달의 명암](posts/2026/2026-12-27-224532302593.md) | ❌ Missing | — | — | `224532302593` |
 | 2026-12-26 | [얼음이 없이 보낸 Summer Christmas](posts/2026/2026-12-26-224531737926.md) | ❌ Missing | — | — | `224531737926` |
