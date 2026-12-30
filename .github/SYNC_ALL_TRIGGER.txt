@@ -1,3 +1,3 @@
 Manual trigger file for the combined Naver + Substack + YouTube status workflow.
-Last triggered: 2026-12-23 (Sydney)
-Reason: Verify channel feed and refresh publishing dashboard after adding YouTube sync.
+Last triggered: 2026-12-31 (Sydney)
+Reason: Refresh the NVIDIA video link for post 224537197161 after concurrent syncs conflicted.
