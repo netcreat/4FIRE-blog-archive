@@ -2,19 +2,21 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-30T02:05:56+00:00_
+_Automatically generated: 2026-12-30T06:29:42+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [YouTube history](SUBSTACK_STATUS.md#youtube-history) · [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
+> ⚠️ YouTube feed unavailable. Previously saved links retained.
+
 ## Latest YouTube videos
 
-- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 1 views (Δ +0)
-- [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) · 🟠 Player · 95 views (Δ +0)
-- [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) · 🟢 Large · 39 views (Δ +0)
-- [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) · 🟢 Large · 143 views (Δ +0)
-- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large · 53 views (Δ +2)
+- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 9 views (Δ —)
+- [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) · 🟠 Player · 145 views (Δ +135)
+- [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) · 🟢 Large · 46 views (Δ +34)
+- [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) · 🟢 Large · 147 views (Δ —)
+- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large · 53 views (Δ +50)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
