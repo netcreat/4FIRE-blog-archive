@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-30T10:07:30+00:00_
+_Automatically generated: 2026-12-30T12:36:44+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,11 +10,11 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 ## Latest YouTube videos
 
-- [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) · 🟠 Player · 2 views (Δ —)
-- [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) · 🟠 Player · 20 views (Δ —)
-- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 12 views (Δ +11)
-- [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) · 🟠 Player · 150 views (Δ +55)
-- [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) · 🟢 Large · 46 views (Δ +7)
+- [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) · 🟢 Large · 8 views (Δ —)
+- [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) · 🟠 Player · 4 views (Δ +2)
+- [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) · 🟠 Player · 28 views (Δ +8)
+- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 12 views (Δ +0)
+- [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) · 🟠 Player · 155 views (Δ +5)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -22,15 +22,16 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 903 | 141 | 759 | 0 | 3 |
-| Recent 90 days (2026-10-01 → 2026-12-30) | 186 | 86 | 97 | 0 | 3 |
+| All | 904 | 141 | 760 | 0 | 3 |
+| Recent 90 days (2026-10-01 → 2026-12-30) | 187 | 86 | 98 | 0 | 3 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | — | — | `224537197161` |
 | 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | `224536398817` |
-| 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=dMKSpkTHlyE) | ❔ Unknown | `224535247775` |
+| 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | `224535247775` |
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | `224534549537` |
 | 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=spS-jTTBbLQ) | ❔ Unknown | `224533694560` |
 | 2026-12-27 | [AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?](posts/2026/2026-12-27-224532831101.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | `224532831101` |
@@ -58,6 +59,5 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-20 | [피지컬 AI (3) — 동영상을 잘 만드는 AI는 물리 법칙도 잘 알까?](posts/2026/2026-12-20-224523942743.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=iNfwxcQ4duc) | 🟠 Player | `224523942743` |
 | 2026-12-20 | [미 국방부의 5억 달러 반도체 계약의 의미](posts/2026/2026-12-20-224523769340.md) | ❌ Missing | — | — | `224523769340` |
 | 2026-12-20 | [Anthropic의 ‘내로남불’와 빅테크의 ‘알맹이 빼가기’](posts/2026/2026-12-20-224523752331.md) | ❌ Missing | — | — | `224523752331` |
-| 2026-12-20 | [미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대](posts/2026/2026-12-20-224523636256.md) | ❌ Missing | — | — | `224523636256` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).

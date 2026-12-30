@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Wed, 30 Dec 2026 19:07:14 +0900</pubDate>
+            <pubDate>Wed, 30 Dec 2026 21:36:26 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자일반]]></category>
+                <title><![CDATA[NVIDIA가 하이퍼스케일러가 된다?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224537197161?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224537197161</guid>
+                
+                <description><![CDATA[✅ NVIDIA는 왜 GPU를 덜 쓰는 AI를 무료로 풀까? Nemotron 4의 승산 지난 12월 21일 글에서 이런 이야기를 했다. 새로운 AI 연구팀 100개가 생기면 Anthropic에는 잠재적 경쟁자가 늘어나지만, NVIDIA에는 새로운 고객이 생길 수 있다고 말이다. 그런데 가만히 생각해 보니 한 가지가 걸린다. 하루 100조 토큰을 DeepSeek 혼자 처리하든, DeepInfra를 포함해 다섯 회사가 나눠 처리하든, 어차피 필요한 GPU 수는 똑같지 않을까? 여기에 NVIDIA가 공개한 실험 결과를 대입해 봤다. 같은 일을 하는 데 GPU가 1만 장 필요했던 회사가 모델을 바꾸면 약 4,281장으로도 처리할 수 있다는 계산이 나왔다. 같은 GB200에서 Qwen3.5를 Nemotron 3.5 Super....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMzBfODQg/MDAxNzk4NjMzNDU0MTc3.kFufpHbyR4QkWyJ0Xhk8rRknpIgAUUq7_bEVo5e-t1cg.iUhq11Xc4AAgKxSWPdcyns6GBClx2v--eJtKzJESzqog.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Wed, 30 Dec 2026 21:34:16 +0900</pubDate>
+                <tag><![CDATA[NVIDIA,Nemotron,Nemotron4,DeepSeek,Qwen,Kimi,DeepInfra,MistralAI,오픈웨이트,AI에이전트,AI추론,GPU,데이터센터,반도체,제번스의역설]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ IonQ는 왜 Vector Atomic을 인수했나? 2026년 12월 10일 Honeywell Aerospace 협력 확대 소식을 계기로 Vector Atomic(VA)의 사업을 종합적으로 살펴본다. 미국 발표일은 12월 9일이다. 핵심 질문은 VA가 양자센싱 전체를 커버하는지, 실제 수주가 양산으로 이어지는지, IonQ가 왜 이 기업을 인수했는지다. 이번 글은 오늘의 토론을 종합한 분석이다. Honeywell 최신 원문은 이번 작성 과정에서 재접근하지 못했으므로 앞선 확인 기록에 근거한 내용과 직접 재검증한 내용을 구분한다. 기존 글에서 VA의 원리와 제품을 상세히 다뤘으므로 이번에는 수주와 경쟁 구도에 집중한다. 관련 글: IonQ, 양자센싱 기업 Vector Atomic 인수 발표 (2025........ <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfMjM3/MDAxNzk2ODg4MjQwNzQ4.f8KPDJbodbNIaB6WnQ3cUbpc1YwnNkWrmyCk2jBHqMkg.em0cnUBhJgIWUiUGraGBOv2IVHkehs-rbLt4U4mHdyog.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Thu, 10 Dec 2026 16:42:27 +0900</pubDate>
                 <tag><![CDATA[IonQ,VectorAtomic,양자센싱,광원자시계,양자항법,Honeywell,DARPA,PNT,양자기술,국방기술]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[Superconductor]]></category>
-                <title><![CDATA[21초 만에 비트코인 개인키를 복원한다?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224510987828?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224510987828</guid>
-                
-                <description><![CDATA[✅ 구글의 분산 양자컴퓨팅 논문과 IonQ 연구의 의미 2026년 12월 8일, Tanuj Khattar, Adam Zalcman, Martin Ekerå, Ryan Babbush, Craig Gidney 연구진이 타원곡선 암호에 대한 분산 양자 공격 연구를 arXiv에 공개했다. 논문은 충분한 성능의 내결함성 양자컴퓨터 여러 대를 활용하면 공개키가 알려진 이후의 연산 시간을 수분에서 약 21초로 줄일 수 있다고 제시한다. 핵심은 새로운 양자컴퓨터의 실증이 아니라, 기존 양자 알고리즘의 병렬화를 통한 지연시간 감소이다. 구글의 알고리즘 연구와 IonQ의 하드웨어 특화 자원 추정은 서로 보완적이다. 최근 작성한 비트코인의 양자내성 전환은 어디까지 왔는가? 및 비트코인은 양자내성으로 전....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfNTAg/MDAxNzk2ODYxNDE3MDYy.UZRKW_4G2yL4q5BQC38G0TMAjjwtWVtcjdujvlmTNakg.TkMUj8o6Mzk5HiFF3MmTdAPMZJ3lP1ZkeMVfbF3V-7Ug.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 10 Dec 2026 11:58:55 +0900</pubDate>
-                <tag><![CDATA[양자컴퓨팅,분산양자컴퓨팅,아이온큐,IonQ,GoogleQuantumAI,비트코인,이더리움,양자내성암호,QDay,양자오류정정,qLDPC,WalkingCat,양자네트워크,FTQC]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

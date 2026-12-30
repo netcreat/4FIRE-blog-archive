@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:07:30+00:00",
+  "generated_at": "2026-12-30T12:36:44+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,9 +28,9 @@
     }
   },
   "summary": {
-    "total": 903,
+    "total": 904,
     "published": 141,
-    "missing": 759,
+    "missing": 760,
     "skip": 0,
     "check": 3
   },
@@ -38,9 +38,9 @@
     "days": 90,
     "start": "2026-10-01",
     "end": "2026-12-30",
-    "total": 186,
+    "total": 187,
     "published": 86,
-    "missing": 97,
+    "missing": 98,
     "skip": 0,
     "check": 3
   },
@@ -103,6 +103,20 @@
     }
   ],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2026-12-30",
+        "title": "NVIDIA가 하이퍼스케일러가 된다?",
+        "logNo": "224537197161",
+        "url": "https://blog.naver.com/4-fire/224537197161?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2026/2026-12-30-224537197161.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2026-12-30",
