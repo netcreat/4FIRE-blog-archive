@@ -2,21 +2,19 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-30T06:41:05+00:00_
+_Automatically generated: 2026-12-30T10:07:30+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [YouTube history](SUBSTACK_STATUS.md#youtube-history) · [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
-> ⚠️ YouTube feed unavailable. Previously saved links retained.
-
 ## Latest YouTube videos
 
-- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 9 views (Δ +0)
-- [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) · 🟠 Player · 138 views (Δ -7)
-- [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) · 🟢 Large · 46 views (Δ +0)
-- [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) · 🟢 Large · 153 views (Δ +6)
-- [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) · 🟢 Large · 53 views (Δ +0)
+- [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) · 🟠 Player · 2 views (Δ —)
+- [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) · 🟠 Player · 20 views (Δ —)
+- [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) · 🟢 Large · 12 views (Δ +11)
+- [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) · 🟠 Player · 150 views (Δ +55)
+- [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) · 🟢 Large · 46 views (Δ +7)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -31,14 +29,14 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | ❔ Unknown | `224536398817` |
-| 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | — | — | `224535247775` |
+| 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | `224536398817` |
+| 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=dMKSpkTHlyE) | ❔ Unknown | `224535247775` |
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | `224534549537` |
 | 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=spS-jTTBbLQ) | ❔ Unknown | `224533694560` |
 | 2026-12-27 | [AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?](posts/2026/2026-12-27-224532831101.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | `224532831101` |
 | 2026-12-27 | [미국 증시 주간 브리핑 (2026 W52) — 반도체의 역주행, AI 투자와 자금조달의 명암](posts/2026/2026-12-27-224532302593.md) | ❌ Missing | — | — | `224532302593` |
 | 2026-12-26 | [얼음이 없이 보낸 Summer Christmas](posts/2026/2026-12-26-224531737926.md) | ❌ Missing | — | — | `224531737926` |
-| 2026-12-26 | [Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?](posts/2026/2026-12-26-224531681998.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=9zWCknS8XkQ) | ❔ Unknown | `224531681998` |
+| 2026-12-26 | [Arm과 피지컬 AI ④ 휴머노이드 1억 대 시대, NVIDIA와 Arm 중 누가 더 많은 돈을 벌까?](posts/2026/2026-12-26-224531681998.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=9zWCknS8XkQ) | 🟠 Player | `224531681998` |
 | 2026-12-26 | [Arm과 피지컬 AI ③ Figure AI가 자체 칩을 만들면 Arm은 얼마를 더 벌까?](posts/2026/2026-12-26-224531217038.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | `224531217038` |
 | 2026-12-25 | [Arm과 피지컬 AI ② 휴머노이드 한 대에 Intel CPU 두 개와 NVIDIA가 함께 들어간 이유](posts/2026/2026-12-25-224530804399.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=l_-yZCoaWBE) | 🟢 Large | `224530804399` |
 | 2026-12-25 | [Arm과 피지컬 AI ① QuEra의 레이저를 고치던 Claude 옆에 왜 Arm이 있을까?](posts/2026/2026-12-25-224530328152.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | `224530328152` |
