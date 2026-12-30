@@ -1,6 +1,6 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-30T06:29:42+00:00_
+_Automatically generated: 2026-12-30T06:41:05+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
@@ -20,7 +20,7 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | — | — | `224536398817` |
+| 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | ❔ Unknown | `224536398817` |
 | 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | — | — | `224535247775` |
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | `224534549537` |
 | 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=spS-jTTBbLQ) | ❔ Unknown | `224533694560` |
@@ -213,7 +213,7 @@ Total missing: **759**
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | — | — | `224536398817` |
+| 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | ❔ Unknown | `224536398817` |
 | 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | — | — | `224535247775` |
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | `224534549537` |
 | 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=spS-jTTBbLQ) | ❔ Unknown | `224533694560` |
@@ -1001,11 +1001,11 @@ No changes detected yet.
 
 | Video | X Card | Card checked | Embed | Views | Δ | Views checked |
 |---|---|---|---|---:|---:|---|
-| [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2026-12-30T06:29:29+00:00 | — | 9 | — | 2026-12-30T06:29:29+00:00 |
-| [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 145 | +135 | 2026-12-30T06:29:29+00:00 |
-| [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) | 🟢 Large | 2026-12-30T06:29:29+00:00 | — | 46 | +34 | 2026-12-30T06:29:29+00:00 |
-| [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | 2026-12-30T06:29:29+00:00 | — | 147 | — | 2026-12-30T06:29:29+00:00 |
-| [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | 2026-12-30T06:29:29+00:00 | — | 53 | +50 | 2026-12-30T06:29:29+00:00 |
+| [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 9 | +0 | 2026-12-30T06:40:51+00:00 |
+| [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | 2026-12-30T06:40:51+00:00 | — | 138 | -7 | 2026-12-30T06:40:51+00:00 |
+| [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 46 | +0 | 2026-12-30T06:40:51+00:00 |
+| [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 153 | +6 | 2026-12-30T06:40:51+00:00 |
+| [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 53 | +0 | 2026-12-30T06:40:51+00:00 |
 | [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-29T23:45:14+00:00 | — | 135 | +0 | 2026-12-30T02:05:44+00:00 |
 | [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-30T06:29:29+00:00 | — | 101 | +60 | 2026-12-30T06:29:29+00:00 |
 | [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 289 | +162 | 2026-12-30T06:29:29+00:00 |
@@ -1017,7 +1017,7 @@ No changes detected yet.
 | [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) | 🟢 Large | 2026-12-29T23:39:26+00:00 | — | 511 | +0 | 2026-12-30T02:05:44+00:00 |
 | [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) | 🟠 Player | 2026-12-29T23:45:14+00:00 | — | 258 | +0 | 2026-12-30T02:05:44+00:00 |
 | [앱셀레라(ABCL) 1부 \| 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?](https://www.youtube.com/watch?v=Zl5u6ueVngU) | 🟠 Player | 2026-12-29T23:39:26+00:00 | — | 407 | -1 | 2026-12-29T23:45:14+00:00 |
-| [동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? \| 피지컬 AI ③](https://www.youtube.com/watch?v=iNfwxcQ4duc) | 🟠 Player | 2026-12-29T12:57:59+00:00 | — | 160 | +3 | 2026-12-29T12:57:59+00:00 |
+| [동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? \| 피지컬 AI ③](https://www.youtube.com/watch?v=iNfwxcQ4duc) | 🟠 Player | 2026-12-30T06:40:51+00:00 | — | 160 | +0 | 2026-12-30T06:40:51+00:00 |
 | [그림을 그리던 AI는 어떻게 로봇의 손을 움직일까? \| 피지컬 AI ②](https://www.youtube.com/watch?v=YlvG5o23SOM) | 🟢 Large | 2026-12-29T12:57:59+00:00 | — | 105 | +1 | 2026-12-29T12:57:59+00:00 |
 | [로봇이 전선을 놓쳤다. 그다음은? \| 성공률 90%인 두 로봇, 생산량이 다른 이유 \| 피지컬 AI ①](https://www.youtube.com/watch?v=5UW9eJQDp0w) | 🟠 Player | 2026-12-29T17:16:17+00:00 | — | 146 | +4 | 2026-12-29T17:16:17+00:00 |
 | [아이온큐의 10kHz, 왜 2,856개가 223개로 줄었을까? \| 양자 메모리와 분산 양자컴퓨팅](https://www.youtube.com/watch?v=W6RltVnKYAU) | 🟠 Player | 2026-12-29T17:16:17+00:00 | — | 226 | +1 | 2026-12-29T17:16:17+00:00 |
@@ -1059,14 +1059,14 @@ No changes detected yet.
 | [6nRBluKgpn0](https://www.youtube.com/watch?v=6nRBluKgpn0) · 224298264332 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 143 | +0 | 2026-12-30T06:29:29+00:00 |
 | [UFHhHTBVWmo](https://www.youtube.com/watch?v=UFHhHTBVWmo) · 224300213615 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 432 | +0 | 2026-12-30T06:29:29+00:00 |
 | [Q7btG-AdIPA](https://www.youtube.com/watch?v=Q7btG-AdIPA) · 224298965156 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 177 | +0 | 2026-12-30T06:29:29+00:00 |
-| [mJXPwVnOUts](https://www.youtube.com/watch?v=mJXPwVnOUts) · 224298220473 | 🟢 Large | 2026-12-28T22:45:08+00:00 | — | 79 | +0 | 2026-12-28T22:45:08+00:00 |
-| [FcCBqHe4QUo](https://www.youtube.com/watch?v=FcCBqHe4QUo) · 224297955197 | 🟢 Large | 2026-12-28T22:45:08+00:00 | — | 130 | +0 | 2026-12-28T22:45:08+00:00 |
-| [3oEbx63r0vQ](https://www.youtube.com/watch?v=3oEbx63r0vQ) · 224296206770 | 🟢 Large | 2026-12-28T22:45:08+00:00 | — | 291 | +0 | 2026-12-28T22:45:08+00:00 |
-| [iRvKsonMr5Y](https://www.youtube.com/watch?v=iRvKsonMr5Y) · 224093293020 | 🟠 Player | 2026-12-28T22:45:08+00:00 | — | 219 | +0 | 2026-12-28T22:45:08+00:00 |
-| [Tu9w6kH0ZOg](https://www.youtube.com/watch?v=Tu9w6kH0ZOg) · 224091381043 | 🟠 Player | 2026-12-28T22:45:08+00:00 | — | 219 | +0 | 2026-12-28T22:45:08+00:00 |
-| [_t7yvb0K_N4](https://www.youtube.com/watch?v=_t7yvb0K_N4) · 223922874802 | 🟢 Large | 2026-12-28T22:45:08+00:00 | — | 117 | +0 | 2026-12-28T22:45:08+00:00 |
-| [mD3U6eP0KoM](https://www.youtube.com/watch?v=mD3U6eP0KoM) · 223922874802 | 🟢 Large | 2026-12-28T22:45:08+00:00 | — | 183 | +0 | 2026-12-28T22:45:08+00:00 |
-| [4wPvl63vW9s](https://www.youtube.com/watch?v=4wPvl63vW9s) · 223922572470 | 🟢 Large | 2026-12-28T22:45:08+00:00 | — | 96 | +0 | 2026-12-28T22:45:08+00:00 |
+| [mJXPwVnOUts](https://www.youtube.com/watch?v=mJXPwVnOUts) · 224298220473 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 79 | +0 | 2026-12-30T06:40:51+00:00 |
+| [FcCBqHe4QUo](https://www.youtube.com/watch?v=FcCBqHe4QUo) · 224297955197 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 130 | +0 | 2026-12-30T06:40:51+00:00 |
+| [3oEbx63r0vQ](https://www.youtube.com/watch?v=3oEbx63r0vQ) · 224296206770 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 291 | +0 | 2026-12-30T06:40:51+00:00 |
+| [iRvKsonMr5Y](https://www.youtube.com/watch?v=iRvKsonMr5Y) · 224093293020 | 🟠 Player | 2026-12-30T06:40:51+00:00 | — | 219 | +0 | 2026-12-30T06:40:51+00:00 |
+| [Tu9w6kH0ZOg](https://www.youtube.com/watch?v=Tu9w6kH0ZOg) · 224091381043 | 🟠 Player | 2026-12-30T06:40:51+00:00 | — | 219 | +0 | 2026-12-30T06:40:51+00:00 |
+| [_t7yvb0K_N4](https://www.youtube.com/watch?v=_t7yvb0K_N4) · 223922874802 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 117 | +0 | 2026-12-30T06:40:51+00:00 |
+| [mD3U6eP0KoM](https://www.youtube.com/watch?v=mD3U6eP0KoM) · 223922874802 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 183 | +0 | 2026-12-30T06:40:51+00:00 |
+| [4wPvl63vW9s](https://www.youtube.com/watch?v=4wPvl63vW9s) · 223922572470 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 96 | +0 | 2026-12-30T06:40:51+00:00 |
 | [3j2mB1tn1XA](https://www.youtube.com/watch?v=3j2mB1tn1XA) · 223922572470 | 🟢 Large | 2026-12-29T12:57:59+00:00 | — | 140 | +0 | 2026-12-29T12:57:59+00:00 |
 | [41Sjem8a60w](https://www.youtube.com/watch?v=41Sjem8a60w) · 224292357515 | 🟢 Large | 2026-12-29T12:57:59+00:00 | — | 322 | +0 | 2026-12-29T12:57:59+00:00 |
 | [WdpptKYzMLU](https://www.youtube.com/watch?v=WdpptKYzMLU) · 224292088324 | 🟠 Player | 2026-12-29T12:57:59+00:00 | — | 255 | +0 | 2026-12-29T12:57:59+00:00 |
@@ -1085,6 +1085,7 @@ No changes detected yet.
 | [erBjoTIILTY](https://www.youtube.com/watch?v=erBjoTIILTY) · 224287988926 | 🟠 Player | 2026-12-29T23:45:14+00:00 | — | 246 | +0 | 2026-12-29T23:45:14+00:00 |
 | [9zWCknS8XkQ](https://www.youtube.com/watch?v=9zWCknS8XkQ) · 224531681998 | ❔ Unknown | — | — | — | — | — |
 | [spS-jTTBbLQ](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 224533694560 | ❔ Unknown | — | — | — | — | — |
+| [mz6ekXisdKU](https://www.youtube.com/watch?v=mz6ekXisdKU) · 224536398817 | ❔ Unknown | — | — | — | — | — |
 
 
 ## Full Naver archive
@@ -1094,7 +1095,7 @@ No changes detected yet.
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | — | — | `224536398817` |
+| 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | ❔ Unknown | `224536398817` |
 | 2026-12-29 | [IonQ의 S&P MidCap 400 편입](posts/2026/2026-12-29-224535247775.md) | ❌ Missing | — | — | `224535247775` |
 | 2026-12-29 | [덴마크 DTU, IonQ 위상 게이트 수의계약](posts/2026/2026-12-29-224534549537.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | `224534549537` |
 | 2026-12-28 | [IonQ, 2026년 결산과 2027년 관전 포인트](posts/2026/2026-12-28-224533694560.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=spS-jTTBbLQ) | ❔ Unknown | `224533694560` |
