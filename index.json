@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 905,
+  "totalArchivedPosts": 906,
   "posts": [
+    {
+      "date": "2026-12-31",
+      "published": "2026-12-31T20:17:38+11:00",
+      "title": "미국 정부, PQC 관련 추가 공동 성명 발표",
+      "logNo": "224538382259",
+      "source": "https://blog.naver.com/4-fire/224538382259?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-31-224538382259.md",
+      "content_source": "naver_post",
+      "characters": 29689
+    },
     {
       "date": "2026-12-31",
       "published": "2026-12-31T17:06:13+11:00",

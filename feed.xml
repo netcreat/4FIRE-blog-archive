@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Thu, 31 Dec 2026 17:25:00 +0900</pubDate>
+            <pubDate>Thu, 31 Dec 2026 18:27:47 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[Networking]]></category>
+                <title><![CDATA[미국 정부, PQC 관련 추가 공동 성명 발표]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224538382259?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224538382259</guid>
+                
+                <description><![CDATA[✅ PQC 전환 최대 8년 단축, 인증서 1억 장과 병원 장비 1천 대 중 어느 쪽이 더 오래 걸릴까? Cloudflare는 12월 11일, 인증서 1억 장 이상을 2027년 1월 15일까지 다시 발급하겠다고 밝혔다. 발표일부터 목표일까지 35일이다. 그렇다면 병원에 설치된 의료장비 1천 대의 인증서를 바꾸는 데는 며칠이나 걸릴까? 한 달이면 충분할까? 환자가 없는 시간에만 장비를 멈출 수 있고 제조사가 업데이트를 지원하지 않는 모델까지 섞여 있다면, 오히려 이 병원이 더 오래 걸릴 수 있다. 병원은 뒤에서 직접 계산해 볼 가상의 사례다. 미국 국립표준기술연구소(NIST)는 2026년 12월 30일 일부 기존 공개키 암호의 신규 단독 사용 불허 시점을 2036년에....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMzFfMTA0/MDAxNzk4NzA2NTg0OTUw.ZWmVUzd0VZ5xtqTWHo-oYZGaJNkWxh2p1zhU9kD86u0g.NXYvtAq15fKj6BLOm64RumyzTNuILbrMVDd2b-ApQZEg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 31 Dec 2026 18:17:38 +0900</pubDate>
+                <tag><![CDATA[양자내성암호,PQC,NIST,NSA,사이버보안,전자서명,디지털인증서,Cloudflare,IonQ,미국주식]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ Black Forest Labs 심층 분석 2026년 12월 10일 독일 AI 기업 Black Forest Labs(BFL)가 스위스 mimic robotics를 인수했다. 이미지 생성 모델 FLUX로 알려진 기업이 산업용 로봇의 지능과 하드웨어를 동시에 확보한 사건이다. 이번 거래의 핵심은 이미지 생성 사업을 포기하는 것이 아니라, 시각적 세계를 학습한 모델을 실제 행동으로 확장하는 것이다. 특히 로봇 학습에 필요한 데이터의 부족을 어떻게 극복하고, 모델과 하드웨어를 결합해 사업화하려는지 살펴볼 필요가 있다. ✅ 1. Black Forest Labs는 어떤 기업인가? 2024년 독일 프라이부르크에서 출발한 BFL은 Stable Diffusion 개발에 참여한 연구자들이 설립한 독립 AI 연구기업이....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTFfMjM3/MDAxNzk2OTU3NTAzODc5.WXfKthfyt7p1OF7FXulSZqnE4DI48Z6kN1TTxdntoqEg.kBpWdSwPkKpv9tL_1bi76tIEKL_vH-q1iyWXeydbP9og.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Fri, 11 Dec 2026 11:57:10 +0900</pubDate>
                 <tag><![CDATA[BlackForestLabs,FLUX,StableDiffusion,mimicrobotics,PhysicalAI,WorldModel,VideoActionModel,로봇,인공지능,엔비디아,산업자동화]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[미국 국방부는 왜 광원자시계와 양자센서에 투자하는가?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224511646280?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224511646280</guid>
-                
-                <description><![CDATA[✅ Vector Atomic의 연구개발 계보 2026년 12월 10일 기준. 기존 기업·시장 분석은 Vector Atomic 및 Honeywell 협력 분석과 IonQ, 양자센싱 기업 Vector Atomic 인수 발표를 참고한다. 이 글은 지금까지 살펴본 공개 연구계약을 기술 계보로 재구성한다. 전체 정부 계약의 전수조사는 아니다. 핵심은 최고 정밀도 자체보다 실환경에서 유지되는 정밀도, GPS 의존성 감소, 분산 시스템 동기화, 반복 생산 가능성이다. 계약 목표, 실측 성과, 제품화, 후속 계약을 구분한다. 기술적 유사성만으로 계약 간 직접적인 성과 이전을 단정하지 않는다. ✅ 1. 연구계약 전체 지도 금액은 계약별 공개 수치이며 최대 한도·의무부담·Phase 합산이 혼재한다....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfMTA0/MDAxNzk2OTA1MTEyOTQ1.JTNMDqZzjnHm2BeQLmnIkIak_sLcT-wtBlJdFaoGgBog.FoNrE07d5QTMvk0KUR3Py4AwsP58l7W4kr7dR6gM_WUg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 10 Dec 2026 21:23:26 +0900</pubDate>
-                <tag><![CDATA[VectorAtomic,IonQ,양자센싱,광원자시계,DARPA,PNT,광주파수빗,양자기술]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

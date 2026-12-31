@@ -1,23 +1,22 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-31T08:25:15+00:00_
+_Automatically generated: 2026-12-31T09:27:56+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
-
-> ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 905 | 141 | 761 | 0 | 3 |
-| Recent 90 days (2026-10-02 → 2026-12-31) | 186 | 84 | 99 | 0 | 3 |
+| All | 906 | 141 | 762 | 0 | 3 |
+| Recent 90 days (2026-10-02 → 2026-12-31) | 187 | 84 | 100 | 0 | 3 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | — | — | `224538382259` |
 | 2026-12-31 | [GPU와 ASIC, 누가 AI 시장을 가져갈까](posts/2026/2026-12-31-224538137343.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | ❔ Unknown | `224538137343` |
 | 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | `224537197161` |
 | 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | `224536398817` |
@@ -207,10 +206,11 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 
 ## Missing from Substack
 
-Total missing: **761**
+Total missing: **762**
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | — | — | `224538382259` |
 | 2026-12-31 | [GPU와 ASIC, 누가 AI 시장을 가져갈까](posts/2026/2026-12-31-224538137343.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | ❔ Unknown | `224538137343` |
 | 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | `224537197161` |
 | 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | `224536398817` |
@@ -979,7 +979,11 @@ These are public Substack posts found in this run but are not referenced by any 
 
 | Substack post | Public sitemap year | Match review |
 |---|---|---|
+| [☕ Supporters' Lounge 오픈](https://netcreat.substack.com/p/supporters-lounge) | 2026 | no_explicit_original |
 | [IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장](https://netcreat.substack.com/p/ionq-vector-atomic-honeywell) | 2026 | no_explicit_original: 224527437052, 224533694560, 224079007073 |
+| [IONQ, 얼마나 하락한 것인가?](https://netcreat.substack.com/p/ionq) | 2026 | no_explicit_original |
+| [Elisity Technical Deep Dive (3) — Network Data Collection, Device Identification, and AI-Driven Analysis](https://netcreat.substack.com/p/elisity-technical-deep-dive-3-network) | 2026 | original_already_mapped_or_unknown: 224440028682 |
+| [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요? 그리고 비트코인은요?](https://netcreat.substack.com/p/ai-d5e) | 2026 | unverified |
 
 ## YouTube videos without a confirmed Naver post
 
@@ -1001,20 +1005,21 @@ No changes detected yet.
 
 | Video | X Card | Card checked | Embed | Views | Δ | Views checked |
 |---|---|---|---|---:|---:|---|
-| [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | 2026-12-31T08:25:03+00:00 | — | 11 | — | 2026-12-31T08:25:03+00:00 |
-| [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) | 🟢 Large | 2026-12-31T08:25:03+00:00 | — | 208 | +123 | 2026-12-31T08:25:03+00:00 |
-| [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | 2026-12-31T08:25:03+00:00 | — | 169 | +102 | 2026-12-31T08:25:03+00:00 |
-| [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) | 🟠 Player | 2026-12-31T08:25:03+00:00 | — | 35 | +6 | 2026-12-31T08:25:03+00:00 |
-| [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | 2026-12-31T08:25:03+00:00 | — | 50 | +1 | 2026-12-31T08:25:03+00:00 |
-| [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 39 | +2 | 2026-12-31T08:25:03+00:00 |
-| [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | 2026-12-30T12:36:30+00:00 | — | 184 | +3 | 2026-12-31T08:25:03+00:00 |
-| [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) | 🟢 Large | 2026-12-30T10:07:17+00:00 | — | 57 | +4 | 2026-12-31T08:25:03+00:00 |
-| [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | 2026-12-31T08:25:03+00:00 | — | 169 | +10 | 2026-12-31T08:25:03+00:00 |
-| [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | 2026-12-31T08:25:03+00:00 | — | 53 | +0 | 2026-12-31T08:25:03+00:00 |
-| [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-30T23:38:42+00:00 | — | 156 | +1 | 2026-12-31T08:25:03+00:00 |
-| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 101 | +0 | 2026-12-31T08:25:03+00:00 |
-| [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 289 | +0 | 2026-12-31T08:25:03+00:00 |
-| [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 163 | +0 | 2026-12-31T08:25:03+00:00 |
+| [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | ❔ Unknown | — | — | 3 | — | 2026-12-31T09:27:56+00:00 |
+| [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | 2026-12-31T08:25:03+00:00 | — | 28 | +17 | 2026-12-31T09:27:56+00:00 |
+| [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) | 🟢 Large | 2026-12-31T08:25:03+00:00 | — | 211 | +3 | 2026-12-31T09:27:56+00:00 |
+| [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | 2026-12-31T08:25:03+00:00 | — | 169 | +0 | 2026-12-31T09:27:56+00:00 |
+| [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) | 🟠 Player | 2026-12-31T08:25:03+00:00 | — | 35 | +0 | 2026-12-31T09:27:56+00:00 |
+| [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | 2026-12-31T08:25:03+00:00 | — | 51 | +1 | 2026-12-31T09:27:56+00:00 |
+| [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 39 | +0 | 2026-12-31T09:27:56+00:00 |
+| [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | 2026-12-30T12:36:30+00:00 | — | 187 | +3 | 2026-12-31T09:27:56+00:00 |
+| [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) | 🟢 Large | 2026-12-30T10:07:17+00:00 | — | 57 | +0 | 2026-12-31T09:27:56+00:00 |
+| [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | 2026-12-31T08:25:03+00:00 | — | 169 | +0 | 2026-12-31T09:27:56+00:00 |
+| [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | 2026-12-31T08:25:03+00:00 | — | 53 | +0 | 2026-12-31T09:27:56+00:00 |
+| [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-30T23:38:42+00:00 | — | 156 | +0 | 2026-12-31T09:27:56+00:00 |
+| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 101 | +0 | 2026-12-31T09:27:56+00:00 |
+| [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 289 | +0 | 2026-12-31T09:27:56+00:00 |
+| [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 163 | +0 | 2026-12-31T09:27:56+00:00 |
 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2026-12-30T12:36:30+00:00 | — | 688 | +4 | 2026-12-31T08:25:03+00:00 |
 | [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2026-12-30T23:42:37+00:00 | — | 147 | +0 | 2026-12-30T23:42:37+00:00 |
 | [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2026-12-30T12:36:30+00:00 | — | 163 | +0 | 2026-12-30T12:36:30+00:00 |
@@ -1088,16 +1093,16 @@ No changes detected yet.
 | [GTMIhWLk7y4](https://www.youtube.com/watch?v=GTMIhWLk7y4) · 224288002901 | 🟠 Player | 2026-12-30T19:39:37+00:00 | — | 1,144 | +3 | 2026-12-30T19:39:37+00:00 |
 | [9F0O6yMsA-Y](https://www.youtube.com/watch?v=9F0O6yMsA-Y) · 224287989683 | 🟢 Large | 2026-12-30T19:39:37+00:00 | — | 365 | +0 | 2026-12-30T19:39:37+00:00 |
 | [erBjoTIILTY](https://www.youtube.com/watch?v=erBjoTIILTY) · 224287988926 | 🟠 Player | 2026-12-30T23:38:42+00:00 | — | 246 | +0 | 2026-12-30T23:38:42+00:00 |
-| [Qp4KvTB3sw0](https://www.youtube.com/watch?v=Qp4KvTB3sw0) · 224538137343 | ❔ Unknown | — | — | — | — | — |
 
 
 ## Full Naver archive
 
 <details>
-<summary>Show all 905 Naver posts</summary>
+<summary>Show all 906 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | — | — | `224538382259` |
 | 2026-12-31 | [GPU와 ASIC, 누가 AI 시장을 가져갈까](posts/2026/2026-12-31-224538137343.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | ❔ Unknown | `224538137343` |
 | 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | `224537197161` |
 | 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | `224536398817` |
