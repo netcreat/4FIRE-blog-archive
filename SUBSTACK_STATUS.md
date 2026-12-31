@@ -1,6 +1,6 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-31T06:10:57+00:00_
+_Automatically generated: 2026-12-31T06:23:52+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
@@ -1003,19 +1003,19 @@ No changes detected yet.
 
 | Video | X Card | Card checked | Embed | Views | Δ | Views checked |
 |---|---|---|---|---:|---:|---|
-| [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) | 🟢 Large | 2026-12-31T06:10:43+00:00 | — | 156 | — | 2026-12-31T06:10:43+00:00 |
-| [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | 2026-12-31T06:10:43+00:00 | — | 138 | — | 2026-12-31T06:10:43+00:00 |
-| [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) | 🟠 Player | 2026-12-31T06:10:43+00:00 | — | 35 | — | 2026-12-31T06:10:43+00:00 |
-| [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | 2026-12-31T06:10:43+00:00 | — | 51 | — | 2026-12-31T06:10:43+00:00 |
-| [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2026-12-31T06:10:43+00:00 | — | 39 | +30 | 2026-12-31T06:10:43+00:00 |
+| [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 174 | +18 | 2026-12-31T06:23:40+00:00 |
+| [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 151 | +13 | 2026-12-31T06:23:40+00:00 |
+| [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 34 | -1 | 2026-12-31T06:23:40+00:00 |
+| [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 50 | -1 | 2026-12-31T06:23:40+00:00 |
+| [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 39 | +0 | 2026-12-31T06:23:40+00:00 |
 | [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | 2026-12-30T12:36:30+00:00 | — | 181 | +0 | 2026-12-30T23:42:37+00:00 |
 | [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) | 🟢 Large | 2026-12-30T10:07:17+00:00 | — | 53 | +0 | 2026-12-30T23:42:37+00:00 |
 | [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 159 | +0 | 2026-12-30T23:42:37+00:00 |
 | [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 53 | +0 | 2026-12-30T23:42:37+00:00 |
 | [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-30T23:38:42+00:00 | — | 155 | +0 | 2026-12-30T23:42:37+00:00 |
-| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-30T06:29:29+00:00 | — | 101 | +0 | 2026-12-30T23:42:37+00:00 |
-| [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 289 | +0 | 2026-12-30T23:42:37+00:00 |
-| [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 163 | +0 | 2026-12-30T23:42:37+00:00 |
+| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 101 | +0 | 2026-12-31T06:23:40+00:00 |
+| [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 289 | +0 | 2026-12-31T06:23:40+00:00 |
+| [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 163 | +0 | 2026-12-31T06:23:40+00:00 |
 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2026-12-30T12:36:30+00:00 | — | 684 | +0 | 2026-12-30T23:42:37+00:00 |
 | [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2026-12-30T23:42:37+00:00 | — | 147 | +0 | 2026-12-30T23:42:37+00:00 |
 | [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2026-12-30T12:36:30+00:00 | — | 163 | +0 | 2026-12-30T12:36:30+00:00 |
@@ -1058,13 +1058,13 @@ No changes detected yet.
 | [5BJmDzNXE1s](https://www.youtube.com/watch?v=5BJmDzNXE1s) · 224309860819 | 🟢 Large | 2026-12-31T06:10:43+00:00 | — | 121 | +0 | 2026-12-31T06:10:43+00:00 |
 | [cFDtT-8jqxY](https://www.youtube.com/watch?v=cFDtT-8jqxY) · 224307592421 | 🟠 Player | 2026-12-31T06:10:43+00:00 | — | 440 | +0 | 2026-12-31T06:10:43+00:00 |
 | [hU50H8WOTsU](https://www.youtube.com/watch?v=hU50H8WOTsU) · 224306129720 | 🟠 Player | 2026-12-31T06:10:43+00:00 | — | 169 | +0 | 2026-12-31T06:10:43+00:00 |
-| [CrgRRi_bhf0](https://www.youtube.com/watch?v=CrgRRi_bhf0) · 224305825086 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 157 | +0 | 2026-12-30T06:29:29+00:00 |
-| [4qBc_I2iAzE](https://www.youtube.com/watch?v=4qBc_I2iAzE) · 224302649449 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 381 | +0 | 2026-12-30T06:29:29+00:00 |
-| [i7bDJrXJYMw](https://www.youtube.com/watch?v=i7bDJrXJYMw) · 224299677673 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 208 | +0 | 2026-12-30T06:29:29+00:00 |
-| [L_tsKK0sj0Q](https://www.youtube.com/watch?v=L_tsKK0sj0Q) · 224299669349 | 🟢 Large | 2026-12-30T06:29:29+00:00 | — | 159 | +0 | 2026-12-30T06:29:29+00:00 |
-| [6nRBluKgpn0](https://www.youtube.com/watch?v=6nRBluKgpn0) · 224298264332 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 143 | +0 | 2026-12-30T06:29:29+00:00 |
-| [UFHhHTBVWmo](https://www.youtube.com/watch?v=UFHhHTBVWmo) · 224300213615 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 432 | +0 | 2026-12-30T06:29:29+00:00 |
-| [Q7btG-AdIPA](https://www.youtube.com/watch?v=Q7btG-AdIPA) · 224298965156 | 🟠 Player | 2026-12-30T06:29:29+00:00 | — | 177 | +0 | 2026-12-30T06:29:29+00:00 |
+| [CrgRRi_bhf0](https://www.youtube.com/watch?v=CrgRRi_bhf0) · 224305825086 | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 157 | +0 | 2026-12-31T06:23:40+00:00 |
+| [4qBc_I2iAzE](https://www.youtube.com/watch?v=4qBc_I2iAzE) · 224302649449 | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 381 | +0 | 2026-12-31T06:23:40+00:00 |
+| [i7bDJrXJYMw](https://www.youtube.com/watch?v=i7bDJrXJYMw) · 224299677673 | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 208 | +0 | 2026-12-31T06:23:40+00:00 |
+| [L_tsKK0sj0Q](https://www.youtube.com/watch?v=L_tsKK0sj0Q) · 224299669349 | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 159 | +0 | 2026-12-31T06:23:40+00:00 |
+| [6nRBluKgpn0](https://www.youtube.com/watch?v=6nRBluKgpn0) · 224298264332 | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 143 | +0 | 2026-12-31T06:23:40+00:00 |
+| [UFHhHTBVWmo](https://www.youtube.com/watch?v=UFHhHTBVWmo) · 224300213615 | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 432 | +0 | 2026-12-31T06:23:40+00:00 |
+| [Q7btG-AdIPA](https://www.youtube.com/watch?v=Q7btG-AdIPA) · 224298965156 | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 177 | +0 | 2026-12-31T06:23:40+00:00 |
 | [mJXPwVnOUts](https://www.youtube.com/watch?v=mJXPwVnOUts) · 224298220473 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 79 | +0 | 2026-12-30T06:40:51+00:00 |
 | [FcCBqHe4QUo](https://www.youtube.com/watch?v=FcCBqHe4QUo) · 224297955197 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 130 | +0 | 2026-12-30T06:40:51+00:00 |
 | [3oEbx63r0vQ](https://www.youtube.com/watch?v=3oEbx63r0vQ) · 224296206770 | 🟢 Large | 2026-12-30T06:40:51+00:00 | — | 291 | +0 | 2026-12-30T06:40:51+00:00 |
