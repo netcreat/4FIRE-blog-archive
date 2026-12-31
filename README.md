@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-31T11:02:23+00:00_
+_Automatically generated: 2026-12-31T13:41:20+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,11 +10,11 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 ## Latest YouTube videos
 
-- [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) · 🟢 Large · 4 views (Δ +1)
-- [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) · 🟠 Player · 32 views (Δ +4)
-- [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 🟢 Large · 211 views (Δ +0)
-- [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) · 🟢 Large · 186 views (Δ +17)
-- [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) · 🟠 Player · 35 views (Δ +0)
+- [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) · 🟠 Player · 57 views (Δ —)
+- [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) · 🟢 Large · 4 views (Δ +0)
+- [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) · 🟠 Player · 68 views (Δ +36)
+- [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 🟢 Large · 248 views (Δ +37)
+- [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) · 🟢 Large · 209 views (Δ +23)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -29,7 +29,7 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=l1YtNZFEWWU) | ❔ Unknown | `224538382259` |
+| 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | `224538382259` |
 | 2026-12-31 | [GPU와 ASIC, 누가 AI 시장을 가져갈까](posts/2026/2026-12-31-224538137343.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | `224538137343` |
 | 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | `224537197161` |
 | 2026-12-30 | [미국 행정부의 국가우주안보전략 (National Space Security Strategy)](posts/2026/2026-12-30-224536398817.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | `224536398817` |
