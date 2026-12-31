@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:27:56+00:00",
+  "generated_at": "2026-12-31T11:02:23+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -7,23 +7,24 @@
     "substack_sitemap": {
       "ok": true,
       "root_url": "https://netcreat.substack.com/sitemap",
-      "year_pages": [
-        "https://netcreat.substack.com/sitemap/2026"
-      ],
+      "year_pages": [],
       "sources_used": [
-        "https://netcreat.substack.com/sitemap.xml",
-        "https://netcreat.substack.com/sitemap",
-        "https://netcreat.substack.com/sitemap/2026",
-        "https://netcreat.substack.com/archive?sort=new",
-        "https://netcreat.substack.com",
-        "https://netcreat.substack.com/feed"
+        "rss2json: https://netcreat.substack.com/feed"
       ],
       "errors": [
-        "posts API: Could not fetch JSON https://netcreat.substack.com/api/v1/posts?limit=100&offset=0: 400 Client Error: Bad Request for url: https://netcreat.substack.com/api/v1/posts?limit=100&offset=0",
-        "https://netcreat.substack.com/sitemap/2025: Could not fetch https://netcreat.substack.com/sitemap/2025: 404 Client Error: Not Found for url: https://netcreat.substack.com/sitemap/2025",
-        "https://netcreat.substack.com/sitemap/2024: Could not fetch https://netcreat.substack.com/sitemap/2024: 404 Client Error: Not Found for url: https://netcreat.substack.com/sitemap/2024"
+        "sitemap.xml: Could not fetch https://netcreat.substack.com/sitemap.xml: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap.xml",
+        "posts API: Could not fetch JSON https://netcreat.substack.com/api/v1/posts?limit=100&offset=0: 403 Client Error: Forbidden for url: https://netcreat.substack.com/api/v1/posts?limit=100&offset=0",
+        "root sitemap: Could not fetch https://netcreat.substack.com/sitemap: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap",
+        "https://netcreat.substack.com/sitemap/2026: Could not fetch https://netcreat.substack.com/sitemap/2026: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap/2026",
+        "https://netcreat.substack.com/sitemap/2025: Could not fetch https://netcreat.substack.com/sitemap/2025: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap/2025",
+        "https://netcreat.substack.com/sitemap/2024: Could not fetch https://netcreat.substack.com/sitemap/2024: 403 Client Error: Forbidden for url: https://netcreat.substack.com/sitemap/2024",
+        "https://netcreat.substack.com/archive?sort=new: Could not fetch https://netcreat.substack.com/archive?sort=new: 403 Client Error: Forbidden for url: https://netcreat.substack.com/archive?sort=new",
+        "https://netcreat.substack.com: Could not fetch https://netcreat.substack.com: 403 Client Error: Forbidden for url: https://netcreat.substack.com/",
+        "feed: Could not fetch RSS https://netcreat.substack.com/feed: 403 Client Error: Forbidden for url: https://netcreat.substack.com/feed"
       ],
-      "error": null
+      "error": null,
+      "partial": true,
+      "latest_post": "2026-12-23"
     }
   },
   "summary": {
@@ -46,19 +47,8 @@
   "auto_matches": [],
   "unmatched_substack_posts": [
     {
-      "title": "☕ Supporters' Lounge 오픈",
-      "url": "https://netcreat.substack.com/p/supporters-lounge",
-      "sitemap_year": "2026",
-      "published_date": "2026-10-11",
-      "post_id": "219850440",
-      "match_review": {
-        "reason": "no_explicit_original",
-        "candidates": []
-      }
-    },
-    {
-      "title": "IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장",
       "url": "https://netcreat.substack.com/p/ionq-vector-atomic-honeywell",
+      "title": "IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장",
       "sitemap_year": "2026",
       "published_date": "2026-12-10",
       "post_id": null,
@@ -110,37 +100,6 @@
           }
         ]
       }
-    },
-    {
-      "title": "IONQ, 얼마나 하락한 것인가?",
-      "url": "https://netcreat.substack.com/p/ionq",
-      "sitemap_year": "2026",
-      "published_date": "2026-11-20",
-      "post_id": "225772188",
-      "match_review": {
-        "reason": "no_explicit_original",
-        "candidates": []
-      }
-    },
-    {
-      "title": "Elisity Technical Deep Dive (3) — Network Data Collection, Device Identification, and AI-Driven Analysis",
-      "url": "https://netcreat.substack.com/p/elisity-technical-deep-dive-3-network",
-      "sitemap_year": "2026",
-      "published_date": "2026-10-13",
-      "post_id": "220140134",
-      "match_review": {
-        "reason": "original_already_mapped_or_unknown",
-        "original_naver_ids": [
-          "224440028682"
-        ]
-      }
-    },
-    {
-      "title": "AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요? 그리고 비트코인은요?",
-      "url": "https://netcreat.substack.com/p/ai-d5e",
-      "sitemap_year": "2026",
-      "published_date": "2026-12-05",
-      "post_id": null
     }
   ],
   "posts": [
@@ -959,7 +918,7 @@
           "url": "https://netcreat.substack.com/p/21",
           "published_date": "2026-12-10",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-10 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
@@ -995,7 +954,7 @@
           "url": "https://netcreat.substack.com/p/1f2",
           "published_date": "2026-12-09",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": "Publication URL explicitly supplied by the author on 2026-12-09 Australia/Sydney. Title follows the prepared Korean summary; exact live title and publication date could not be independently verified."
@@ -1031,7 +990,7 @@
           "url": "https://netcreat.substack.com/p/a-new-bottleneck-before-q-day-its",
           "published_date": "2026-12-09",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": "Publication URL supplied by author on 2026-12-09 Australia/Sydney. Title follows the prepared English edition; exact publication date could not be independently verified."
@@ -1086,7 +1045,7 @@
           "url": "https://netcreat.substack.com/p/c46",
           "published_date": "2026-12-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": "Mapping explicitly confirmed by the author on 2026-12-08. Display title uses the Naver title; Substack title and exact publication date could not be independently verified."
@@ -1187,7 +1146,7 @@
           "url": "https://netcreat.substack.com/p/ionq-nexus-photonics",
           "published_date": "2026-12-04",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1223,7 +1182,7 @@
           "url": "https://netcreat.substack.com/p/ai-282",
           "published_date": "2026-12-04",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1273,7 +1232,7 @@
           "url": "https://netcreat.substack.com/p/ibm-ionq-36",
           "published_date": "2026-12-03",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1337,7 +1296,7 @@
           "url": "https://netcreat.substack.com/p/anthropic-pqc-2-q-day",
           "published_date": "2026-12-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1359,7 +1318,7 @@
           "url": "https://netcreat.substack.com/p/nato-30",
           "published_date": "2026-12-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1381,7 +1340,7 @@
           "url": "https://netcreat.substack.com/p/ionq-05f",
           "published_date": "2026-12-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1515,7 +1474,7 @@
           "url": "https://netcreat.substack.com/p/ai-snps",
           "published_date": "2026-11-28",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1551,7 +1510,7 @@
           "url": "https://netcreat.substack.com/p/ionq-idemia",
           "published_date": "2026-11-27",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1573,7 +1532,7 @@
           "url": "https://netcreat.substack.com/p/ai",
           "published_date": "2026-11-27",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1595,7 +1554,7 @@
           "url": "https://netcreat.substack.com/p/ionq-gravmap-gps",
           "published_date": "2026-11-25",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1645,7 +1604,7 @@
           "url": "https://netcreat.substack.com/p/ionq-fec",
           "published_date": "2026-11-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1667,7 +1626,7 @@
           "url": "https://netcreat.substack.com/p/as-ionq-grows-who-benefits-the-most",
           "published_date": "2026-11-22",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1689,7 +1648,7 @@
           "url": "https://netcreat.substack.com/p/ampera-ionq-2500",
           "published_date": "2026-11-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1739,7 +1698,7 @@
           "url": "https://netcreat.substack.com/p/nvidia",
           "published_date": "2026-11-19",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1971,7 +1930,7 @@
           "url": "https://netcreat.substack.com/p/ionqs-share-dilution-and-valuation",
           "published_date": "2026-11-09",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -1993,7 +1952,7 @@
           "url": "https://netcreat.substack.com/p/is-ionqs-revenue-growth-outpacing",
           "published_date": "2026-11-07",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2015,7 +1974,7 @@
           "url": "https://netcreat.substack.com/p/ionq-q3-2026",
           "published_date": "2026-11-06",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2037,7 +1996,7 @@
           "url": "https://netcreat.substack.com/p/ionq-completes-its-acquisition-of",
           "published_date": "2026-11-06",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2073,7 +2032,7 @@
           "url": "https://netcreat.substack.com/p/quantum-security-deep-dive-4-why",
           "published_date": "2026-11-06",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2095,7 +2054,7 @@
           "url": "https://netcreat.substack.com/p/quantum-security-deep-dive-3-zero",
           "published_date": "2026-11-05",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2145,7 +2104,7 @@
           "url": "https://netcreat.substack.com/p/quantum-security-deep-dive-2-sharing",
           "published_date": "2026-11-04",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2167,7 +2126,7 @@
           "url": "https://netcreat.substack.com/p/quantum-security-deep-dive-1-rsa",
           "published_date": "2026-11-03",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2189,7 +2148,7 @@
           "url": "https://netcreat.substack.com/p/will-quantum-computers-break-all",
           "published_date": "2026-11-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2211,7 +2170,7 @@
           "url": "https://netcreat.substack.com/p/is-qspms-real-competitive-advantage",
           "published_date": "2026-11-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2233,7 +2192,7 @@
           "url": "https://netcreat.substack.com/p/pqc-detection-could-existing-switches",
           "published_date": "2026-11-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2255,7 +2214,7 @@
           "url": "https://netcreat.substack.com/p/is-ionq-paying-too-much-for-elisity",
           "published_date": "2026-11-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2277,7 +2236,7 @@
           "url": "https://netcreat.substack.com/p/ionqs-skywater-sp90-inside-the-quantum",
           "published_date": "2026-11-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2299,7 +2258,7 @@
           "url": "https://netcreat.substack.com/p/seven-core-microsegmentation-technologies",
           "published_date": "2026-10-30",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2321,7 +2280,7 @@
           "url": "https://netcreat.substack.com/p/the-uks-quantum-leap-and-its-space",
           "published_date": "2026-10-29",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2371,7 +2330,7 @@
           "url": "https://netcreat.substack.com/p/from-bb84-key-establishment-to-public",
           "published_date": "2026-11-04",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2407,7 +2366,7 @@
           "url": "https://netcreat.substack.com/p/ionq-secures-75-million-in-follow",
           "published_date": "2026-10-29",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2429,7 +2388,7 @@
           "url": "https://netcreat.substack.com/p/intel-is-acquiring-classiq-a-quantum",
           "published_date": "2026-10-27",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2451,7 +2410,7 @@
           "url": "https://netcreat.substack.com/p/why-did-ionq-agree-to-pay-up-to-13",
           "published_date": "2026-10-27",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2473,7 +2432,7 @@
           "url": "https://netcreat.substack.com/p/why-did-ionq-have-to-choose-skywater",
           "published_date": "2026-10-26",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2523,7 +2482,7 @@
           "url": "https://netcreat.substack.com/p/what-if-a-quantum-computer-were-hacked",
           "published_date": "2026-10-26",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2559,7 +2518,7 @@
           "url": "https://netcreat.substack.com/p/what-does-quantinuums-10-reduction",
           "published_date": "2026-10-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2595,7 +2554,7 @@
           "url": "https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-1-how",
           "published_date": "2026-10-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2631,7 +2590,7 @@
           "url": "https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-psiquantum",
           "published_date": "2026-10-18",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2653,7 +2612,7 @@
           "url": "https://netcreat.substack.com/p/cisco-quantum-summit-2026-day-2-panel",
           "published_date": "2026-10-18",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2689,7 +2648,7 @@
           "url": "https://netcreat.substack.com/p/the-cashless-exercise-option",
           "published_date": "2026-10-16",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2711,7 +2670,7 @@
           "url": "https://netcreat.substack.com/p/ionqs-three-equity-offerings-hcms",
           "published_date": "2026-10-15",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2733,7 +2692,7 @@
           "url": "https://netcreat.substack.com/p/why-is-ionq-raising-another-2-billion",
           "published_date": "2026-10-15",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2755,7 +2714,7 @@
           "url": "https://netcreat.substack.com/p/ionqs-distributed-ftqc-the-real-challenge",
           "published_date": "2026-10-15",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2791,7 +2750,7 @@
           "url": "https://netcreat.substack.com/p/is-ionqs-security-puzzle-complete",
           "published_date": "2026-10-14",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2827,7 +2786,7 @@
           "url": "https://netcreat.substack.com/p/elisity-technical-deep-dive-5-microsegmentation",
           "published_date": "2026-10-13",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2849,7 +2808,7 @@
           "url": "https://netcreat.substack.com/p/elisity-technical-deep-dive-4-zero",
           "published_date": "2026-10-13",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2871,7 +2830,7 @@
           "url": "https://netcreat.substack.com/p/elisity-technical-deep-dive-3-network-c2b",
           "published_date": "2026-10-13",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2893,7 +2852,7 @@
           "url": "https://netcreat.substack.com/p/elisity-technical-deep-dive-2-ccc",
           "published_date": "2026-10-13",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2915,7 +2874,7 @@
           "url": "https://netcreat.substack.com/p/elisity-technical-deep-dive-1-understanding",
           "published_date": "2026-10-13",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2937,7 +2896,7 @@
           "url": "https://netcreat.substack.com/p/why-did-ionq-bet-13-billion-on-elisity",
           "published_date": "2026-10-13",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2959,7 +2918,7 @@
           "url": "https://netcreat.substack.com/p/amds-82-billion-bet-fei-fei-li-world",
           "published_date": "2026-10-12",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -2981,7 +2940,7 @@
           "url": "https://netcreat.substack.com/p/where-is-nvidia-spending-its-money",
           "published_date": "2026-10-12",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3003,7 +2962,7 @@
           "url": "https://netcreat.substack.com/p/beam-built-by-the-minds-behind-alphago",
           "published_date": "2026-10-11",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3025,7 +2984,7 @@
           "url": "https://netcreat.substack.com/p/the-white-houses-6-billion-science",
           "published_date": "2026-10-10",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3047,7 +3006,7 @@
           "url": "https://netcreat.substack.com/p/what-is-ionqs-next-big-hurdle",
           "published_date": "2026-10-09",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3069,7 +3028,7 @@
           "url": "https://netcreat.substack.com/p/how-interposers-are-reshaping-the",
           "published_date": "2026-10-09",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3091,7 +3050,7 @@
           "url": "https://netcreat.substack.com/p/the-pentagons-350-million-quantum",
           "published_date": "2026-10-09",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3113,7 +3072,7 @@
           "url": "https://netcreat.substack.com/p/how-can-space-quantum-communications",
           "published_date": "2026-10-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3149,7 +3108,7 @@
           "url": "https://netcreat.substack.com/p/a-semiconductor-revolution-without",
           "published_date": "2026-10-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3171,7 +3130,7 @@
           "url": "https://netcreat.substack.com/p/marvell-investor-day-2026-from-custom",
           "published_date": "2026-10-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3193,7 +3152,7 @@
           "url": "https://netcreat.substack.com/p/darpa-qbi-stage-c-atom-computings",
           "published_date": "2026-10-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3215,7 +3174,7 @@
           "url": "https://netcreat.substack.com/p/ayar-labs-and-marvell-the-next-battle",
           "published_date": "2026-10-07",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3237,7 +3196,7 @@
           "url": "https://netcreat.substack.com/p/gfs-for-scale-skyt-for-flexibility",
           "published_date": "2026-10-07",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3259,7 +3218,7 @@
           "url": "https://netcreat.substack.com/p/which-semiconductor-fabs-can-america",
           "published_date": "2026-10-07",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3281,7 +3240,7 @@
           "url": "https://netcreat.substack.com/p/andurils-ngc2-contract-and-ionq",
           "published_date": "2026-10-06",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3303,7 +3262,7 @@
           "url": "https://netcreat.substack.com/p/why-globalfoundries-deserves-a-second",
           "published_date": "2026-10-07",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3325,7 +3284,7 @@
           "url": "https://netcreat.substack.com/p/why-ionq-uses-so-many-ancilla-qubits",
           "published_date": "2026-10-06",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3347,7 +3306,7 @@
           "url": "https://netcreat.substack.com/p/nsas-national-security-systems-transition",
           "published_date": "2026-10-04",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3369,7 +3328,7 @@
           "url": "https://netcreat.substack.com/p/why-does-ionq-use-bb5-bb7-and-gb8",
           "published_date": "2026-10-04",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3391,7 +3350,7 @@
           "url": "https://netcreat.substack.com/p/understanding-quantum-technologies-5fb",
           "published_date": "2026-10-03",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3413,7 +3372,7 @@
           "url": "https://netcreat.substack.com/p/understanding-quantum-technologies-e71",
           "published_date": "2026-10-03",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3435,7 +3394,7 @@
           "url": "https://netcreat.substack.com/p/understanding-quantum-technologies-445",
           "published_date": "2026-10-03",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3457,7 +3416,7 @@
           "url": "https://netcreat.substack.com/p/what-is-nvidia-really-trying-to-change",
           "published_date": "2026-10-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3479,7 +3438,7 @@
           "url": "https://netcreat.substack.com/p/designing-codes-for-800-logical-qubits",
           "published_date": "2026-10-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3501,7 +3460,7 @@
           "url": "https://netcreat.substack.com/p/understanding-quantum-technologies-248",
           "published_date": "2026-10-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3523,7 +3482,7 @@
           "url": "https://netcreat.substack.com/p/nato-releases-its-quantum-roadmap",
           "published_date": "2026-10-05",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3545,7 +3504,7 @@
           "url": "https://netcreat.substack.com/p/understanding-quantum-technologies",
           "published_date": "2026-09-30",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3567,7 +3526,7 @@
           "url": "https://netcreat.substack.com/p/lite-cohr-glw-lpth-mrvl-avgo-and",
           "published_date": "2026-09-30",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3589,7 +3548,7 @@
           "url": "https://netcreat.substack.com/p/chinas-quantum-catch-up-its-time",
           "published_date": "2026-09-29",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3611,7 +3570,7 @@
           "url": "https://netcreat.substack.com/p/what-does-nexus-photonics-100-ghz",
           "published_date": "2026-09-28",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3633,7 +3592,7 @@
           "url": "https://netcreat.substack.com/p/logical-qubits-and-distance-in-qec",
           "published_date": "2026-10-05",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3655,7 +3614,7 @@
           "url": "https://netcreat.substack.com/p/are-30-logical-qubits-really-30-logical",
           "published_date": "2026-09-26",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3677,7 +3636,7 @@
           "url": "https://netcreat.substack.com/p/ionqs-bigger-picture",
           "published_date": "2026-09-25",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3727,7 +3686,7 @@
           "url": "https://netcreat.substack.com/p/ionq-nvidia-ornl-and-epb",
           "published_date": "2026-09-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3749,7 +3708,7 @@
           "url": "https://netcreat.substack.com/p/learn-deeply-share-freely-a-new-chapter",
           "published_date": "2026-09-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3841,7 +3800,7 @@
           "url": "https://netcreat.substack.com/p/ionq-and-sdts-strategic-partnership",
           "published_date": "2026-09-22",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3877,14 +3836,14 @@
           "url": "https://netcreat.substack.com/p/ionqs-million-qubit-scaling-strategy",
           "published_date": "2026-09-21",
           "part": 1,
-          "public_state": "public"
+          "public_state": "unverified"
         },
         {
           "title": "IonQ’s Million-Qubit Scaling Strategy - Part 2",
           "url": "https://netcreat.substack.com/p/ionqs-million-qubit-scaling-strategy-c08",
           "published_date": "2026-09-21",
           "part": 2,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3906,7 +3865,7 @@
           "url": "https://netcreat.substack.com/p/ionq-superion-10k-could-a-new-qec",
           "published_date": "2026-09-20",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -3942,7 +3901,7 @@
           "url": "https://netcreat.substack.com/p/ionq-superion-256-vs-10k-how-active",
           "published_date": "2026-10-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4006,7 +3965,7 @@
           "url": "https://netcreat.substack.com/p/what-happens-if-we-put-walking-cat",
           "published_date": "2026-09-17",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4098,7 +4057,7 @@
           "url": "https://netcreat.substack.com/p/quantum-interconnect-exceeds-1-khz",
           "published_date": "2026-10-10",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4120,7 +4079,7 @@
           "url": "https://netcreat.substack.com/p/ionqs-real-256-strategy-part-2",
           "published_date": "2026-09-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4142,7 +4101,7 @@
           "url": "https://netcreat.substack.com/p/ionqs-real-256-strategy-part-1",
           "published_date": "2026-09-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4192,7 +4151,7 @@
           "url": "https://netcreat.substack.com/p/cheap-attack-expensive-defense-who",
           "published_date": "2026-09-07",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4214,7 +4173,7 @@
           "url": "https://netcreat.substack.com/p/the-ground-air-space-quantum-network",
           "published_date": "2026-09-09",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4236,7 +4195,7 @@
           "url": "https://netcreat.substack.com/p/how-many-quantum-computers-has-ionq",
           "published_date": "2026-09-09",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4286,7 +4245,7 @@
           "url": "https://netcreat.substack.com/p/the-challenges-of-400-million-km-92f",
           "published_date": "2026-09-03",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4322,7 +4281,7 @@
           "url": "https://netcreat.substack.com/p/the-challenges-of-400-million-km-6e6",
           "published_date": "2026-09-03",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4358,7 +4317,7 @@
           "url": "https://netcreat.substack.com/p/the-challenges-of-400-million-km",
           "published_date": "2026-09-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4422,7 +4381,7 @@
           "url": "https://netcreat.substack.com/p/understanding-real-time-decoding",
           "published_date": "2026-08-30",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4444,7 +4403,7 @@
           "url": "https://netcreat.substack.com/p/q54-q70-q102-why-did-ionq-create",
           "published_date": "2026-08-30",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4592,7 +4551,7 @@
           "url": "https://netcreat.substack.com/p/why-is-ionq-suddenly-focusing-on",
           "published_date": "2026-08-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -4782,7 +4741,7 @@
           "url": "https://netcreat.substack.com/p/the-puzzle-behind-a-one-line-mou",
           "published_date": "2026-10-06",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5084,7 +5043,7 @@
           "url": "https://netcreat.substack.com/p/what-does-nexus-photonics-acquired",
           "published_date": "2026-08-06",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5218,7 +5177,7 @@
           "url": "https://netcreat.substack.com/p/qed-cs-quantum-networking-roadmap",
           "published_date": "2026-07-30",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5450,7 +5409,7 @@
           "url": "https://netcreat.substack.com/p/fast-logical-operations-in-quantum",
           "published_date": "2026-10-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5514,7 +5473,7 @@
           "url": "https://netcreat.substack.com/p/dc-qnet-the-city-scale-quantum-network",
           "published_date": "2026-07-16",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5536,7 +5495,7 @@
           "url": "https://netcreat.substack.com/p/from-lightsynq-to-skyloomcapella",
           "published_date": "2026-07-12",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5558,7 +5517,7 @@
           "url": "https://netcreat.substack.com/p/the-first-two-nsf-x-labs-solicitations",
           "published_date": "2026-07-11",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5580,7 +5539,7 @@
           "url": "https://netcreat.substack.com/p/the-real-meaning-of-nsf-project-triad",
           "published_date": "2026-07-11",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5658,7 +5617,7 @@
           "url": "https://netcreat.substack.com/p/the-structure-of-the-officina-stellare",
           "published_date": "2026-07-03",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5680,7 +5639,7 @@
           "url": "https://netcreat.substack.com/p/how-oct-is-changing-the-space-internet",
           "published_date": "2026-07-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5702,7 +5661,7 @@
           "url": "https://netcreat.substack.com/p/aalyria-in-depth-investment-research",
           "published_date": "2026-07-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5738,7 +5697,7 @@
           "url": "https://netcreat.substack.com/p/the-real-question-after-the-starlink",
           "published_date": "2026-07-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5760,7 +5719,7 @@
           "url": "https://netcreat.substack.com/p/archer-materials-and-ionq",
           "published_date": "2026-07-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5810,7 +5769,7 @@
           "url": "https://netcreat.substack.com/p/rocket-labs-iridium-acquisition-and",
           "published_date": "2026-07-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5832,7 +5791,7 @@
           "url": "https://netcreat.substack.com/p/what-it-means-when-third-party-satellites",
           "published_date": "2026-06-30",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -5854,7 +5813,7 @@
           "url": "https://netcreat.substack.com/p/the-fy2027-department-of-war-budget",
           "published_date": "2026-07-01",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -6408,7 +6367,7 @@
           "url": "https://netcreat.substack.com/p/why-did-ionq-suddenly-start-talking",
           "published_date": "2026-11-02",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -7046,7 +7005,7 @@
           "url": "https://netcreat.substack.com/p/what-is-a-quantum-os-and-why-does",
           "published_date": "2026-10-27",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -7432,7 +7391,7 @@
           "url": "https://netcreat.substack.com/p/trapped-ion-computing-is-not-an-arrayit",
           "published_date": "2026-10-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -7482,7 +7441,7 @@
           "url": "https://netcreat.substack.com/p/the-uks-quantum-strategy-proqure",
           "published_date": "2026-10-08",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -7896,7 +7855,7 @@
           "url": "https://netcreat.substack.com/p/zero-trust-a-new-security-principle",
           "published_date": "2026-10-13",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -8422,7 +8381,7 @@
           "url": "https://netcreat.substack.com/p/ionq-acquires-time-and-sells-time",
           "published_date": "2026-07-30",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -10236,7 +10195,7 @@
           "url": "https://netcreat.substack.com/p/the-reality-of-synthetic-aperture",
           "published_date": "2026-10-24",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -10608,7 +10567,7 @@
           "url": "https://netcreat.substack.com/p/what-is-the-killer-app-in-quantum",
           "published_date": "2026-07-27",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -12422,7 +12381,7 @@
           "url": "https://netcreat.substack.com/p/approaches-to-scaling-qccd-control",
           "published_date": "2026-10-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -12864,7 +12823,7 @@
           "url": "https://netcreat.substack.com/p/oxford-ionics-qccd",
           "published_date": "2026-10-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -13138,7 +13097,7 @@
           "url": "https://netcreat.substack.com/p/oxford-ionics-design-philosophy-an",
           "published_date": "2026-10-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
@@ -13846,7 +13805,7 @@
           "url": "https://netcreat.substack.com/p/oxford-ionics-qpu-architecture-a",
           "published_date": "2026-10-23",
           "part": null,
-          "public_state": "public"
+          "public_state": "unverified"
         }
       ],
       "reason": null
