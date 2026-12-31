@@ -2,7 +2,7 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-31T17:13:23+00:00_
+_Automatically generated: 2026-12-31T23:37:39+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
@@ -10,11 +10,11 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 
 ## Latest YouTube videos
 
-- [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) · 🟠 Player · 68 views (Δ +11)
-- [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) · 🟢 Large · 5 views (Δ +1)
-- [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) · 🟠 Player · 87 views (Δ +19)
-- [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 🟢 Large · 268 views (Δ +20)
-- [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) · 🟢 Large · 274 views (Δ +65)
+- [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) · 🟠 Player · 68 views (Δ +0)
+- [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) · 🟢 Large · 9 views (Δ +4)
+- [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) · 🟠 Player · 130 views (Δ +43)
+- [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 🟢 Large · 298 views (Δ +30)
+- [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) · 🟢 Large · 318 views (Δ +44)
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
