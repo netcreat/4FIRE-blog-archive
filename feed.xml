@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Thu, 31 Dec 2026 08:42:31 +0900</pubDate>
+            <pubDate>Thu, 31 Dec 2026 15:10:33 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[투자일반]]></category>
+                <title><![CDATA[GPU와 ASIC, 누가 AI 시장을 가져갈까]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224538137343?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224538137343</guid>
+                
+                <description><![CDATA[✅ OpenAI 할라피뇨는 NVIDIA Rubin보다 17배 빠를까? 어제 NVIDIA가 왜 GPU를 덜 써도 되는 AI 모델을 직접 개발해 공개하려는지 글을 썼다. 이번에는 반대로 ChatGPT를 만든 OpenAI가 왜 반도체까지 직접 설계하게 됐는지 살펴봤다. 마침 12월 14일 SemiAnalysis가 재미있는 결과를 하나 발표했다. OpenAI의 첫 자체 반도체 Jalapeño(할라피뇨)가 NVIDIA의 최신 Vera Rubin보다 전력당 성능이 최대 17배 뛰어나다는 내용이다. 이 정도면 NVIDIA에 상당히 심각한 문제가 생긴 것 아닌가 싶어 직접 비교 페이지를 열어봤다. 그런데 같은 벤치마크 사이트의 동일 모델 비교표에서는 오히려 Rubin이 앞선다. 도대체 어느 쪽이 맞을까? 두 결과를 따....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMzFfMTYw/MDAxNzk4Njk1OTYyOTM4.xvJGOu0hP0QjPDcTN3hbl8c4Wxye9K7ghHCya1guk1Yg._9iw6zPfQ-WZdrhCmohZewm15_TpklOrt6fVJt5WzDcg.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Thu, 31 Dec 2026 15:06:13 +0900</pubDate>
+                <tag><![CDATA[OpenAI,Jalapeno,NVIDIA,Rubin,GPU,ASIC,Google,TPU,Broadcom,MediaTek,AMD,Taalas,Nemotron,AI반도체,AI추론]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ Vector Atomic의 연구개발 계보 2026년 12월 10일 기준. 기존 기업·시장 분석은 Vector Atomic 및 Honeywell 협력 분석과 IonQ, 양자센싱 기업 Vector Atomic 인수 발표를 참고한다. 이 글은 지금까지 살펴본 공개 연구계약을 기술 계보로 재구성한다. 전체 정부 계약의 전수조사는 아니다. 핵심은 최고 정밀도 자체보다 실환경에서 유지되는 정밀도, GPS 의존성 감소, 분산 시스템 동기화, 반복 생산 가능성이다. 계약 목표, 실측 성과, 제품화, 후속 계약을 구분한다. 기술적 유사성만으로 계약 간 직접적인 성과 이전을 단정하지 않는다. ✅ 1. 연구계약 전체 지도 금액은 계약별 공개 수치이며 최대 한도·의무부담·Phase 합산이 혼재한다....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfMTA0/MDAxNzk2OTA1MTEyOTQ1.JTNMDqZzjnHm2BeQLmnIkIak_sLcT-wtBlJdFaoGgBog.FoNrE07d5QTMvk0KUR3Py4AwsP58l7W4kr7dR6gM_WUg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Thu, 10 Dec 2026 21:23:26 +0900</pubDate>
                 <tag><![CDATA[VectorAtomic,IonQ,양자센싱,광원자시계,DARPA,PNT,광주파수빗,양자기술]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[IonQ]]></category>
-                <title><![CDATA[Honeywell 협력 확대와 양자센싱 시장·수주·사업 전망 심층 분석]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224511359633?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224511359633</guid>
-                
-                <description><![CDATA[✅ IonQ는 왜 Vector Atomic을 인수했나? 2026년 12월 10일 Honeywell Aerospace 협력 확대 소식을 계기로 Vector Atomic(VA)의 사업을 종합적으로 살펴본다. 미국 발표일은 12월 9일이다. 핵심 질문은 VA가 양자센싱 전체를 커버하는지, 실제 수주가 양산으로 이어지는지, IonQ가 왜 이 기업을 인수했는지다. 이번 글은 오늘의 토론을 종합한 분석이다. Honeywell 최신 원문은 이번 작성 과정에서 재접근하지 못했으므로 앞선 확인 기록에 근거한 내용과 직접 재검증한 내용을 구분한다. 기존 글에서 VA의 원리와 제품을 상세히 다뤘으므로 이번에는 수주와 경쟁 구도에 집중한다. 관련 글: IonQ, 양자센싱 기업 Vector Atomic 인수 발표 (2025........ <img src="https://blogthumb.pstatic.net/MjAyNjEyMTBfMjM3/MDAxNzk2ODg4MjQwNzQ4.f8KPDJbodbNIaB6WnQ3cUbpc1YwnNkWrmyCk2jBHqMkg.em0cnUBhJgIWUiUGraGBOv2IVHkehs-rbLt4U4mHdyog.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Thu, 10 Dec 2026 16:42:27 +0900</pubDate>
-                <tag><![CDATA[IonQ,VectorAtomic,양자센싱,광원자시계,양자항법,Honeywell,DARPA,PNT,양자기술,국방기술]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

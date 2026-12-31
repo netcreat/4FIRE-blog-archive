@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 904,
+  "totalArchivedPosts": 905,
   "posts": [
+    {
+      "date": "2026-12-31",
+      "published": "2026-12-31T17:06:13+11:00",
+      "title": "GPU와 ASIC, 누가 AI 시장을 가져갈까",
+      "logNo": "224538137343",
+      "source": "https://blog.naver.com/4-fire/224538137343?fromRss=true&trackingCode=rss",
+      "archive": "posts/2026/2026-12-31-224538137343.md",
+      "content_source": "naver_post",
+      "characters": 21153
+    },
     {
       "date": "2026-12-30",
       "published": "2026-12-30T23:34:16+11:00",
