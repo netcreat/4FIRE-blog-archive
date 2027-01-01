@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 907,
+  "totalArchivedPosts": 908,
   "posts": [
+    {
+      "date": "2027-01-01",
+      "published": "2027-01-01T22:08:42+11:00",
+      "title": "IonQ 2026년 총결산",
+      "logNo": "224539657016",
+      "source": "https://blog.naver.com/4-fire/224539657016?fromRss=true&trackingCode=rss",
+      "archive": "posts/2027/2027-01-01-224539657016.md",
+      "content_source": "naver_post",
+      "characters": 22275
+    },
     {
       "date": "2027-01-01",
       "published": "2027-01-01T15:06:19+11:00",

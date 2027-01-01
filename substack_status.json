@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:56:30+00:00",
+  "generated_at": "2027-01-01T11:47:39+00:00",
   "sources": {
     "naver_index": "index.json",
     "substack_manifest": "substack_manifest.json",
@@ -28,9 +28,9 @@
     }
   },
   "summary": {
-    "total": 907,
+    "total": 908,
     "published": 141,
-    "missing": 763,
+    "missing": 764,
     "skip": 0,
     "check": 3
   },
@@ -38,9 +38,9 @@
     "days": 90,
     "start": "2026-10-03",
     "end": "2027-01-01",
-    "total": 185,
+    "total": 186,
     "published": 81,
-    "missing": 101,
+    "missing": 102,
     "skip": 0,
     "check": 3
   },
@@ -103,6 +103,20 @@
     }
   ],
   "posts": [
+    {
+      "naver": {
+        "published_date": "2027-01-01",
+        "title": "IonQ 2026년 총결산",
+        "logNo": "224539657016",
+        "url": "https://blog.naver.com/4-fire/224539657016?fromRss=true&trackingCode=rss",
+        "github_archive": "posts/2027/2027-01-01-224539657016.md"
+      },
+      "status": "missing",
+      "status_label": "❌ Missing",
+      "relationship": null,
+      "substack": [],
+      "reason": null
+    },
     {
       "naver": {
         "published_date": "2027-01-01",
