@@ -6,7 +6,7 @@
   "posts": [
     {
       "date": "2027-01-01",
-      "published": "2027-01-01T22:08:42+11:00",
+      "published": "2027-01-01T22:08:41+11:00",
       "title": "IonQ 2026년 총결산",
       "logNo": "224539657016",
       "source": "https://blog.naver.com/4-fire/224539657016?fromRss=true&trackingCode=rss",
@@ -26,7 +26,7 @@
     },
     {
       "date": "2026-12-31",
-      "published": "2026-12-31T20:17:38+11:00",
+      "published": "2026-12-31T20:17:37+11:00",
       "title": "미국 정부, PQC 관련 추가 공동 성명 발표",
       "logNo": "224538382259",
       "source": "https://blog.naver.com/4-fire/224538382259?fromRss=true&trackingCode=rss",
@@ -36,7 +36,7 @@
     },
     {
       "date": "2026-12-31",
-      "published": "2026-12-31T17:06:13+11:00",
+      "published": "2026-12-31T17:06:12+11:00",
       "title": "GPU와 ASIC, 누가 AI 시장을 가져갈까",
       "logNo": "224538137343",
       "source": "https://blog.naver.com/4-fire/224538137343?fromRss=true&trackingCode=rss",
@@ -66,7 +66,7 @@
     },
     {
       "date": "2026-12-29",
-      "published": "2026-12-29T15:26:11+11:00",
+      "published": "2026-12-29T15:26:10+11:00",
       "title": "IonQ의 S&P MidCap 400 편입",
       "logNo": "224535247775",
       "source": "https://blog.naver.com/4-fire/224535247775?fromRss=true&trackingCode=rss",
@@ -76,7 +76,7 @@
     },
     {
       "date": "2026-12-29",
-      "published": "2026-12-29T01:29:13+11:00",
+      "published": "2026-12-29T01:29:12+11:00",
       "title": "덴마크 DTU, IonQ 위상 게이트 수의계약",
       "logNo": "224534549537",
       "source": "https://blog.naver.com/4-fire/224534549537?fromRss=true&trackingCode=rss",
@@ -96,7 +96,7 @@
     },
     {
       "date": "2026-12-27",
-      "published": "2026-12-27T21:45:33+11:00",
+      "published": "2026-12-27T21:45:32+11:00",
       "title": "AI가 설계하고 양자컴퓨터가 계산하는 시대, 엔지니어링의 주도권은 누가 쥘까?",
       "logNo": "224532831101",
       "source": "https://blog.naver.com/4-fire/224532831101?fromRss=true&trackingCode=rss",
@@ -116,7 +116,7 @@
     },
     {
       "date": "2026-12-26",
-      "published": "2026-12-26T21:35:26+11:00",
+      "published": "2026-12-26T21:35:25+11:00",
       "title": "얼음이 없이 보낸 Summer Christmas",
       "logNo": "224531737926",
       "source": "https://blog.naver.com/4-fire/224531737926?fromRss=true&trackingCode=rss",
@@ -136,7 +136,7 @@
     },
     {
       "date": "2026-12-26",
-      "published": "2026-12-26T12:27:54+11:00",
+      "published": "2026-12-26T12:27:53+11:00",
       "title": "Arm과 피지컬 AI ③ Figure AI가 자체 칩을 만들면 Arm은 얼마를 더 벌까?",
       "logNo": "224531217038",
       "source": "https://blog.naver.com/4-fire/224531217038?fromRss=true&trackingCode=rss",
@@ -146,7 +146,7 @@
     },
     {
       "date": "2026-12-25",
-      "published": "2026-12-25T23:39:32+11:00",
+      "published": "2026-12-25T23:39:31+11:00",
       "title": "Arm과 피지컬 AI ② 휴머노이드 한 대에 Intel CPU 두 개와 NVIDIA가 함께 들어간 이유",
       "logNo": "224530804399",
       "source": "https://blog.naver.com/4-fire/224530804399?fromRss=true&trackingCode=rss",
@@ -166,7 +166,7 @@
     },
     {
       "date": "2026-12-24",
-      "published": "2026-12-24T17:53:46+11:00",
+      "published": "2026-12-24T17:53:45+11:00",
       "title": "피지컬 AI (7) — 로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? (완결)",
       "logNo": "224529440246",
       "source": "https://blog.naver.com/4-fire/224529440246?fromRss=true&trackingCode=rss",
@@ -206,7 +206,7 @@
     },
     {
       "date": "2026-12-23",
-      "published": "2026-12-23T11:50:07+11:00",
+      "published": "2026-12-23T11:50:06+11:00",
       "title": "피지컬 AI (4) — 로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까?",
       "logNo": "224527548718",
       "source": "https://blog.naver.com/4-fire/224527548718?fromRss=true&trackingCode=rss",
@@ -216,7 +216,7 @@
     },
     {
       "date": "2026-12-23",
-      "published": "2026-12-23T11:07:09+11:00",
+      "published": "2026-12-23T11:07:08+11:00",
       "title": "행간을 읽다 - 2027년 미국의 양자정책은 어떻게 형성될 것인가",
       "logNo": "224527492340",
       "source": "https://blog.naver.com/4-fire/224527492340?fromRss=true&trackingCode=rss",
@@ -266,7 +266,7 @@
     },
     {
       "date": "2026-12-22",
-      "published": "2026-12-22T13:38:52+11:00",
+      "published": "2026-12-22T13:38:51+11:00",
       "title": "AI 시대, 해자는 어디에 남는가? 1부",
       "logNo": "224526276927",
       "source": "https://blog.naver.com/4-fire/224526276927?fromRss=true&trackingCode=rss",
@@ -286,7 +286,7 @@
     },
     {
       "date": "2026-12-21",
-      "published": "2026-12-21T19:41:38+11:00",
+      "published": "2026-12-21T19:41:37+11:00",
       "title": "앱셀레라(ABCL) 심층 분석 1부",
       "logNo": "224525363793",
       "source": "https://blog.naver.com/4-fire/224525363793?fromRss=true&trackingCode=rss",
@@ -306,7 +306,7 @@
     },
     {
       "date": "2026-12-21",
-      "published": "2026-12-21T13:43:37+11:00",
+      "published": "2026-12-21T13:43:36+11:00",
       "title": "Anthropic이 사다리를 걷어찰 때, NVIDIA는 왜 새로운 사다리를 만드는가?",
       "logNo": "224524860589",
       "source": "https://blog.naver.com/4-fire/224524860589?fromRss=true&trackingCode=rss",
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-12-20",
-      "published": "2026-12-20T14:47:42+11:00",
+      "published": "2026-12-20T14:47:41+11:00",
       "title": "미 국방부의 5억 달러 반도체 계약의 의미",
       "logNo": "224523769340",
       "source": "https://blog.naver.com/4-fire/224523769340?fromRss=true&trackingCode=rss",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-20",
-      "published": "2026-12-20T12:17:24+11:00",
+      "published": "2026-12-20T12:17:23+11:00",
       "title": "미국 증시 주간 브리핑 (2026 W51) — AI·반도체 반등과 양자·우주산업 확대",
       "logNo": "224523636256",
       "source": "https://blog.naver.com/4-fire/224523636256?fromRss=true&trackingCode=rss",
@@ -356,7 +356,7 @@
     },
     {
       "date": "2026-12-19",
-      "published": "2026-12-19T11:09:38+11:00",
+      "published": "2026-12-19T11:09:37+11:00",
       "title": "백악관 행정명령 180일, 아이온큐는 왜 이틀 연속 보안 글을 올렸을까?",
       "logNo": "224522479551",
       "source": "https://blog.naver.com/4-fire/224522479551?fromRss=true&trackingCode=rss",
@@ -416,7 +416,7 @@
     },
     {
       "date": "2026-12-15",
-      "published": "2026-12-15T23:46:59+11:00",
+      "published": "2026-12-15T23:46:58+11:00",
       "title": "IonQ의 9월 ECC 모델과 12월 분산 Walking Cat",
       "logNo": "224517648610",
       "source": "https://blog.naver.com/4-fire/224517648610?fromRss=true&trackingCode=rss",
@@ -426,7 +426,7 @@
     },
     {
       "date": "2026-12-15",
-      "published": "2026-12-15T09:48:28+11:00",
+      "published": "2026-12-15T09:48:27+11:00",
       "title": "아이온큐는 왜 UAE 사이버보안위원회와 손을 잡았나?",
       "logNo": "224516546193",
       "source": "https://blog.naver.com/4-fire/224516546193?fromRss=true&trackingCode=rss",
