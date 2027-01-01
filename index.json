@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 906,
+  "totalArchivedPosts": 907,
   "posts": [
+    {
+      "date": "2027-01-01",
+      "published": "2027-01-01T15:06:19+11:00",
+      "title": "인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권",
+      "logNo": "224539258243",
+      "source": "https://blog.naver.com/4-fire/224539258243?fromRss=true&trackingCode=rss",
+      "archive": "posts/2027/2027-01-01-224539258243.md",
+      "content_source": "naver_post",
+      "characters": 21554
+    },
     {
       "date": "2026-12-31",
       "published": "2026-12-31T20:17:38+11:00",

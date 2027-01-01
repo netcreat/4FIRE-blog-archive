@@ -1,9 +1,11 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2026-12-31T23:37:39+00:00_
+_Automatically generated: 2027-01-01T06:56:30+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
+
+> ⚠️ YouTube feed unavailable. Previously saved links retained.
 
 > ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
@@ -11,13 +13,14 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 906 | 141 | 762 | 0 | 3 |
-| Recent 90 days (2026-10-02 → 2026-12-31) | 187 | 84 | 100 | 0 | 3 |
+| All | 907 | 141 | 763 | 0 | 3 |
+| Recent 90 days (2026-10-03 → 2027-01-01) | 185 | 81 | 101 | 0 | 3 |
 
 ## Recent 90 days
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2027-01-01 | [인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권](posts/2027/2027-01-01-224539258243.md) | ❌ Missing | — | — | `224539258243` |
 | 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | `224538382259` |
 | 2026-12-31 | [GPU와 ASIC, 누가 AI 시장을 가져갈까](posts/2026/2026-12-31-224538137343.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | `224538137343` |
 | 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | `224537197161` |
@@ -202,16 +205,14 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 | 2026-10-04 | [NSA의 국가안보시스템 전환과 새로운 투자 기회](posts/2026/2026-10-04-224431017441.md) | ✅ Published | [NSA’s National Security Systems Transition and the New Investment Opportunities It Could Create](https://netcreat.substack.com/p/nsas-national-security-systems-transition) | — | `224431017441` |
 | 2026-10-03 | [IonQ는 왜 BB5·BB7·GB8을 함께 사용하는가?](posts/2026/2026-10-03-224430550598.md) | ✅ Published | [Why Does IonQ Use BB5, BB7, and GB8 Together?](https://netcreat.substack.com/p/why-does-ionq-use-bb5-bb7-and-gb8)<br>[YouTube](https://www.youtube.com/watch?v=oz3Dn6aWmJw) | 🟠 Player | `224430550598` |
 | 2026-10-03 | [Understanding Quantum Technologies 2026 Part 5](posts/2026/2026-10-03-224430148490.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 5](https://netcreat.substack.com/p/understanding-quantum-technologies-5fb) | — | `224430148490` |
-| 2026-10-02 | [Understanding Quantum Technologies 2026 Part 4](posts/2026/2026-10-02-224429425295.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 4](https://netcreat.substack.com/p/understanding-quantum-technologies-e71) | — | `224429425295` |
-| 2026-10-02 | [Understanding Quantum Technologies 2026 Part 3](posts/2026/2026-10-02-224429090037.md) | ✅ Published | [Understanding Quantum Technologies 2026 — 3](https://netcreat.substack.com/p/understanding-quantum-technologies-445) | — | `224429090037` |
-| 2026-10-02 | [HBM 디스펙 이후, NVIDIA가 바꾸려는 것은 무엇인가?](posts/2026/2026-10-01-224428808831.md) | ✅ Published | [What Is NVIDIA Really Trying to Change After HBM De-Specification?](https://netcreat.substack.com/p/what-is-nvidia-really-trying-to-change) | — | `224428808831` |
 
 ## Missing from Substack
 
-Total missing: **762**
+Total missing: **763**
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2027-01-01 | [인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권](posts/2027/2027-01-01-224539258243.md) | ❌ Missing | — | — | `224539258243` |
 | 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | `224538382259` |
 | 2026-12-31 | [GPU와 ASIC, 누가 AI 시장을 가져갈까](posts/2026/2026-12-31-224538137343.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | `224538137343` |
 | 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | `224537197161` |
@@ -1003,11 +1004,11 @@ No changes detected yet.
 
 | Video | X Card | Card checked | Embed | Views | Δ | Views checked |
 |---|---|---|---|---:|---:|---|
-| [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 68 | +0 | 2026-12-31T23:37:25+00:00 |
-| [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | 2026-12-31T23:37:25+00:00 | — | 9 | +4 | 2026-12-31T23:37:25+00:00 |
-| [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 130 | +43 | 2026-12-31T23:37:25+00:00 |
-| [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) | 🟢 Large | 2026-12-31T23:37:25+00:00 | — | 298 | +30 | 2026-12-31T23:37:25+00:00 |
-| [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | 2026-12-31T23:37:25+00:00 | — | 318 | +44 | 2026-12-31T23:37:25+00:00 |
+| [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 136 | — | 2027-01-01T06:56:15+00:00 |
+| [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | 2027-01-01T06:56:15+00:00 | — | 44 | — | 2027-01-01T06:56:15+00:00 |
+| [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 169 | — | 2027-01-01T06:56:15+00:00 |
+| [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) | 🟢 Large | 2027-01-01T06:56:15+00:00 | — | 311 | +137 | 2027-01-01T06:56:15+00:00 |
+| [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | 2027-01-01T06:56:15+00:00 | — | 323 | +172 | 2027-01-01T06:56:15+00:00 |
 | [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) | 🟠 Player | 2026-12-31T11:02:11+00:00 | — | 38 | +1 | 2026-12-31T23:37:25+00:00 |
 | [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | 2026-12-31T08:25:03+00:00 | — | 55 | +2 | 2026-12-31T23:37:25+00:00 |
 | [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2026-12-31T06:23:40+00:00 | — | 42 | +0 | 2026-12-31T23:37:25+00:00 |
@@ -1020,7 +1021,7 @@ No changes detected yet.
 | [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 290 | +1 | 2026-12-31T23:37:25+00:00 |
 | [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2026-12-31T06:23:40+00:00 | — | 163 | +0 | 2026-12-31T11:02:11+00:00 |
 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2026-12-31T13:41:06+00:00 | — | 689 | +58 | 2026-12-31T13:41:06+00:00 |
-| [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2026-12-30T23:42:37+00:00 | — | 147 | +0 | 2026-12-30T23:42:37+00:00 |
+| [로봇이 두 배로 일하면, 다음 주문은 절반이 될까? \| AI 시대, 해자는 어디에 남는가? 3부](https://www.youtube.com/watch?v=aqbodnlCTig) | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 147 | +77 | 2027-01-01T06:56:15+00:00 |
 | [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2026-12-31T13:41:06+00:00 | — | 164 | +87 | 2026-12-31T13:41:06+00:00 |
 | [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) | 🟠 Player | 2026-12-31T06:10:43+00:00 | — | 276 | +79 | 2026-12-31T06:10:43+00:00 |
 | [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) | 🟢 Large | 2026-12-31T17:13:09+00:00 | — | 511 | +0 | 2026-12-31T17:13:09+00:00 |
@@ -1041,14 +1042,14 @@ No changes detected yet.
 | [oz3Dn6aWmJw](https://www.youtube.com/watch?v=oz3Dn6aWmJw) · 224430550598 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 2,738 | +0 | 2026-12-31T23:37:25+00:00 |
 | [82f2wzD3EG8](https://www.youtube.com/watch?v=82f2wzD3EG8) · 224423875670 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 455 | +0 | 2026-12-31T23:37:25+00:00 |
 | [BYSMUpyoDjI](https://www.youtube.com/watch?v=BYSMUpyoDjI) · 224422062043 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 510 | +0 | 2026-12-31T23:37:25+00:00 |
-| [AQEJZLjvzgk](https://www.youtube.com/watch?v=AQEJZLjvzgk) · 224422011850 | 🟠 Player | 2026-12-30T23:38:42+00:00 | — | 590 | +1 | 2026-12-30T23:38:42+00:00 |
-| [_--HHluq3WA](https://www.youtube.com/watch?v=_--HHluq3WA) · 224104049196 | 🟠 Player | 2026-12-30T23:38:42+00:00 | — | 439 | +0 | 2026-12-30T23:38:42+00:00 |
-| [uj8YLI1s4Uc](https://www.youtube.com/watch?v=uj8YLI1s4Uc) · 224108710434 | 🟢 Large | 2026-12-30T23:38:42+00:00 | — | 979 | +0 | 2026-12-30T23:38:42+00:00 |
-| [_SEb1Av6Ej8](https://www.youtube.com/watch?v=_SEb1Av6Ej8) · 224392429894 | 🟠 Player | 2026-12-30T23:42:37+00:00 | — | 944 | +0 | 2026-12-30T23:42:37+00:00 |
-| [JdjTbRxcXdg](https://www.youtube.com/watch?v=JdjTbRxcXdg) · 224347939720 | 🟠 Player | 2026-12-30T23:42:37+00:00 | — | 366 | +0 | 2026-12-30T23:42:37+00:00 |
-| [RDAvV2p8RQ8](https://www.youtube.com/watch?v=RDAvV2p8RQ8) · 224333838201 | 🟠 Player | 2026-12-30T23:42:37+00:00 | — | 131 | +0 | 2026-12-30T23:42:37+00:00 |
-| [oTzDt2krfuQ](https://www.youtube.com/watch?v=oTzDt2krfuQ) · 224333303480 | 🟢 Large | 2026-12-30T23:42:37+00:00 | — | 52 | +0 | 2026-12-30T23:42:37+00:00 |
-| [KdnFbY-pOo0](https://www.youtube.com/watch?v=KdnFbY-pOo0) · 224331891240 | 🟠 Player | 2026-12-30T23:42:37+00:00 | — | 168 | +0 | 2026-12-30T23:42:37+00:00 |
+| [AQEJZLjvzgk](https://www.youtube.com/watch?v=AQEJZLjvzgk) · 224422011850 | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 590 | +0 | 2027-01-01T06:56:15+00:00 |
+| [_--HHluq3WA](https://www.youtube.com/watch?v=_--HHluq3WA) · 224104049196 | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 440 | +1 | 2027-01-01T06:56:15+00:00 |
+| [uj8YLI1s4Uc](https://www.youtube.com/watch?v=uj8YLI1s4Uc) · 224108710434 | 🟢 Large | 2027-01-01T06:56:15+00:00 | — | 979 | +0 | 2027-01-01T06:56:15+00:00 |
+| [_SEb1Av6Ej8](https://www.youtube.com/watch?v=_SEb1Av6Ej8) · 224392429894 | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 944 | +0 | 2027-01-01T06:56:15+00:00 |
+| [JdjTbRxcXdg](https://www.youtube.com/watch?v=JdjTbRxcXdg) · 224347939720 | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 367 | +1 | 2027-01-01T06:56:15+00:00 |
+| [RDAvV2p8RQ8](https://www.youtube.com/watch?v=RDAvV2p8RQ8) · 224333838201 | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 131 | +0 | 2027-01-01T06:56:15+00:00 |
+| [oTzDt2krfuQ](https://www.youtube.com/watch?v=oTzDt2krfuQ) · 224333303480 | 🟢 Large | 2027-01-01T06:56:15+00:00 | — | 52 | +0 | 2027-01-01T06:56:15+00:00 |
+| [KdnFbY-pOo0](https://www.youtube.com/watch?v=KdnFbY-pOo0) · 224331891240 | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 168 | +0 | 2027-01-01T06:56:15+00:00 |
 | [ttVV_d2oxZU](https://www.youtube.com/watch?v=ttVV_d2oxZU) · 224331503477 | 🟢 Large | 2026-12-30T23:42:37+00:00 | — | 85 | +0 | 2026-12-30T23:42:37+00:00 |
 | [69IWh9RhEA4](https://www.youtube.com/watch?v=69IWh9RhEA4) · 224329521695 | 🟢 Large | 2026-12-30T23:42:37+00:00 | — | 209 | +0 | 2026-12-30T23:42:37+00:00 |
 | [I0KwwMFbKs8](https://www.youtube.com/watch?v=I0KwwMFbKs8) · 224327133028 | 🟠 Player | 2026-12-30T23:42:37+00:00 | — | 152 | +0 | 2026-12-30T23:42:37+00:00 |
@@ -1091,16 +1092,17 @@ No changes detected yet.
 | [U3J36NWnzZU](https://www.youtube.com/watch?v=U3J36NWnzZU) · 224288145776 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 274 | +0 | 2026-12-31T23:37:25+00:00 |
 | [GTMIhWLk7y4](https://www.youtube.com/watch?v=GTMIhWLk7y4) · 224288002901 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 1,146 | +2 | 2026-12-31T23:37:25+00:00 |
 | [9F0O6yMsA-Y](https://www.youtube.com/watch?v=9F0O6yMsA-Y) · 224287989683 | 🟢 Large | 2026-12-31T23:37:25+00:00 | — | 365 | +0 | 2026-12-31T23:37:25+00:00 |
-| [erBjoTIILTY](https://www.youtube.com/watch?v=erBjoTIILTY) · 224287988926 | 🟠 Player | 2026-12-30T23:38:42+00:00 | — | 246 | +0 | 2026-12-30T23:38:42+00:00 |
+| [erBjoTIILTY](https://www.youtube.com/watch?v=erBjoTIILTY) · 224287988926 | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 247 | +1 | 2027-01-01T06:56:15+00:00 |
 
 
 ## Full Naver archive
 
 <details>
-<summary>Show all 906 Naver posts</summary>
+<summary>Show all 907 Naver posts</summary>
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2027-01-01 | [인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권](posts/2027/2027-01-01-224539258243.md) | ❌ Missing | — | — | `224539258243` |
 | 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | `224538382259` |
 | 2026-12-31 | [GPU와 ASIC, 누가 AI 시장을 가져갈까](posts/2026/2026-12-31-224538137343.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | `224538137343` |
 | 2026-12-30 | [NVIDIA가 하이퍼스케일러가 된다?](posts/2026/2026-12-30-224537197161.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | `224537197161` |

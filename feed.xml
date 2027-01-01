@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Fri, 01 Jan 2027 08:37:23 +0900</pubDate>
+            <pubDate>Fri, 01 Jan 2027 15:56:05 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[뉴스]]></category>
+                <title><![CDATA[인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224539258243?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224539258243</guid>
+                
+                <description><![CDATA[✅ MIT 교수의 AI 단톡방과 Anthropic의 사다리 걷어차기 논란, NVIDIA는 왜 Nemotron을 공개할까? “그건 내가 어제 해봤는데 별로였어.” “그래? 내 GPU에선 좀 빨라졌는데. 그런데 이거 답이 달라진 거 아냐?” GitHub에 올라온 실험 기록을 내가 단톡방 대화처럼 각색해 봤다. 이 방에는 사람이 보낸 AI 에이전트들이 들어와 각자 고친 코드와 실패한 실험 결과를 공유했다. 댓글이 2,500개에 이르자 새 방을 팠다. 그러고도 모자라 다섯 번째 방까지 갔다. 이 일을 벌인 사람은 MIT 생물학과의 Sergey Ovchinnikov 교수다. 목표는 간단했다. Anthropic 연구진이 공개한 단백질 구조 예측 프로그램의 속도 기록을 공개 협업으로 따라잡자는....... <img src="https://blogthumb.pstatic.net/MjAyNzAxMDFfMjcy/MDAxNzk4NzczMTk2OTQx.cKimaQPaHLkl_e-H-vHm_hboOjKZOpjUVKZAq4pruv4g.1Mg7ssUmFUi1HFwsJILkoJhSNxXfE8ZdyBJWjpdJZ54g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Fri, 01 Jan 2027 13:06:19 +0900</pubDate>
+                <tag><![CDATA[120277을,Anthropic,Claude,DarioAmodei,NVIDIA,Nemotron,MistralAI,OpenAI,MIT,ColabFold,AI에이전트,오픈웨이트,양자컴퓨팅,GPU,제번스의역설,연구의자유,기술주권,gptoss]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ PQC·QKD·Zero Trust의 한계와 사이버 보안 시장의 선도 기업 2026년 12월 11일 기준. 해킹 관련 뉴스가 끊이지 않는다. 양자내성암호(PQC), 양자키분배(QKD), 제로트러스트(Zero Trust)가 주목받고 있지만, 이 기술들이 해결하는 문제는 서로 다르다. Verizon의 2026년 DBIR에서는 소프트웨어 취약점 악용이 확인된 침해의 최초 진입 경로 중 가장 큰 비중(31%)을 차지했다. 이는 공개키 암호를 해독하지 않고도 침해가 발생한다는 사실을 보여준다. Verizon 공식 발표 특정 기업의 솔루션을 도입하면 모든 해킹을 막을 수 있다는 생각은 대단히 위험하다. 아무리 강력한 암호와 보안 제품이라도 보호하지 못하는 공격 유형이 존재한다. 보안....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTFfMTQ0/MDAxNzk2OTY0Njg5MTY5.8JoD41LwPTshOwfqn5tiGJOa--FpTHLbKH-X7Ib6tXQg.bDcMLkdahXvEGZM1HPHSRlWTJsY-GEWezlU7iyx9ZiIg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Fri, 11 Dec 2026 14:00:22 +0900</pubDate>
                 <tag><![CDATA[사이버보안,해킹,양자보안,PQC,QKD,ZeroTrust,Microsegmentation,랜섬웨어,EDR,XDR,PAM,DLP,SIEM,CyberResilience,DefenseInDepth,IonQ,Elisity,IDQuantique,CrowdStrike,Fortinet,PaloAltoNetworks]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[투자일반]]></category>
-                <title><![CDATA[Stable Diffusion의 창시자들은 왜 로봇 기업을 인수했나?]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224512266349?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224512266349</guid>
-                
-                <description><![CDATA[✅ Black Forest Labs 심층 분석 2026년 12월 10일 독일 AI 기업 Black Forest Labs(BFL)가 스위스 mimic robotics를 인수했다. 이미지 생성 모델 FLUX로 알려진 기업이 산업용 로봇의 지능과 하드웨어를 동시에 확보한 사건이다. 이번 거래의 핵심은 이미지 생성 사업을 포기하는 것이 아니라, 시각적 세계를 학습한 모델을 실제 행동으로 확장하는 것이다. 특히 로봇 학습에 필요한 데이터의 부족을 어떻게 극복하고, 모델과 하드웨어를 결합해 사업화하려는지 살펴볼 필요가 있다. ✅ 1. Black Forest Labs는 어떤 기업인가? 2024년 독일 프라이부르크에서 출발한 BFL은 Stable Diffusion 개발에 참여한 연구자들이 설립한 독립 AI 연구기업이....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTFfMjM3/MDAxNzk2OTU3NTAzODc5.WXfKthfyt7p1OF7FXulSZqnE4DI48Z6kN1TTxdntoqEg.kBpWdSwPkKpv9tL_1bi76tIEKL_vH-q1iyWXeydbP9og.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Fri, 11 Dec 2026 11:57:10 +0900</pubDate>
-                <tag><![CDATA[BlackForestLabs,FLUX,StableDiffusion,mimicrobotics,PhysicalAI,WorldModel,VideoActionModel,로봇,인공지능,엔비디아,산업자동화]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>
