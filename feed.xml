@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sat, 02 Jan 2027 10:57:25 +0900</pubDate>
+            <pubDate>Sat, 02 Jan 2027 15:18:13 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[ISR·정부 조달]]></category>
+                <title><![CDATA[NATO 양자컴퓨팅 계약은 왜 17만 6,800달러였을까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224540253139?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224540253139</guid>
+                
+                <description><![CDATA[✅ NATO 양자컴퓨팅 계약은 왜 17만 6,800달러였을까? 지난 9월, 나는 NATO 양자 로드맵 공개, 그런데 양자컴퓨팅 RFP는 이미 끝났다라는 글을 썼다. 로드맵이 공개되기 엿새 전에 양자컴퓨팅 입찰이 마감된 것을 보고, 어느 회사가 어떤 양자컴퓨터를 쓰게 될지 궁금했다. 연말에 북대서양조약기구(NATO) 연합변혁사령부(ACT)의 낙찰 명단을 다시 열어 봤다. 업체명은 영국의 Frazer-Nash Consultancy, 총액은 17만 6,800달러였다. 몇 달을 기다려 확인한 금액치고는 꽤 작았다. 연구원 인건비와 보고서 작성 비용까지 여기서 빼야 한다면 실제 양자컴퓨터는 몇 시간이나 돌릴 수 있을까? 제안요청서(RFP)에서 마지막 보고서의 작성 조건을 찾아....... <img src="https://blogthumb.pstatic.net/MjAyNzAxMDJfMTgz/MDAxNzk4ODU0NzY2NDg5.KoySkr3Jlf5AMdTj4CK3Iw00bAFd4jj03oMPEBQSEMUg.l6BVnXvAw_O_KvLfxj_lzOMIpf_USIuRDDvdJMeOh6Ug.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 02 Jan 2027 11:06:51 +0900</pubDate>
+                <tag><![CDATA[NATO,IonQ,IDQuantique,양자컴퓨팅,양자보안,양자내성암호,PQC,QRNG,FAASQ,QZBP,양자센싱]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ NSPM-19 심층 분석 2026년 12월 11일(미국 현지 시간), 미국 대통령은 AI 발전에 대응해 연방정부와 핵심 기반시설의 사이버보안을 강화하는 국가안보 대통령 각서를 발표했다. 호주·한국에서는 12월 12일에 관련 보도가 전해졌다. 이번 정책을 IonQ와 Elisity만의 호재로 보는 것은 범위를 지나치게 좁히는 해석이다. 자산 탐지, 취약점 관리, AI 기반 방어, 제로 트러스트, 산업용 제어장비 보안, 네트워크·서버 교체, 시스템 통합까지 연결될 수 있다. 핵심 질문은 어떤 기술이 필요한지, 어느 기관이 비용을 부담하는지, 실제로 얼마의 예산이 배정되는지다. ✅ 1. NSPM은 행정명령인가? NSPM은 National Security Presidential Memorandu....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTJfMTA1/MDAxNzk3MDUxNDE2MDI4.OJMDYe_XJR9kDjFDYL3xO33dpJ3qtIgj0rrOODMZ1Eog.pOhtzAUBV-6zXLM05yLj6io0ioWWBgo-QKlwVl1EhNMg.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sat, 12 Dec 2026 13:57:11 +0900</pubDate>
                 <tag><![CDATA[NSPM19,국가안보,사이버보안,제로트러스트,마이크로세그멘테이션,OT보안,핵심기반시설,미국예산,PQC,Elisity,IonQ,CISA,AI보안]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[양자 네트워크]]></category>
-                <title><![CDATA[IonQ의 분산형 Walking Cat 아키텍처]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224513211037?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224513211037</guid>
-                
-                <description><![CDATA[✅ 2.1kHz의 의미와 100만 큐비트 확장 전략 양자컴퓨터의 규모를 늘리는 방법은 한 가지가 아니다. 하나의 QPU를 대형화할 수도 있고, 여러 개의 QPU를 양자 네트워크로 연결할 수도 있다. 2026년 12월 10일 Aharon Brodutch, Andrii Maksymov, Dhruv Devulapalli, Jeremy Sage, John Chiaverini, Nicolas Delfosse가 발표한 분산형 내결함성 양자컴퓨팅 논문은 이 두 방법의 성능을 비교한다. 핵심 질문은 19대의 독립 QPU가 하나의 대형 QPU처럼 418개 논리 큐비트에 걸친 회로를 실행할 때, 얼마나 많은 물리 자원과 원격 얽힘 공급 능력이 필요한가이다. 연구의 핵심 결과: QPU당 2.1kHz의 Raw Bell Pair 공급률과 97.6% 충실도를 전제로 단....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTJfOTYg/MDAxNzk3MDE5ODc4ODY4.tu__le_jlVT588MKf29-jfwfj3Xj06DfL6knqi2zivYg.LK97L9NKpCObWBgmlbacrkIoIcyL8k5CRPpbveQUeOUg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sat, 12 Dec 2026 08:22:02 +0900</pubDate>
-                <tag><![CDATA[IonQ,양자컴퓨터,분산양자컴퓨팅,WalkingCat,qLDPC,양자오류정정,양자인터커넥트,BellPair,Superion,양자네트워크,Lightsynq,SkyWater,OxfordIonics,FTQC]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

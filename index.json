@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 908,
+  "totalArchivedPosts": 909,
   "posts": [
+    {
+      "date": "2027-01-02",
+      "published": "2027-01-02T13:06:51+11:00",
+      "title": "NATO 양자컴퓨팅 계약은 왜 17만 6,800달러였을까?",
+      "logNo": "224540253139",
+      "source": "https://blog.naver.com/4-fire/224540253139?fromRss=true&trackingCode=rss",
+      "archive": "posts/2027/2027-01-02-224540253139.md",
+      "content_source": "naver_post",
+      "characters": 29560
+    },
     {
       "date": "2027-01-01",
       "published": "2027-01-01T22:08:41+11:00",
