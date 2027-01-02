@@ -1,9 +1,11 @@
 # Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2027-01-02T11:04:14+00:00_
+_Automatically generated: 2027-01-02T13:12:34+00:00_
 
 Naver `index.json` is the source of truth. If a Naver `logNo` has no confirmed mapping in `substack_manifest.json`, it is shown as **❌ Missing**.
 Status and summary counts refer to Substack only. YouTube links come from `youtube_manifest.json`.
+
+> ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
 
 ## Summary
 
@@ -16,7 +18,7 @@ Status and summary counts refer to Substack only. YouTube links come from `youtu
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2027-01-02 | [2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?](posts/2027/2027-01-02-224540762745.md) | ❌ Missing | — | — | `224540762745` |
+| 2027-01-02 | [2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?](posts/2027/2027-01-02-224540762745.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=DMXarN4S4s8) | ❔ Unknown | `224540762745` |
 | 2027-01-02 | [NATO 양자컴퓨팅 계약은 왜 17만 6,800달러였을까?](posts/2027/2027-01-02-224540253139.md) | ❌ Missing | — | — | `224540253139` |
 | 2027-01-01 | [IonQ 2026년 총결산](posts/2027/2027-01-01-224539657016.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=rmgPjATkxB8) | 🟠 Player | `224539657016` |
 | 2027-01-01 | [인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권](posts/2027/2027-01-01-224539258243.md) | ❌ Missing | — | — | `224539258243` |
@@ -209,7 +211,7 @@ Total missing: **766**
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2027-01-02 | [2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?](posts/2027/2027-01-02-224540762745.md) | ❌ Missing | — | — | `224540762745` |
+| 2027-01-02 | [2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?](posts/2027/2027-01-02-224540762745.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=DMXarN4S4s8) | ❔ Unknown | `224540762745` |
 | 2027-01-02 | [NATO 양자컴퓨팅 계약은 왜 17만 6,800달러였을까?](posts/2027/2027-01-02-224540253139.md) | ❌ Missing | — | — | `224540253139` |
 | 2027-01-01 | [IonQ 2026년 총결산](posts/2027/2027-01-01-224539657016.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=rmgPjATkxB8) | 🟠 Player | `224539657016` |
 | 2027-01-01 | [인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권](posts/2027/2027-01-01-224539258243.md) | ❌ Missing | — | — | `224539258243` |
@@ -982,11 +984,7 @@ These are public Substack posts found in this run but are not referenced by any 
 
 | Substack post | Public sitemap year | Match review |
 |---|---|---|
-| [☕ Supporters' Lounge 오픈](https://netcreat.substack.com/p/supporters-lounge) | 2026 | no_explicit_original |
 | [IonQ는 왜 Vector Atomic을 인수했을까요? — Honeywell 협력과 양자센싱 시장](https://netcreat.substack.com/p/ionq-vector-atomic-honeywell) | 2026 | no_explicit_original: 224527437052, 224533694560, 224079007073 |
-| [IONQ, 얼마나 하락한 것인가?](https://netcreat.substack.com/p/ionq) | 2026 | no_explicit_original |
-| [Elisity Technical Deep Dive (3) — Network Data Collection, Device Identification, and AI-Driven Analysis](https://netcreat.substack.com/p/elisity-technical-deep-dive-3-network) | 2026 | original_already_mapped_or_unknown: 224440028682 |
-| [AI가 암호의 약점을 발견했습니다. 이제 양자컴퓨터는 어떻게 될까요? 그리고 비트코인은요?](https://netcreat.substack.com/p/ai-d5e) | 2026 | unverified |
 
 ## YouTube videos without a confirmed Naver post
 
@@ -1008,21 +1006,21 @@ No changes detected yet.
 
 | Video | X Card | Card checked | Embed | Views | Δ | Views checked |
 |---|---|---|---|---:|---:|---|
-| [아이온큐 2026년 총결산, 왜 반도체 공장부터 위성·보안까지 뛰어들었나?](https://www.youtube.com/watch?v=rmgPjATkxB8) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 160 | — | 2027-01-02T11:04:01+00:00 |
-| [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 351 | +26 | 2027-01-02T11:04:01+00:00 |
-| [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | 2027-01-02T11:04:01+00:00 | — | 160 | +22 | 2027-01-02T11:04:01+00:00 |
-| [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 201 | +8 | 2027-01-02T11:04:01+00:00 |
-| [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) | 🟢 Large | 2027-01-02T11:04:01+00:00 | — | 335 | +12 | 2027-01-02T11:04:01+00:00 |
-| [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | 2027-01-02T06:18:23+00:00 | — | 372 | +23 | 2027-01-02T11:04:01+00:00 |
-| [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) | 🟠 Player | 2027-01-02T01:57:28+00:00 | — | 50 | +4 | 2027-01-02T11:04:01+00:00 |
-| [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | 2027-01-01T23:38:54+00:00 | — | 61 | +1 | 2027-01-02T11:04:01+00:00 |
-| [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2027-01-01T17:25:58+00:00 | — | 48 | +1 | 2027-01-02T11:04:01+00:00 |
-| [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 224 | +5 | 2027-01-02T11:04:01+00:00 |
-| [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) | 🟢 Large | 2027-01-02T01:57:28+00:00 | — | 89 | +2 | 2027-01-02T11:04:01+00:00 |
-| [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | 2027-01-01T23:38:54+00:00 | — | 185 | +0 | 2027-01-02T11:04:01+00:00 |
-| [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | 2027-01-01T23:38:54+00:00 | — | 56 | +0 | 2027-01-02T11:04:01+00:00 |
-| [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 159 | +3 | 2027-01-02T11:04:01+00:00 |
-| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2027-01-01T17:25:58+00:00 | — | 101 | +0 | 2027-01-02T11:04:01+00:00 |
+| [아이온큐 2026년 총결산, 왜 반도체 공장부터 위성·보안까지 뛰어들었나?](https://www.youtube.com/watch?v=rmgPjATkxB8) | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 160 | +0 | 2027-01-02T13:12:20+00:00 |
+| [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 351 | +0 | 2027-01-02T13:12:20+00:00 |
+| [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | 2027-01-02T13:12:20+00:00 | — | 167 | +7 | 2027-01-02T13:12:20+00:00 |
+| [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 201 | +0 | 2027-01-02T13:12:20+00:00 |
+| [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) | 🟢 Large | 2027-01-02T13:12:20+00:00 | — | 336 | +1 | 2027-01-02T13:12:20+00:00 |
+| [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) | 🟢 Large | 2027-01-02T06:18:23+00:00 | — | 383 | +11 | 2027-01-02T13:12:20+00:00 |
+| [휴머노이드 1억 대, NVIDIA가 5%에만 들어가도 Arm과 매출이 같을까? \| Arm과 피지컬 AI ④](https://www.youtube.com/watch?v=9zWCknS8XkQ) | 🟠 Player | 2027-01-02T01:57:28+00:00 | — | 52 | +2 | 2027-01-02T13:12:20+00:00 |
+| [위성 사진은 왜 늦게 올까? 미국 국가우주안보전략과 우주 기업의 주문서](https://www.youtube.com/watch?v=mz6ekXisdKU) | 🟠 Player | 2027-01-01T23:38:54+00:00 | — | 61 | +0 | 2027-01-02T13:12:20+00:00 |
+| [피규어가 자체 칩을 만들면 Arm은 얼마를 더 벌까? \| Arm과 피지컬 AI ③](https://www.youtube.com/watch?v=7n2-iFtK_p4) | 🟢 Large | 2027-01-01T17:25:58+00:00 | — | 49 | +1 | 2027-01-02T13:12:20+00:00 |
+| [AI 설계와 양자 계산, 다음 설계는 누가 맡을까? NVIDIA·Synopsys·IonQ](https://www.youtube.com/watch?v=7vvC5QXwJwU) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 224 | +0 | 2027-01-02T13:12:20+00:00 |
+| [휴머노이드 한 대에 인텔 CPU 두 개와 엔비디아가 함께 들어간 이유 \| Arm과 피지컬 AI ②](https://www.youtube.com/watch?v=l_-yZCoaWBE) | 🟢 Large | 2027-01-02T01:57:28+00:00 | — | 89 | +0 | 2027-01-02T13:12:20+00:00 |
+| [4FIRE DTU IonQ](https://www.youtube.com/watch?v=xqtGm6q787U) | 🟢 Large | 2027-01-01T23:38:54+00:00 | — | 185 | +0 | 2027-01-02T13:12:20+00:00 |
+| [Claude가 레이저를 고치는데 왜 Arm이 나올까? 로봇 200대와 엔비디아 매출 \| Arm과 피지컬 AI ①](https://www.youtube.com/watch?v=o-nh6sHLze0) | 🟢 Large | 2027-01-01T23:38:54+00:00 | — | 56 | +0 | 2027-01-02T13:12:20+00:00 |
+| [로봇 35대를 더 주문했다. 어느 회사의 이익이 늘어날까? \| 피지컬 AI ⑦ 완결](https://www.youtube.com/watch?v=TkL4m1QuvwI) | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 159 | +0 | 2027-01-02T13:12:20+00:00 |
+| [테슬라 2만 달러 vs 유니트리 4,900달러, 공장은 실제로 얼마를 낼까? \| 피지컬 AI ⑥](https://www.youtube.com/watch?v=1yyZfxWPBVM) | 🟢 Large | 2027-01-01T17:25:58+00:00 | — | 101 | +0 | 2027-01-02T13:12:20+00:00 |
 | [로봇판 윈도우는 누가 차지할까? 구글의 코드에서 엔비디아를 발견했다 \| 피지컬 AI ⑤](https://www.youtube.com/watch?v=SNgfu-SAQ1Q) | 🟠 Player | 2027-01-01T17:25:58+00:00 | — | 290 | +0 | 2027-01-02T01:57:28+00:00 |
 | [로봇 산업은 PC의 길을 갈까, 스마트폰의 길을 갈까? \| 피지컬 AI 4부](https://www.youtube.com/watch?v=kJhQHuBfG1E) | 🟠 Player | 2027-01-01T17:25:58+00:00 | — | 163 | +0 | 2027-01-01T17:25:58+00:00 |
 | [초전도체와 이온트랩, 같은 문제를 풀면 누가 앞설까? \| IBM·아이온큐·퀀티넘 비교](https://www.youtube.com/watch?v=omXPj7jYOx8) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 693 | +4 | 2027-01-02T11:04:01+00:00 |
@@ -1030,7 +1028,7 @@ No changes detected yet.
 | [AI가 온톨로지까지 만들면, 팔란티어는 왜 쓸까? \| AI 시대의 해자 2부](https://www.youtube.com/watch?v=VuOOH_qjpOc) | 🟢 Large | 2027-01-02T06:18:23+00:00 | — | 166 | +2 | 2027-01-02T06:18:23+00:00 |
 | [앱셀레라(ABCL) 3부 \| 11.71달러에서 8달러로 떨어져도 더 비쌀 수 있을까?](https://www.youtube.com/watch?v=kewlCm8eGKc) | 🟠 Player | 2027-01-01T11:47:27+00:00 | — | 303 | +27 | 2027-01-01T11:47:27+00:00 |
 | [AI가 반도체까지 설계하면 누가 돈을 벌까? NVIDIA·시놉시스·TSMC의 해자 \| 1부](https://www.youtube.com/watch?v=5TGoL5KjMgU) | 🟢 Large | 2027-01-02T11:04:01+00:00 | — | 514 | +3 | 2027-01-02T11:04:01+00:00 |
-| [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 267 | +5 | 2026-12-31T23:37:25+00:00 |
+| [앱셀레라(ABCL) 2부 \| 안면홍조 83% 감소, 먹는 약보다 주사가 더 좋을까?](https://www.youtube.com/watch?v=m2UVjQfmNso) | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 277 | +10 | 2027-01-02T13:12:20+00:00 |
 | [앱셀레라(ABCL) 1부 \| 임상 1상 목표를 모두 달성했는데 왜 멈췄을까?](https://www.youtube.com/watch?v=Zl5u6ueVngU) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 463 | +26 | 2027-01-02T11:04:01+00:00 |
 | [동영상을 잘 만드는 AI는 물리 법칙도 잘 알까? \| 피지컬 AI ③](https://www.youtube.com/watch?v=iNfwxcQ4duc) | 🟠 Player | 2027-01-01T23:38:54+00:00 | — | 161 | +0 | 2027-01-01T23:38:54+00:00 |
 | [그림을 그리던 AI는 어떻게 로봇의 손을 움직일까? \| 피지컬 AI ②](https://www.youtube.com/watch?v=YlvG5o23SOM) | 🟢 Large | 2027-01-02T01:57:28+00:00 | — | 105 | +0 | 2027-01-02T01:57:28+00:00 |
@@ -1041,9 +1039,9 @@ No changes detected yet.
 | [Quantum City](https://www.youtube.com/watch?v=UOj0U4eFZgM) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 199 | +0 | 2027-01-02T11:04:01+00:00 |
 | [AI가 암호를 깨면 양자컴퓨터는 끝일까?](https://www.youtube.com/watch?v=9Fm2biTITC4) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 551 | +0 | 2027-01-02T11:04:01+00:00 |
 | [IonQ가 커질수록 누가 더 이익을 얻는가?](https://www.youtube.com/watch?v=VYwvj_ntG_4) | 🟠 Player | 2027-01-02T11:04:01+00:00 | — | 1,615 | +0 | 2027-01-02T11:04:01+00:00 |
-| [Elisity 기술 심층 분석](https://www.youtube.com/watch?v=tRKQAnpHCdk) | 🟠 Player | 2026-12-31T17:13:09+00:00 | — | 475 | +0 | 2026-12-31T17:13:09+00:00 |
-| [Shake shack Burger in NY.](https://www.youtube.com/watch?v=r7JKNexvccU) | 🟢 Large | 2026-12-31T23:37:25+00:00 | — | 286 | +0 | 2026-12-31T23:37:25+00:00 |
-| [PQC(양자내성암호)의 완성 — 표준화, 수학적 증명, 그리고 시장의 미래](https://www.youtube.com/watch?v=xJeqviajoSA) | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 488 | +0 | 2026-12-31T23:37:25+00:00 |
+| [Elisity 기술 심층 분석](https://www.youtube.com/watch?v=tRKQAnpHCdk) | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 475 | +0 | 2027-01-02T13:12:20+00:00 |
+| [Shake shack Burger in NY.](https://www.youtube.com/watch?v=r7JKNexvccU) | 🟢 Large | 2027-01-02T13:12:20+00:00 | — | 287 | +1 | 2027-01-02T13:12:20+00:00 |
+| [PQC(양자내성암호)의 완성 — 표준화, 수학적 증명, 그리고 시장의 미래](https://www.youtube.com/watch?v=xJeqviajoSA) | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 497 | +9 | 2027-01-02T13:12:20+00:00 |
 | [oz3Dn6aWmJw](https://www.youtube.com/watch?v=oz3Dn6aWmJw) · 224430550598 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 2,738 | +0 | 2026-12-31T23:37:25+00:00 |
 | [82f2wzD3EG8](https://www.youtube.com/watch?v=82f2wzD3EG8) · 224423875670 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 455 | +0 | 2026-12-31T23:37:25+00:00 |
 | [BYSMUpyoDjI](https://www.youtube.com/watch?v=BYSMUpyoDjI) · 224422062043 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 510 | +0 | 2026-12-31T23:37:25+00:00 |
@@ -1090,14 +1088,15 @@ No changes detected yet.
 | [v-rfbYJntcY](https://www.youtube.com/watch?v=v-rfbYJntcY) · 224291212182 | 🟢 Large | 2027-01-02T11:04:01+00:00 | — | 210 | +0 | 2027-01-02T11:04:01+00:00 |
 | [HgIw1F2-0M0](https://www.youtube.com/watch?v=HgIw1F2-0M0) · 224291015454 | 🟢 Large | 2027-01-02T11:04:01+00:00 | — | 472 | +0 | 2027-01-02T11:04:01+00:00 |
 | [GeD2-1C1XKU](https://www.youtube.com/watch?v=GeD2-1C1XKU) · 224290687812 | 🟢 Large | 2027-01-02T11:04:01+00:00 | — | 167 | +0 | 2027-01-02T11:04:01+00:00 |
-| [L8nCDuYx4dI](https://www.youtube.com/watch?v=L8nCDuYx4dI) · 224290421134 | 🟠 Player | 2026-12-31T17:13:09+00:00 | — | 213 | +0 | 2026-12-31T17:13:09+00:00 |
-| [EQb0enMJutY](https://www.youtube.com/watch?v=EQb0enMJutY) · 224288821590 | 🟢 Large | 2026-12-31T17:13:09+00:00 | — | 323 | +0 | 2026-12-31T17:13:09+00:00 |
-| [VMV7Bog9lQc](https://www.youtube.com/watch?v=VMV7Bog9lQc) · 224288393273 | 🟠 Player | 2026-12-31T17:13:09+00:00 | — | 468 | +0 | 2026-12-31T17:13:09+00:00 |
-| [jxVS-i_dxAY](https://www.youtube.com/watch?v=jxVS-i_dxAY) · 224288391936 | 🟢 Large | 2026-12-31T17:13:09+00:00 | — | 400 | +0 | 2026-12-31T17:13:09+00:00 |
+| [L8nCDuYx4dI](https://www.youtube.com/watch?v=L8nCDuYx4dI) · 224290421134 | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 213 | +0 | 2027-01-02T13:12:20+00:00 |
+| [EQb0enMJutY](https://www.youtube.com/watch?v=EQb0enMJutY) · 224288821590 | 🟢 Large | 2027-01-02T13:12:20+00:00 | — | 323 | +0 | 2027-01-02T13:12:20+00:00 |
+| [VMV7Bog9lQc](https://www.youtube.com/watch?v=VMV7Bog9lQc) · 224288393273 | 🟠 Player | 2027-01-02T13:12:20+00:00 | — | 468 | +0 | 2027-01-02T13:12:20+00:00 |
+| [jxVS-i_dxAY](https://www.youtube.com/watch?v=jxVS-i_dxAY) · 224288391936 | 🟢 Large | 2027-01-02T13:12:20+00:00 | — | 401 | +1 | 2027-01-02T13:12:20+00:00 |
 | [U3J36NWnzZU](https://www.youtube.com/watch?v=U3J36NWnzZU) · 224288145776 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 274 | +0 | 2026-12-31T23:37:25+00:00 |
 | [GTMIhWLk7y4](https://www.youtube.com/watch?v=GTMIhWLk7y4) · 224288002901 | 🟠 Player | 2026-12-31T23:37:25+00:00 | — | 1,146 | +2 | 2026-12-31T23:37:25+00:00 |
 | [9F0O6yMsA-Y](https://www.youtube.com/watch?v=9F0O6yMsA-Y) · 224287989683 | 🟢 Large | 2026-12-31T23:37:25+00:00 | — | 365 | +0 | 2026-12-31T23:37:25+00:00 |
 | [erBjoTIILTY](https://www.youtube.com/watch?v=erBjoTIILTY) · 224287988926 | 🟠 Player | 2027-01-01T06:56:15+00:00 | — | 247 | +1 | 2027-01-01T06:56:15+00:00 |
+| [DMXarN4S4s8](https://www.youtube.com/watch?v=DMXarN4S4s8) · 224540762745 | ❔ Unknown | — | — | — | — | — |
 
 
 ## Full Naver archive
@@ -1107,7 +1106,7 @@ No changes detected yet.
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
-| 2027-01-02 | [2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?](posts/2027/2027-01-02-224540762745.md) | ❌ Missing | — | — | `224540762745` |
+| 2027-01-02 | [2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?](posts/2027/2027-01-02-224540762745.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=DMXarN4S4s8) | ❔ Unknown | `224540762745` |
 | 2027-01-02 | [NATO 양자컴퓨팅 계약은 왜 17만 6,800달러였을까?](posts/2027/2027-01-02-224540253139.md) | ❌ Missing | — | — | `224540253139` |
 | 2027-01-01 | [IonQ 2026년 총결산](posts/2027/2027-01-01-224539657016.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=rmgPjATkxB8) | 🟠 Player | `224539657016` |
 | 2027-01-01 | [인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권](posts/2027/2027-01-01-224539258243.md) | ❌ Missing | — | — | `224539258243` |
