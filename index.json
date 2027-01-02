@@ -2,8 +2,18 @@
   "blog": "4FIRE",
   "blogId": "4-fire",
   "rss": "https://rss.blog.naver.com/4-fire.xml",
-  "totalArchivedPosts": 909,
+  "totalArchivedPosts": 910,
   "posts": [
+    {
+      "date": "2027-01-02",
+      "published": "2027-01-02T22:01:01+11:00",
+      "title": "2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?",
+      "logNo": "224540762745",
+      "source": "https://blog.naver.com/4-fire/224540762745?fromRss=true&trackingCode=rss",
+      "archive": "posts/2027/2027-01-02-224540762745.md",
+      "content_source": "naver_post",
+      "characters": 26769
+    },
     {
       "date": "2027-01-02",
       "published": "2027-01-02T13:06:51+11:00",

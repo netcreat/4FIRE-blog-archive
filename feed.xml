@@ -21,7 +21,21 @@
             <description><![CDATA[배워서 남주나?]]></description>
             <language>ko</language>
             <generator>Naver Blog</generator>
-            <pubDate>Sat, 02 Jan 2027 15:18:13 +0900</pubDate>
+            <pubDate>Sat, 02 Jan 2027 20:03:54 +0900</pubDate>
+
+            <item>
+                <author>4-fire</author>
+                <category><![CDATA[국가 산업정책]]></category>
+                <title><![CDATA[2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?]]></title>
+                <link><![CDATA[https://blog.naver.com/4-fire/224540762745?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/4-fire/224540762745</guid>
+                
+                <description><![CDATA[✅ 2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까? 2026년 1월에는 NVIDIA의 새 GPU에 어떤 메모리가 몇 개나 들어갈지 궁금했다. 그런데 12월 31일, 한 해의 마지막 반도체 글을 쓰면서는 한참 동안 4.36초와 4.39초라는 두 숫자를 들여다봤다. OpenAI가 설계한 칩이 NVIDIA보다 전력당 성능이 최대 17배 좋다는 자료였다. 그런데 정작 답변을 받기까지 걸린 시간은 0.03초 차이였다. 그렇다면 그 17배는 누구에게 좋은 숫자일까? 사용자 한 사람에게는 알아채기도 어려운 차이다. 전력을 더 끌어올 수 없는 데이터센터 운영자라면 이야기가 달라진다. 같은 시간에 돈을 받고 처리할 수 있는 고객의 요청이 몇 건인지에 따라....... <img src="https://blogthumb.pstatic.net/MjAyNzAxMDJfMTYy/MDAxNzk4ODg3MDU5MTE1.U0tFfDv3nYFyeTdndSUUrRw7-Y6QSuaNmxUQ0r0js3Qg.HHK-uGfP0QvTOS4fU7iXp6TyvGIgxvWW33oybcuuPh4g.PNG/image.png?type=s3" />]]></description>
+                <pubDate>Sat, 02 Jan 2027 20:01:01 +0900</pubDate>
+                <tag><![CDATA[2026년결산,AI반도체,광통신,우주산업,양자컴퓨팅,양자내성암호,피지컬AI,원자력,미국주식,장기투자]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
 
             <item>
                 <author>4-fire</author>
@@ -705,20 +719,6 @@
                 <description><![CDATA[✅ 이번 주 핵심 요약 분석 기간: 2026년 12월 7~11일 미국 거래주간. 작성일: 12월 13일 (Sydney). 핵심: 추가 긴축 전망, AI 인프라 자금조달 부담, 양자항법 및 국가안보 우주 수요. 미국 증시 전반 하락: 나스닥 -2.48%, S&P 500 -3.16%, 러셀2000 -4.57%. 연준의 추가 긴축 전망과 AI 데이터센터 자금조달 부담이 부각됐다. 양자항법 상용화와 국가안보 기반 위성 수요가 주요 산업 이슈다. 미국 주식형 펀드에서 $20.92B 순유출, 글로벌 머니마켓에 $33.56B 순유입됐다. ✅ 1. 미국 증시 주간 수익률 ✅ 2. 산업별 주간 수익률 커뮤니케이션만 상승했으며 에너지와 유틸리티의 낙폭이 가장 컸다. ✅ 3. 주요 기업 및 산업 뉴스  긍....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTNfOTAg/MDAxNzk3MTE1NDc2NTE0.ZbS_Dh2PTzscR_lrC6mJf2f7B5TF6uluFIeQ4st-xzog._VFKggjjKLloKWr__Fh1lKyx6ZLm8nvK7MinW3Vg8_Ug.PNG/image.png?type=s3" />]]></description>
                 <pubDate>Sun, 13 Dec 2026 09:47:11 +0900</pubDate>
                 <tag><![CDATA[미국증시,주간브리핑,양자컴퓨팅,양자보안,우주산업,IONQ,RKLB,AI,반도체,FOMC]]></tag>
-                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
-                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
-            </item>
-
-            <item>
-                <author>4-fire</author>
-                <category><![CDATA[ZeroTrust·보안]]></category>
-                <title><![CDATA[미국 사이버보안 정책, 16대 핵심 기반시설, 수혜 산업과 예산의 흐름]]></title>
-                <link><![CDATA[https://blog.naver.com/4-fire/224513469970?fromRss=true&trackingCode=rss]]></link>
-                <guid>https://blog.naver.com/4-fire/224513469970</guid>
-                
-                <description><![CDATA[✅ NSPM-19 심층 분석 2026년 12월 11일(미국 현지 시간), 미국 대통령은 AI 발전에 대응해 연방정부와 핵심 기반시설의 사이버보안을 강화하는 국가안보 대통령 각서를 발표했다. 호주·한국에서는 12월 12일에 관련 보도가 전해졌다. 이번 정책을 IonQ와 Elisity만의 호재로 보는 것은 범위를 지나치게 좁히는 해석이다. 자산 탐지, 취약점 관리, AI 기반 방어, 제로 트러스트, 산업용 제어장비 보안, 네트워크·서버 교체, 시스템 통합까지 연결될 수 있다. 핵심 질문은 어떤 기술이 필요한지, 어느 기관이 비용을 부담하는지, 실제로 얼마의 예산이 배정되는지다. ✅ 1. NSPM은 행정명령인가? NSPM은 National Security Presidential Memorandu....... <img src="https://blogthumb.pstatic.net/MjAyNjEyMTJfMTA1/MDAxNzk3MDUxNDE2MDI4.OJMDYe_XJR9kDjFDYL3xO33dpJ3qtIgj0rrOODMZ1Eog.pOhtzAUBV-6zXLM05yLj6io0ioWWBgo-QKlwVl1EhNMg.PNG/image.png?type=s3" />]]></description>
-                <pubDate>Sat, 12 Dec 2026 13:57:11 +0900</pubDate>
-                <tag><![CDATA[NSPM19,국가안보,사이버보안,제로트러스트,마이크로세그멘테이션,OT보안,핵심기반시설,미국예산,PQC,Elisity,IonQ,CISA,AI보안]]></tag>
                 <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
                 <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
             </item>

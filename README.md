@@ -2,37 +2,34 @@
 
 ## Naver ↔ Substack/YouTube Publishing Status
 
-_Automatically generated: 2027-01-02T06:18:36+00:00_
+_Automatically generated: 2027-01-02T11:04:14+00:00_
 
 Status and summary counts refer to Substack only. YouTube links are listed alongside Substack posts. **The table below is updated automatically** by the repository's existing sync workflow.
 
 [YouTube history](SUBSTACK_STATUS.md#youtube-history) · [View the full status report](SUBSTACK_STATUS.md) · [Substack publication](https://netcreat.substack.com/) · [Naver blog](https://blog.naver.com/4-fire)
 
-> ⚠️ YouTube feed unavailable. Previously saved links retained.
-
 ## Latest YouTube videos
 
-- [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) · 🟠 Player · 341 views (Δ +205)
-- [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) · 🟢 Large · 154 views (Δ +110)
-- [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) · 🟠 Player · 198 views (Δ +29)
-- [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 🟢 Large · 329 views (Δ +18)
-- [아이온큐 S&P MidCap 400 편입, 2,260만 주가 숏 스퀴즈로 이어질까?](https://www.youtube.com/watch?v=dMKSpkTHlyE) · 🟢 Large · 365 views (Δ +42)
-
-> ℹ️ Substack RSS via rss2json · recent posts only · latest in feed: 2026-12-23. Older mappings retained.
+- [아이온큐 2026년 총결산, 왜 반도체 공장부터 위성·보안까지 뛰어들었나?](https://www.youtube.com/watch?v=rmgPjATkxB8) · 🟠 Player · 160 views (Δ —)
+- [미국이 PQC 전환을 최대 8년 앞당긴 이유 \| IonQ의 기회는 병원에서 먼저 올까?](https://www.youtube.com/watch?v=l1YtNZFEWWU) · 🟠 Player · 351 views (Δ +26)
+- [GPU와 ASIC, 누가 AI 시장을 가져갈까? 17배 앞선 할라피뇨가 루빈에 밀린 조건](https://www.youtube.com/watch?v=Qp4KvTB3sw0) · 🟢 Large · 160 views (Δ +22)
+- [NVIDIA가 하이퍼스케일러가 된다? GPU를 덜 쓰는 모델을 공개한 이유](https://www.youtube.com/watch?v=jv90A7_l3Qo) · 🟠 Player · 201 views (Δ +8)
+- [IonQ, 양자컴퓨터를 팔고 시간을 산다? 2026년 결산과 2027년 관전 포인트](https://www.youtube.com/watch?v=spS-jTTBbLQ) · 🟢 Large · 335 views (Δ +12)
 
 ## Summary
 
 | Scope | Naver posts | Published | Missing | Skip | Check |
 |---|---:|---:|---:|---:|---:|
-| All | 909 | 141 | 765 | 0 | 3 |
-| Recent 90 days (2026-10-04 → 2027-01-02) | 185 | 79 | 103 | 0 | 3 |
+| All | 910 | 141 | 766 | 0 | 3 |
+| Recent 90 days (2026-10-04 → 2027-01-02) | 186 | 79 | 104 | 0 | 3 |
 
 ## Latest 30 Naver posts
 
 | Naver date | Naver post | Status | Substack/YouTube | X Card | logNo |
 |---|---|---|---|---|---|
+| 2027-01-02 | [2026년 산업 총결산 — AI가 답하는 4초 동안 누가 돈을 벌었을까?](posts/2027/2027-01-02-224540762745.md) | ❌ Missing | — | — | `224540762745` |
 | 2027-01-02 | [NATO 양자컴퓨팅 계약은 왜 17만 6,800달러였을까?](posts/2027/2027-01-02-224540253139.md) | ❌ Missing | — | — | `224540253139` |
-| 2027-01-01 | [IonQ 2026년 총결산](posts/2027/2027-01-01-224539657016.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=rmgPjATkxB8) | ❔ Unknown | `224539657016` |
+| 2027-01-01 | [IonQ 2026년 총결산](posts/2027/2027-01-01-224539657016.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=rmgPjATkxB8) | 🟠 Player | `224539657016` |
 | 2027-01-01 | [인류의 연구를 통제할 권한은 누가 Anthropic에 부여했는가? — AI 시대의 연구 자유와 기술 주권](posts/2027/2027-01-01-224539258243.md) | ❌ Missing | — | — | `224539258243` |
 | 2026-12-31 | [미국 정부, PQC 관련 추가 공동 성명 발표](posts/2026/2026-12-31-224538382259.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=l1YtNZFEWWU) | 🟠 Player | `224538382259` |
 | 2026-12-31 | [GPU와 ASIC, 누가 AI 시장을 가져갈까](posts/2026/2026-12-31-224538137343.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Qp4KvTB3sw0) | 🟢 Large | `224538137343` |
@@ -60,6 +57,5 @@ Status and summary counts refer to Substack only. YouTube links are listed along
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 3부](posts/2026/2026-12-22-224526316841.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=kewlCm8eGKc) | 🟠 Player | `224526316841` |
 | 2026-12-22 | [AI 시대, 해자는 어디에 남는가? 1부](posts/2026/2026-12-22-224526276927.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=5TGoL5KjMgU) | 🟢 Large | `224526276927` |
 | 2026-12-22 | [앱셀레라(ABCL) 심층 분석 2부](posts/2026/2026-12-22-224526181541.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=m2UVjQfmNso) | 🟠 Player | `224526181541` |
-| 2026-12-21 | [앱셀레라(ABCL) 심층 분석 1부](posts/2026/2026-12-21-224525363793.md) | ❌ Missing | [YouTube](https://www.youtube.com/watch?v=Zl5u6ueVngU) | 🟠 Player | `224525363793` |
 
 Only the 30 latest entries are shown here. For the complete **Recent 90 days**, **Missing from Substack**, and **Full Naver archive** tables, [open SUBSTACK_STATUS.md](SUBSTACK_STATUS.md).
